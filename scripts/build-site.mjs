@@ -17,6 +17,16 @@ for (const [path, content] of Object.entries(files)) {
   await writeFile(target, content);
 }
 
+// Keep the copied home page's canonical, social and structured-data URLs in sync with the deploy URL.
+try {
+  const home = join(out, 'index.html');
+  const html = await readFile(home, 'utf8');
+  const local = 'http://localhost:8080/';
+  await writeFile(home, html.replaceAll(local, SITE_URL));
+} catch (err) {
+  if (err.code !== 'ENOENT') throw err;
+}
+
 let previous = null;
 try {
   const res = await fetch(`${SITE_URL}sitemap.xml`, { signal: AbortSignal.timeout(15000) });

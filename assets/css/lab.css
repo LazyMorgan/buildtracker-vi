@@ -1,4 +1,4 @@
-/* PortWatch Lab: the community test pages (lab/). Same palette as the main site, light and dark: it follows the
+/* Build Tracker Lab: the community test pages (lab/). Same palette as the main site, light and dark: it follows the
    system unless the visitor picks Light or Dark in the theme menu (assets/js/theme.js, shared with the site, so a
    choice made on the homepage carries over). --bg is the surface cards, dialogs and the header sit on; --page is
    the page behind them. */
@@ -18,8 +18,9 @@
   --radius: 18px; --radius-sm: 10px;
   --shadow: 0 1px 2px rgba(16, 18, 30, .04), 0 8px 24px rgba(16, 18, 30, .06);
   --shadow-lg: 0 2px 4px rgba(16, 18, 30, .04), 0 24px 60px rgba(16, 18, 30, .12);
-  --display: "Inter Tight", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Space Grotesk", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, monospace;
   color-scheme: light;
 }
 /* Dark: the homepage's dark colours. Written twice: once for "System" on a dark system, once for "Dark". */
@@ -533,3 +534,38 @@ fieldset:disabled .step { opacity: .55; }
    on the badge is 4.6:1 or more. --need-ink (the testers meter) is set with the theme colours at the top. */
 .card.need { border: 2px solid transparent; background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #38bdf8 0%, #2f8cff 50%, #6366f1 100%) border-box; box-shadow: 0 6px 22px rgba(47, 140, 255, .16); }
 @keyframes need-shine { 0%, 62% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+
+/* Vice Style palette shared with the homepage, regardless of the saved light/dark preference. */
+:root, :root[data-theme="light"], :root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #f7f0f5; --ink-2: #d7cbd2; --muted: #aa9ba4; --faint: #796c74;
+  --line: rgba(255, 123, 0, .2); --line-2: rgba(255, 123, 0, .36); --soft: #1a1420;
+  --bg: #110d17; --page: #08060c; --field: #100b14;
+  --violet: #ff2a85; --pink: #ff2a85; --orange: #ff7b00; --gold: #ff9e2c;
+  --accent: #ff7b00; --on-accent: #08060c; --accent-tint: rgba(255, 42, 133, .12); --accent-ring: rgba(255, 123, 0, .3);
+  --rule-bg: #21140e; --rule-line: rgba(255, 123, 0, .38); --rule-ink: #ffb15c;
+  --ok-bg: #10231a; --ok-line: #286448; --need-ink: #ff9e2c;
+  --grad: linear-gradient(100deg, #ff2a85, #ff7b00);
+  --btn-grad: linear-gradient(120deg, #ff2a85, #ff7b00);
+  --shadow: 0 8px 28px rgba(0, 0, 0, .32); --shadow-lg: 0 18px 50px rgba(0, 0, 0, .45);
+}
+body { background: #08060c; }
+.card.need { background: linear-gradient(var(--bg), var(--bg)) padding-box, linear-gradient(120deg, #ff2a85 0%, #ff7b00 100%) border-box; box-shadow: 0 6px 22px rgba(255, 42, 133, .16); }
+.need-track { background: color-mix(in srgb, #ff7b00 14%, var(--soft)); }
+.need-track i { background: linear-gradient(90deg, #ff2a85, #ff7b00); }
+.need-meter.is-next .need-track { box-shadow: 0 0 0 1.5px color-mix(in srgb, #ff7b00 70%, transparent); }
+
+/* Vice Daylight also applies to the standalone Lab route. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ink: #141024; --ink-2: #302b3e; --muted: #625d70; --faint: #817b8e;
+  --line: #ded9e7; --line-2: #c7bfd2; --soft: #ece9f2;
+  --bg: #fff; --page: #f6f4fa; --field: #fff;
+  --accent: #c84b00; --on-accent: #fff; --accent-tint: rgba(255,42,133,.08); --accent-ring: rgba(255,123,0,.28);
+  --rule-bg: #fff5e9; --rule-line: rgba(255,123,0,.38); --rule-ink: #8f4000;
+  --ok-bg: #eaf8f0; --ok-line: #b8e1c9; --need-ink: #a94c00;
+  --shadow: 0 2px 5px rgba(34,20,48,.05),0 10px 28px rgba(34,20,48,.07);
+  --shadow-lg: 0 4px 12px rgba(34,20,48,.06),0 24px 54px rgba(34,20,48,.12);
+}
+:root[data-theme="light"] body { background: #f6f4fa; color: #141024; }
+:root[data-theme="light"] .card.need { background: linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#ff2a85,#ff7b00) border-box; }

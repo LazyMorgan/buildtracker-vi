@@ -1,4 +1,4 @@
-# Builds the PortWatch Lab server layout (fluxer/server-template.json) in an existing Fluxer server.
+# Builds the Build Tracker Lab server layout (fluxer/server-template.json) in an existing Fluxer server.
 # Works in Windows PowerShell 5.1, no installs. Safe to re-run: it finds roles and channels by name and
 # updates them instead of making copies.
 #
@@ -274,10 +274,10 @@ foreach ($cat in $template.categories) {
     }
     if ($ch.webhook) {
       $hooks = @(Invoke-Fluxer GET "/channels/$($x.id)/webhooks")
-      $h = $hooks | Where-Object { $_.name -eq 'PortWatch Lab' } | Select-Object -First 1
-      if (-not $h) { $h = Invoke-Fluxer POST "/channels/$($x.id)/webhooks" @{ name = 'PortWatch Lab' } }
+      $h = $hooks | Where-Object { $_.name -eq 'Build Tracker Lab' } | Select-Object -First 1
+      if (-not $h) { $h = Invoke-Fluxer POST "/channels/$($x.id)/webhooks" @{ name = 'Build Tracker Lab' } }
       # A listed webhook may come back without its token: keep the address saved on the first run then.
-      $out.webhooks[$ch.webhook] = if ($h.token) { "$Api/webhooks/$($h.id)/$($h.token)" } elseif ($prevIds.webhooks.($ch.webhook)) { [string]$prevIds.webhooks.($ch.webhook) } else { "(token not returned: delete the 'PortWatch Lab' webhook in #$($ch.name) and re-run)" }
+      $out.webhooks[$ch.webhook] = if ($h.token) { "$Api/webhooks/$($h.id)/$($h.token)" } elseif ($prevIds.webhooks.($ch.webhook)) { [string]$prevIds.webhooks.($ch.webhook) } else { "(token not returned: delete the 'Build Tracker Lab' webhook in #$($ch.name) and re-run)" }
     }
   }
 }

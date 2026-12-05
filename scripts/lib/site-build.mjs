@@ -5,9 +5,10 @@
 
 import { esc, NEWS_ID_RE, articlePath, coverHtml, newsTime, byNewest, noticesHtml } from '../../assets/js/news-shared.js';
 
-export const SITE_URL = 'https://portwatch-vi.xyz/';
-const SITE_NAME = 'PortWatch VI';
-const SOCIAL_IMAGE = `${SITE_URL}assets/img/social-miami.jpg`;
+const configuredSiteUrl = typeof process !== 'undefined' ? process.env.SITE_URL : '';
+export const SITE_URL = new URL(configuredSiteUrl || 'http://localhost:8080/').toString().replace(/\/$/, '') + '/';
+const SITE_NAME = 'Build Tracker VI';
+const SOCIAL_IMAGE = `${SITE_URL}assets/img/social-build-tracker.png`;
 // IndexNow lets Bing, Yandex and others know a URL changed, without an account. The key is public by
 // design: it's served as <key>.txt so the search engines can check the ping came from this site.
 export const INDEXNOW_KEY = '0ab068a65fdde3463a6633b508a2fae0';
@@ -17,7 +18,7 @@ export const INDEXNOW_KEY = '0ab068a65fdde3463a6633b508a2fae0';
 const articleUrl = (n) => `${SITE_URL}${articlePath(n).replace(/\.html$/, '')}`;
 const isDay = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '');
 const httpsOnly = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || '') ? u : null);
-const fmtDay = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fmtDay = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 // Static pages can't know the reader's time zone, so a post's time is shown in UTC ("25 November 2026, 11:02 UTC").
 const fmtWhen = (n) => {
   const at = newsTime(n);
@@ -27,6 +28,7 @@ const fmtWhen = (n) => {
   return `${fmtDay(at.slice(0, 10))}, ${hm} UTC`;
 };
 const whenTag = (n) => `<time datetime="${esc(newsTime(n) || n.date)}">${esc(fmtWhen(n))}</time>`;
+const categoryLabel = (category) => ({ Leak: 'Vazamento', Takedown: 'Remoção', Security: 'Segurança', Legal: 'Jurídico', Safety: 'Proteção', Lab: 'Laboratório', Port: 'Portabilidade', Official: 'Oficial' }[category] || category);
 const jsonLd = (o) => JSON.stringify(o, null, 1).replace(/</g, '\\u003c');
 const isoTime = (s) => { const t = Date.parse(s || ''); return Number.isFinite(t) ? new Date(t).toISOString() : null; };
 
@@ -38,16 +40,12 @@ export function publishableNews(data) {
     .sort(byNewest);
 }
 
-const BRAND = `<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset=".55" stop-color="#ff2e7e"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>
-          <circle cx="16" cy="16" r="12" fill="none" stroke="#eceef3" stroke-width="5"/>
-          <circle cx="16" cy="16" r="12" fill="none" stroke="url(#bm)" stroke-width="5" stroke-linecap="round" stroke-dasharray="52 76" transform="rotate(-90 16 16)"/>
-        </svg>`;
+const BRAND = `<span class="brand-mark brand-badge" aria-hidden="true">VI</span>`;
 
 // Article pages live in news/, so every site link is relative to the parent folder.
 function shell({ title, description, canonical, ogType = 'website', image, imageIsSocial, head = '', main, track }) {
   return `<!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -64,27 +62,27 @@ function shell({ title, description, canonical, ogType = 'website', image, image
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">` : ''}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" type="application/rss+xml" title="PortWatch VI news" href="${SITE_URL}news/feed.xml">
+  <meta name="theme-color" content="#08060c">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="alternate" type="application/rss+xml" title="Notícias do Build Tracker VI" href="${SITE_URL}news/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="../assets/css/style.css">
   <script src="../assets/js/theme.js"></script>${head}
 </head>
 <body class="page-news">
   <header class="nav is-scrolled">
     <div class="wrap nav-inner">
-      <a class="brand" href="../" aria-label="PortWatch VI home">
+      <a class="brand" href="../" aria-label="Build Tracker VI home">
         ${BRAND}
-        <span>PortWatch<b>VI</b></span>
+        <span>Build Tracker<b>VI</b></span>
       </a>
-      <nav class="nav-links" aria-label="Sections">
-        <a href="../#race">Race</a>
-        <a href="./" class="is-current">News</a>
-        <a href="../#method">Scoring</a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="../#race">Corrida</a>
+        <a href="./" class="is-current">Notícias</a>
+        <a href="../#method">Pontuação</a>
       </nav>
     </div>
   </header>
@@ -96,12 +94,12 @@ ${main}
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
-        <a class="brand brand-sm" href="../"><span>PortWatch<b>VI</b></span></a>
-        <p>Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No game files, keys or executables are hosted or linked here.</p>
+        <a class="brand brand-sm" href="../"><span>Build Tracker<b>VI</b></span></a>
+        <p>Um painel comunitário independente para acompanhar compatibilidade e recompilação no PC. Marcas e jogos pertencem aos seus titulares. Não hospedamos nem indicamos arquivos, chaves ou executáveis vazados.</p>
       </div>
       <div class="footer-meta">
-        <p><a href="../">Does GTA VI run on PC yet? See the live tracker.</a></p>
-        <p><a href="feed.xml">News RSS feed</a></p>
+        <p><a href="../">Voltar ao painel de compatibilidade.</a></p>
+        <p><a href="feed.xml">Feed RSS de notícias</a></p>
       </div>
     </div>
   </footer>
@@ -117,7 +115,7 @@ ${main}
 // Cover art sits under the photo, so a photo that fails to load (hotlink blocked, gone) shows the cover instead.
 function media(n, cls = '') {
   const img = httpsOnly(n.image?.url);
-  return `<div class="story-media page-media ${cls}">${coverHtml(n.category)}${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="story-cat">${esc(n.category)}</span></div>`;
+  return `<div class="story-media page-media ${cls}">${coverHtml(n.category)}${img ? `<img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="story-cat">${esc(categoryLabel(n.category))}</span></div>`;
 }
 
 const card = (n, small) => `
@@ -159,33 +157,33 @@ function articlePage(n, others) {
   const credit = n.image?.credit && img
     ? `Image: ${httpsOnly(n.image.link) ? `<a href="${esc(httpsOnly(n.image.link))}" target="_blank" rel="noopener">${esc(n.image.credit)}</a>` : esc(n.image.credit)}. `
     : '';
-  const byline = n.by === 'claude' ? 'Written automatically by Claude from the linked sources.'
-    : n.by === 'report' ? 'Reported by PortWatch; not yet confirmed by a public source.'
-    : n.by === 'announcement' ? 'An announcement from PortWatch about the site itself.'
-    : 'Written by PortWatch from the linked sources.';
+  const byline = n.by === 'claude' ? 'Texto preparado automaticamente a partir das fontes vinculadas.'
+    : n.by === 'report' ? 'Apuração do Build Tracker; ainda sem confirmação por fonte pública.'
+    : n.by === 'announcement' ? 'Comunicado do Build Tracker sobre o próprio painel.'
+    : 'Texto do Build Tracker baseado nas fontes vinculadas.';
   const more = others.slice(0, 6);
-  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch VI</a><span aria-hidden="true">/</span><a href="./">News</a></nav>
+  const main = `    <nav class="crumbs" aria-label="Caminho"><a href="../">Build Tracker VI</a><span aria-hidden="true">/</span><a href="./">Notícias</a></nav>
     <article class="reader reader-page">
       ${media(n)}
       <div class="reader-inner">
-        <p class="meta">${esc(n.category)} · ${whenTag(n)}</p>
+        <p class="meta">${esc(categoryLabel(n.category))} · ${whenTag(n)}</p>
         <h1>${esc(n.title)}</h1>
         ${n.dek ? `<p class="dek">${esc(n.dek)}</p>` : ''}
         <div class="article">
           ${(n.body || []).map((p, i) => `<p>${esc(p)}</p>${i === 0 ? noticesHtml(n) : ''}`).join('\n          ')}
         </div>
         <div class="sources">
-          <h2>${n.by === 'announcement' ? 'Links' : 'Sources'}</h2>
+          <h2>${n.by === 'announcement' ? 'Links' : 'Fontes'}</h2>
           <ul>${(n.sources || []).map(sourceItem).join('')}</ul>
           <p class="fine">${credit}${byline}</p>
         </div>
       </div>
     </article>
 ${more.length ? `    <section class="more-news" aria-labelledby="more-title">
-      <h2 class="mini-title" id="more-title">More news</h2>
+      <h2 class="mini-title" id="more-title">Mais notícias</h2>
       <div class="news-list">${more.map((o) => card(o, true)).join('')}
       </div>
-      <p><a class="more-link" href="./">All news</a> <a class="more-link" href="../">Live tracker</a></p>
+      <p><a class="more-link" href="./">Todas as notícias</a> <a class="more-link" href="../">Painel principal</a></p>
     </section>` : ''}`;
   return shell({
     title: `${n.title} · ${SITE_NAME}`,
@@ -206,29 +204,29 @@ ${more.length ? `    <section class="more-news" aria-labelledby="more-title">
 
 function archivePage(news) {
   const url = `${SITE_URL}news/`;
-  const description = 'Every PortWatch VI story about the leaked GTA VI build and PC ports: takedowns, legal news, scams and real port milestones, with links to the original reporting.';
+  const description = 'Atualizações do Build Tracker VI sobre compatibilidade de GTA VI no PC, remoções, segurança e marcos técnicos, com links para as fontes originais.';
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'PortWatch VI news',
+    name: 'Notícias do Build Tracker VI',
     description,
     url,
     isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL },
     mainEntity: { '@type': 'ItemList', itemListElement: news.map((n, i) => ({ '@type': 'ListItem', position: i + 1, url: articleUrl(n) })) },
   };
-  const main = `    <nav class="crumbs" aria-label="Breadcrumb"><a href="../">PortWatch VI</a><span aria-hidden="true">/</span><span>News</span></nav>
+  const main = `    <nav class="crumbs" aria-label="Caminho"><a href="../">Build Tracker VI</a><span aria-hidden="true">/</span><span>Notícias</span></nav>
     <div class="section-head">
       <div>
-        <p class="kicker">What's happening</p>
-        <h1 class="page-title">GTA VI on PC: the news</h1>
-        <p class="sub">The moves that matter around the leak: takedowns, confirmed leaks, legal news and scams. Short summaries in our own words, with links to the original reporting.</p>
+        <p class="kicker">DIÁRIO DE COMPATIBILIDADE</p>
+        <h1 class="page-title">Notícias e atualizações</h1>
+        <p class="sub">Acompanhe mudanças no cenário, alertas de segurança e novos marcos técnicos, sempre com referências para consulta.</p>
       </div>
-      <a class="more-link" href="feed.xml">RSS feed</a>
+      <a class="more-link" href="feed.xml">Feed RSS</a>
     </div>
-    <div class="archive">${news.map((n) => card(n, false)).join('') || '\n      <p class="empty">No stories yet.</p>'}
+    <div class="archive">${news.map((n) => card(n, false)).join('') || '\n      <p class="empty">Ainda não há notícias publicadas.</p>'}
     </div>`;
   return shell({
-    title: `GTA VI on PC news: leaks, takedowns and port progress · ${SITE_NAME}`,
+    title: `Notícias e atualizações · ${SITE_NAME}`,
     description,
     canonical: url,
     image: SOCIAL_IMAGE,
@@ -255,10 +253,10 @@ function rssFeed(news, updated) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>PortWatch VI news</title>
+  <title>Notícias do Build Tracker VI</title>
   <link>${SITE_URL}news/</link>
-  <description>Takedowns, leaks, legal news, scams and real progress on running GTA VI on PC.</description>
-  <language>en</language>
+  <description>Compatibilidade de GTA VI no PC, marcos técnicos, segurança e atualizações do Build Tracker VI.</description>
+  <language>pt-BR</language>
   <lastBuildDate>${new Date(updated || Date.now()).toUTCString()}</lastBuildDate>
   <atom:link href="${SITE_URL}news/feed.xml" rel="self" type="application/rss+xml"/>
 ${items}

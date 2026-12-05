@@ -1,6 +1,6 @@
 name: Lab scoring
 
-# Turns PortWatch Lab reports into the site's scores (data/community.json) about every 15 minutes, and once an
+# Turns Build Tracker Lab reports into the site's scores (data/community.json) about every 15 minutes, and once an
 # hour sends testers' new levels and points back to the Lab. Does nothing until the LAB_ADMIN_TOKEN secret
 # exists (see LAB.md). It never touches data/tracker.json.
 #

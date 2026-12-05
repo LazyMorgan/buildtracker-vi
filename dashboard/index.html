@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#ffffff">
-  <title>Dashboard · PortWatch VI (private)</title>
+  <title>Dashboard · Build Tracker VI (private)</title>
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
 <body>
   <header class="nav is-scrolled">
     <div class="wrap nav-inner">
-      <a class="brand" href="../"><span>PortWatch<b>VI</b></span></a>
+      <a class="brand" href="../"><span>Build Tracker<b>VI</b></span></a>
       <span class="db-badge">Private dashboard</span>
       <span class="nav-updated" id="db-status">Not signed in</span>
       <button class="toggle" id="db-signout" hidden>Sign out</button>
@@ -38,7 +38,7 @@
     <!-- Works without the Supabase sign-in: publishing commits data/pinned.json through GitHub (pinned-editor.js). -->
     <section class="card db-panel db-pin" aria-labelledby="pin-editor-title">
       <h3 id="pin-editor-title">Pinned message <span id="pin-state" class="db-pill">…</span></h3>
-      <p class="fine">Everyone sees it on the homepage, under the countdown, signed 4lwayz. Publishing commits it to GitHub and the site shows it about 2 minutes later.</p>
+      <p class="fine">Everyone sees it on the homepage, under the countdown, signed Build Tracker VI — LazyMorgan. Publishing commits it to GitHub and the site shows it about 2 minutes later.</p>
       <div class="db-pin-grid">
         <form id="pin-form" class="db-pin-form">
           <textarea id="pin-input" rows="6" placeholder="Write a message for everyone on the site. Line breaks and https:// links work."></textarea>
@@ -67,7 +67,7 @@
             <div class="pin-msg">
               <span class="pin-avatar"><b aria-hidden="true">4</b></span>
               <div class="pin-bubble">
-                <p class="pin-head"><b class="pin-name">4lwayz</b><span class="pin-badge">Creator</span><time class="pin-time"></time></p>
+                <p class="pin-head"><b class="pin-name">Build Tracker VI — LazyMorgan</b><span class="pin-badge">Criador</span><time class="pin-time"></time></p>
                 <p class="pin-text"></p>
               </div>
             </div>
@@ -79,7 +79,7 @@
         <summary>GitHub token: <span id="pin-token-state">not set</span></summary>
         <ol class="fine">
           <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
-          <li>Repository access: <b>Only select repositories</b> → <b>4lwayz/portwatch-vi</b>.</li>
+          <li>Repository access: <b>Only select repositories</b> → <b>LazyMorgan/buildtracker-vi</b>.</li>
           <li>Permissions → Repository permissions → <b>Contents: Read and write</b>. Nothing else.</li>
           <li>Generate it, copy it and paste it here. It's kept in this browser on this PC and sent only to GitHub.</li>
         </ol>
@@ -129,7 +129,7 @@
     </section>
     </div>
 
-    <!-- PortWatch Lab (lab-tab.js): reads the Lab API with the Lab admin token, not the Supabase sign-in. -->
+    <!-- Build Tracker Lab (lab-tab.js): reads the Lab API with the Lab admin token, not the Supabase sign-in. -->
     <div id="panel-lab" class="db-lab" role="tabpanel" aria-labelledby="tab-lab" hidden>
       <details class="card db-panel db-pin-token db-lab-token" id="lab-token-box">
         <summary>Lab admin token: <span id="lab-token-state">not set</span></summary>

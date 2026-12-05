@@ -5,11 +5,11 @@
 // kept in this browser's localStorage on this PC. It's sent only to api.github.com.
 import { fillPinned, PINNED_MAX, pinnedGif, pinnedCta, gifFromLink } from '../assets/js/pinned.js';
 
-const REPO = '4lwayz/portwatch-vi';
+const REPO = 'LazyMorgan/buildtracker-vi';
 const FILE = 'data/pinned.json';
 const API = `https://api.github.com/repos/${REPO}/contents/${FILE}`;
 const TOKEN_KEY = 'pw-gh-token';
-const DEFAULTS = { show: false, name: '4lwayz', avatar: 'assets/img/4lwayz-2.jpg', text: '', updated: null };
+const DEFAULTS = { show: false, name: 'Build Tracker VI — LazyMorgan', avatar: '', text: '', updated: null };
 
 const $ = (s) => document.querySelector(s);
 const ago = (iso) => {

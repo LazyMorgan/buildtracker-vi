@@ -1,37 +1,35 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="meta.title">PortWatch VI: Does GTA VI run on PC yet?</title>
-  <meta name="description" content="Live tracker of every community effort to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC, scored from groundwork to a game you can play to the end.">
-  <link rel="canonical" href="https://portwatch-vi.xyz/">
+  <title data-i18n="meta.title">Build Tracker VI — compatibilidade de PC em tempo real</title>
+  <meta name="description" content="Acompanhe testes da comunidade, compatibilidade e recompilações de GTA VI para PC.">
+  <link rel="canonical" href="http://localhost:8080/">
   <meta name="robots" content="max-image-preview:large">
-  <meta property="og:site_name" content="PortWatch VI">
+  <meta property="og:site_name" content="Build Tracker VI">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://portwatch-vi.xyz/">
-  <meta property="og:title" content="Does GTA VI run on PC yet?">
-  <meta property="og:description" content="Every serious recompilation and emulation effort, scored on one ladder. Updated every 3 hours.">
-  <meta property="og:image" content="https://portwatch-vi.xyz/assets/img/social-miami.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Does GTA VI run on PC yet? PortWatch VI, a live tracker of every PC port effort">
+  <meta property="og:url" content="http://localhost:8080/">
+  <meta property="og:title" content="Build Tracker VI — compatibilidade de PC em tempo real">
+  <meta property="og:description" content="Testes, versões e progresso da comunidade reunidos em um só painel.">
+  <meta property="og:image" content="http://localhost:8080/assets/img/social-build-tracker.png">
+  <meta property="og:image:width" content="1732">
+  <meta property="og:image:height" content="928">
+  <meta property="og:image:alt" content="Build Tracker VI — live tracker of community PC compatibility and recompilation efforts">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" type="application/rss+xml" title="PortWatch VI news" href="news/feed.xml">
+  <meta name="theme-color" content="#08060c">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="alternate" type="application/rss+xml" title="Build Tracker VI news" href="news/feed.xml">
   <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "WebSite", "name": "PortWatch VI", "alternateName": "Does GTA VI run on PC yet?",
-     "url": "https://portwatch-vi.xyz/",
-     "description": "Live tracker of every community effort to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC."}
+    {"@context": "https://schema.org", "@type": "WebSite", "name": "Build Tracker VI", "alternateName": "Painel comunitário de compatibilidade para PC",
+     "url": "http://localhost:8080/",
+     "description": "Acompanhe testes da comunidade, compatibilidade e recompilações de GTA VI para PC."}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Google Fonts loads without holding up the page: mainland China blocks it, and as a plain stylesheet it kept
-       the page blank there until the request timed out. Until Inter arrives (or if it never does) the system font shows. -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet"></noscript>
-  <link rel="preload" as="image" href="assets/img/hero-miami.jpg" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" as="image" href="assets/img/vc-paisagem.jpg" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/theme.js"></script>
   <script type="module" src="assets/js/app.js"></script>
@@ -41,24 +39,20 @@
 
   <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="PortWatch VI home" data-i18n-attr="aria-label:nav.home">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset=".55" stop-color="#ff2e7e"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs>
-          <circle cx="16" cy="16" r="12" fill="none" stroke="#eceef3" stroke-width="5"/>
-          <circle cx="16" cy="16" r="12" fill="none" stroke="url(#bm)" stroke-width="5" stroke-linecap="round" stroke-dasharray="52 76" transform="rotate(-90 16 16)"/>
-        </svg>
-        <span>PortWatch<b>VI</b></span>
+      <a class="brand" href="#top" aria-label="Build Tracker VI home" data-i18n-attr="aria-label:nav.home">
+        <span class="brand-mark brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 2 29 9.5v13L16 30 3 22.5v-13L16 2Z"/><path d="m10 11 4 10 4-10m-2 0h5"/></svg></span>
+        <span class="brand-name">Build Tracker<b>VI</b></span><code class="brand-version">v2.0</code>
       </a>
-      <nav class="nav-links" aria-label="Sections" data-i18n-attr="aria-label:nav.sections">
-        <a href="#race" data-i18n="nav.race">Race</a>
-        <a href="#news" data-i18n="nav.news">News</a>
-        <a href="#watchlist" data-i18n="nav.watchlist">Watchlist</a>
-        <a href="#toolkit" data-i18n="nav.toolkit">Toolkit</a>
-        <a href="#method" data-i18n="nav.scoring">Scoring</a>
+      <nav class="nav-links" aria-label="Seções" data-i18n-attr="aria-label:nav.sections">
+        <a href="#race" class="is-current" data-i18n="nav.race">Corrida</a>
+        <a href="#news" data-i18n="nav.news">Notícias</a>
+        <a href="#watchlist" data-i18n="nav.watchlist">Em observação</a>
+        <a href="#toolkit" data-i18n="nav.toolkit">Ferramentas</a>
+        <a href="#method" data-i18n="nav.scoring">Pontuação</a>
         <!-- The Lab is a page of its own, so its tab wears the Lab's colours. -->
         <a class="nav-lab" href="lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5M10.5 3v6.1L5 18.2A1.9 1.9 0 0 0 6.6 21h10.8a1.9 1.9 0 0 0 1.6-2.8L13.5 9.1V3"/><path d="M7.6 14.5h8.8"/><circle cx="10.4" cy="17.4" r=".9"/><circle cx="13.8" cy="16.6" r=".6"/></svg><span data-i18n="nav.lab">Lab</span></a>
       </nav>
-      <span class="nav-updated" id="nav-updated" data-i18n="common.loading">Loading…</span>
+      <div class="nav-utilities"><span class="nav-updated" id="nav-updated" data-i18n="common.loading">Loading…</span></div>
     </div>
   </header>
 
@@ -140,32 +134,22 @@
             <!-- <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero.live">Live tracker</span></p> -->
             <!-- <p class="watching" id="watching" title="Active in the last 5 minutes" data-i18n-attr="title:hero.watchingTitle" hidden></p> -->
             <div class="hero-ctas">
-              <!-- Linked by numeric account ID, so it survives a name or handle change. Don't swap in a handle. -->
-              <a class="follow-x" href="https://x.com/intent/user?user_id=1132278337295069184" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.62 21.5-7.47-10.9 6.97-8.1H18.7l-5.62 6.54L8.6 2.5H2.48L9.68 13l-7.3 8.5H4.8l5.96-6.93 4.76 6.93zM7.8 4.03l10.93 15.94H16.3L5.38 4.03z"/></svg>
-                <span data-i18n="hero.followX">Follow on X</span>
-              </a>
-              <a class="star-gh" href="https://github.com/4lwayz/portwatch-vi" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
-                <span data-i18n="hero.starGh">Star on GitHub</span>
-                <svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.2 3.5 14.6l.9-5L.8 6.1l5-.7z"/></svg>
-              </a>
-              <!-- Invite to the PortWatch Lab server on Fluxer (opens #welcome, no expiry; checked 2026-11-29).
-                   The mark is Fluxer's own, from fluxer.com's logo. -->
-              <a class="join-fx" href="https://fluxer.gg/OnlxqoHf" target="_blank" rel="noopener">
-                <svg viewBox="0 0 512 512" aria-hidden="true"><path d="M256 0c141.385 0 256 114.615 256 256S397.385 512 256 512 0 397.385 0 256 114.615 0 256 0Zm-68.47 266.057c-15.543 0-30.324 3.505-44.343 10.514-13.866 7.01-25.143 18.21-33.828 33.6-5.616 10.129-9.318 22.403-11.1061 36.822-1.6543 13.341 9.5761 24.207 23.0181 24.207 13.778 0 24.065-11.574 27.402-24.941 1.891-7.579 4.939-13.589 9.142-18.03 8.076-8.534 18.286-12.8 30.629-12.8 8.229 0 15.772 2.057 22.629 6.171 6.857 3.962 15.771 10.743 26.742 20.343 16.762 14.781 31.544 25.524 44.344 32.228 12.8 6.553 26.971 9.829 42.514 9.829 15.543 0 30.324-3.505 44.343-10.514 14.019-7.01 25.371-18.21 34.057-33.6 5.738-10.168 9.448-22.497 11.129-36.987 1.543-13.302-9.704-24.042-23.096-24.042-13.863.001-24.202 11.704-27.888 25.07-1.797 6.515-4.512 12.025-8.145 16.53-7.619 9.448-18.057 14.172-31.314 14.172-8.229 0-15.696-1.982-22.4-5.943-6.553-4.115-15.543-10.972-26.972-20.572-16.914-14.171-31.772-24.685-44.572-31.543-12.647-7.009-26.742-10.514-42.285-10.514Zm0-138.057c-15.543 0-30.324 3.505-44.343 10.514-13.866 7.01-25.143 18.21-33.828 33.6-5.616 10.129-9.318 22.403-11.1061 36.821-1.6544 13.341 9.5761 24.207 23.0181 24.208 13.778 0 24.065-11.574 27.402-24.941 1.891-7.579 4.939-13.589 9.142-18.031 8.076-8.533 18.286-12.8 30.629-12.8 8.229 0 15.772 2.058 22.629 6.172 6.857 3.962 15.771 10.743 26.742 20.343 16.762 14.781 31.544 25.524 44.344 32.228 12.8 6.553 26.971 9.829 42.514 9.829 15.543 0 30.324-3.505 44.343-10.514 14.019-7.01 25.371-18.21 34.057-33.6 5.738-10.168 9.448-22.497 11.129-36.987 1.543-13.303-9.704-24.042-23.096-24.042-13.863 0-24.202 11.704-27.888 25.07-1.797 6.515-4.512 12.025-8.145 16.53-7.619 9.448-18.057 14.171-31.314 14.171-8.229 0-15.696-1.981-22.4-5.942-6.553-4.115-15.543-10.972-26.972-20.572-16.914-14.171-31.772-24.686-44.572-31.543C217.168 131.505 203.073 128 187.53 128Z"/></svg>
-                <span data-i18n="hero.joinFx">Join our Fluxer</span>
-              </a>
+              <a class="star-gh" href="https://github.com/LazyMorgan/buildtracker-vi" target="_blank" rel="noopener" aria-label="Build Tracker VI no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.4.7 0-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.8-3.6 4 .3.3.6.8.6 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0Z"/></svg><span>Nosso GitHub</span><svg class="star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .8l2.2 4.6 5 .7-3.6 3.5.9 5L8 12.2 3.5 14.6l.9-5L.8 6.1l5-.7z"/></svg></a>
+              <a class="follow-x" href="#corrida" aria-label="Ver Corrida"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="#000" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ver Corrida</span></a>
+              <a class="join-fx" href="lab/#builds" aria-label="Build Tracker Lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5M10.5 3v6.1L5 18.2A1.9 1.9 0 0 0 6.6 21h10.8a1.9 1.9 0 0 0 1.6-2.8L13.5 9.1V3M7.6 14.5h8.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.4" cy="17.4" r=".9"/><circle cx="13.8" cy="16.6" r=".6"/></svg><span>Build Tracker Lab</span></a>
             </div>
           </div>
-          <h1 data-i18n="hero.title">Does GTA VI run on&nbsp;PC&nbsp;yet?</h1>
+          <h1 data-i18n="hero.title">GTA VI já roda no PC?</h1>
           <p class="answer" id="answer" data-i18n="answer.notYet">Not yet.</p>
           <p class="lede" data-i18n="hero.lede">Every serious attempt to recompile, emulate or port the leaked Xbox Series build to PC, scored on one scale from groundwork to a game you can play to the end.</p>
-        </div>
 
+</div>
+
+
+        <div class="hero-status-strip">
         <div class="hero-side">
           <aside class="countdown" id="countdown" aria-live="polite">
-            <p class="cd-label"><span class="cd-pulse" aria-hidden="true"></span><span id="cd-title" data-i18n="cd.drop">Executable drop</span></p>
+            <p class="cd-label"><span class="cd-pulse" aria-hidden="true"></span><span id="cd-title" data-i18n="cd.drop">Status do executável</span></p>
             <div class="cd-digits" id="cd-digits">
               <div><span id="cd-d">--</span><small data-i18n="cd.days">days</small></div>
               <i>:</i>
@@ -186,23 +170,19 @@
               <span data-i18n="pin.label">Pinned</span>
             </p>
             <div class="pin-msg">
-              <span class="pin-avatar"><b aria-hidden="true">4</b></span>
+              <span class="pin-avatar"><b aria-hidden="true">B</b></span>
               <div class="pin-bubble">
-                <p class="pin-head"><b class="pin-name">4lwayz</b><span class="pin-badge" data-i18n="pin.badge">Creator</span><time class="pin-time"></time></p>
+                <p class="pin-head"><b class="pin-name">Build Tracker VI — LazyMorgan</b><span class="pin-badge">Criador</span><time class="pin-time"></time></p>
                 <p class="pin-text"></p>
               </div>
             </div>
           </aside>
         </div>
-      </div>
-      <p class="art-credit" id="art-credit"></p>
-    </section>
-
-    <section class="wrap overall-wrap" aria-labelledby="ov-title">
+        <section class="wrap overall-wrap" aria-labelledby="ov-title">
       <div class="card overall" id="overall">
         <div class="overall-head">
           <div class="ov-main">
-            <p class="kicker" id="ov-title" data-i18n="ov.title">Overall progress · community-tested in PortWatch Lab</p>
+            <p class="kicker" id="ov-title" data-i18n="ov.title">Panorama do Lab · resultados enviados pela comunidade</p>
             <div class="big-score"><span id="ov-score">0</span><span class="pct">%</span></div>
             <p class="ov-leader" id="ov-leader">&nbsp;</p>
           </div>
@@ -213,54 +193,59 @@
             <div class="ov-stat"><b id="ov-builds">-</b><small data-i18n="ov.builds">Builds ranked</small></div>
           </div>
         </div>
-        <!-- PortWatch Lab's community-tested scores (data/community.json), drawn by renderOverall in app.js. -->
+        <!-- Build Tracker Lab's community-tested scores (data/community.json), drawn by renderOverall in app.js. -->
+
+      </div>
+    </section>
+        </div>
+        <section class="milestone-banner" aria-label="Régua de marcos">
         <div class="mega" id="mega">
           <div class="mega-markers" id="mega-markers"></div>
           <div class="mega-track"><div class="mega-fill" id="mega-fill"></div><div class="mega-ticks" id="mega-ticks"></div></div>
           <div class="mega-labels" id="mega-labels"></div>
         </div>
         <p class="lab-foot" id="ov-foot"></p>
+        </section>
+        <section class="team-showcase" aria-label="Progresso da equipe — Project Duval">
+          <div class="team-bars" id="team-bars" hidden></div>
+        </section>
+
       </div>
-      <!-- Teams tracked on their own goals (teamBars in data/tracker.json), outside the race and the headline. Each card starts collapsed. -->
-      <div class="team-bars" id="team-bars" hidden></div>
+      <p class="art-credit" id="art-credit"></p>
     </section>
 
-    <section class="wrap section changes-section" id="changes" aria-labelledby="changes-title">
-      <div class="changes-card card">
-        <h2 class="mini-title" id="changes-title" data-i18n="changes.title">What changed</h2>
-        <ol class="changes" id="changes-list"></ol>
-      </div>
-    </section>
+
 
     <section class="wrap section" id="race" aria-labelledby="race-title">
+      <span id="corrida" aria-hidden="true"></span>
       <div class="section-head">
         <div>
-          <p class="kicker" data-i18n="race.kicker">Leaderboard</p>
-          <h2 id="race-title" data-i18n="race.title">The race</h2>
-          <p class="sub" data-i18n="race.sub">The builds being tested in PortWatch Lab, ranked by their community-tested score. Testers run each one at 1440p upscaled to 4K with no frame generation and report how far it gets, how fast it runs, how it looks and how much memory it needs.</p>
+          <p class="kicker" data-i18n="race.kicker">RANKING DE COMPATIBILIDADE</p>
+          <h2 id="race-title" data-i18n="race.title">A corrida</h2>
+          <p class="sub" data-i18n="race.sub">Cada versão passa pelos mesmos critérios de teste. Compare o avanço, o desempenho e a fidelidade visual; a pontuação resume resultados que outras pessoas podem conferir.</p>
         </div>
         <div class="controls">
           <!-- Ray tracing: each build in its better mode, or only RT on / RT off (renderRace in app.js). -->
           <div class="chips" id="rt-chips" role="group" aria-label="Ray tracing" data-i18n-attr="aria-label:race.rtLabel">
-            <button class="chip is-on" type="button" data-rt="" aria-pressed="true" data-i18n="race.rtBest" data-i18n-attr="title:race.rtBestTitle" title="Each build in whichever mode scores better">Best mode</button>
-            <button class="chip" type="button" data-rt="on" aria-pressed="false" data-i18n="race.rtOn">RT on</button>
-            <button class="chip" type="button" data-rt="off" aria-pressed="false" data-i18n="race.rtOff">RT off</button>
+            <button class="chip is-on" type="button" data-rt="" aria-pressed="true" data-i18n="race.rtBest" data-i18n-attr="title:race.rtBestTitle" title="Exibe cada versão no modo de ray tracing que alcançou a maior pontuação.">Melhor modo</button>
+            <button class="chip" type="button" data-rt="on" aria-pressed="false" data-i18n="race.rtOn">RT ligado</button>
+            <button class="chip" type="button" data-rt="off" aria-pressed="false" data-i18n="race.rtOff">RT desligado</button>
           </div>
           <!-- "Runs on": builds whose testers show they run on this card brand and/or system (labRunsOn in lab-engine.js).
                One brand and one system at most; a second click clears one. Remembered on this browser (bindControls in app.js). -->
-          <div class="chips runs-on" id="runs-on" role="group" aria-label="Runs on" data-i18n-attr="aria-label:race.runsOn">
-            <span class="runs-on-label" data-i18n="race.runsOn">Runs on</span>
+          <div class="chips runs-on" id="runs-on" role="group" aria-label="Roda em" data-i18n-attr="aria-label:race.runsOn">
+            <span class="runs-on-label" data-i18n="race.runsOn">Roda em</span>
             <button class="chip" type="button" data-gpu="AMD" aria-pressed="false">AMD</button>
             <button class="chip" type="button" data-gpu="NVIDIA" aria-pressed="false">NVIDIA</button>
             <span class="runs-on-sep" aria-hidden="true"></span>
             <button class="chip" type="button" data-os="Windows" aria-pressed="false">Windows</button>
             <button class="chip" type="button" data-os="Linux" aria-pressed="false">Linux</button>
           </div>
-          <label class="sort"><span data-i18n="race.sort">Sort</span>
+          <label class="sort"><span data-i18n="race.sort">Ordenar por</span>
             <select id="sort">
-              <option value="score" data-i18n="race.sortScore">Progress</option>
-              <option value="testers" data-i18n="race.sortTesters">Testers</option>
-              <option value="fps" data-i18n="race.sortFps">Frame rate</option>
+              <option value="score" data-i18n="race.sortScore">Pontuação</option>
+              <option value="testers" data-i18n="race.sortTesters">Nº de testadores</option>
+              <option value="fps" data-i18n="race.sortFps">FPS médio</option>
             </select>
           </label>
         </div>
@@ -268,43 +253,54 @@
       <ol class="race" id="race-list"></ol>
     </section>
 
+    <section class="wrap section changes-section" id="changes" aria-labelledby="changes-title">
+      <div class="changes-card card">
+        <h2 class="mini-title" id="changes-title" data-i18n="changes.title">Atualizações da comunidade</h2>
+        <ol class="changes" id="changes-list"></ol>
+      </div>
+    </section>
+
+    <section class="wrap section" id="watchlist" aria-labelledby="watch-title">
+      <div class="section-head">
+        <div>
+          <p class="kicker" data-i18n="watch.kicker">SINAIS EM OBSERVAÇÃO</p>
+          <h2 id="watch-title" data-i18n="watch.title">Em observação</h2>
+          <p class="sub" data-i18n="watch.sub">Aqui ficam projetos em começo de atividade, pausados ou que seguem outro caminho. As medições de RT mudam quando novos testes são enviados.</p>
+        </div>
+      </div>
+      <details class="fold">
+        <summary class="more-link" id="watch-toggle"></summary>
+        <div class="watch card" id="watch-list" aria-label="Projetos em observação" data-i18n-attr="aria-label:watch.title"></div>
+      </details>
+    </section>
+
     <section class="wrap section" id="news" aria-labelledby="news-title">
       <div class="section-head">
         <div>
-          <p class="kicker" data-i18n="news.kicker">What's happening</p>
-          <h2 id="news-title" data-i18n="news.title">News</h2>
-          <p class="sub" data-i18n="news.sub">The moves that matter around the leak: takedowns, confirmed leaks, legal news and scams. Short summaries in our own words, with links to the original reporting.</p>
+          <p class="kicker" data-i18n="news.kicker">SINAL DE ATUALIZAÇÃO</p>
+          <h2 id="news-title" data-i18n="news.title">Notícias</h2>
+          <p class="sub" data-i18n="news.sub">Acompanhe mudanças nos projetos, comunicados, alertas de segurança e avanços técnicos, sempre com referências para consultar a origem.</p>
         </div>
-        <a class="more-link" href="news/" data-i18n="news.all">All news</a>
+        <a class="more-link" href="news/" data-i18n="news.all">Arquivo de notícias</a>
       </div>
       <div class="news" id="news-list"></div>
     </section>
 
     <dialog class="reader" id="reader" aria-labelledby="reader-title">
-      <button class="reader-close" id="reader-close" aria-label="Close article" data-i18n-attr="aria-label:news.close">×</button>
+      <button class="reader-close" id="reader-close" aria-label="Fechar notícia" data-i18n-attr="aria-label:news.close">×</button>
       <div id="reader-body"></div>
     </dialog>
 
-    <section class="wrap section" id="watchlist" aria-labelledby="watch-title">
-      <div class="section-head">
-        <div>
-          <p class="kicker" data-i18n="watch.kicker">Further back</p>
-          <h2 id="watch-title" data-i18n="watch.title">Watchlist</h2>
-          <p class="sub" data-i18n="watch.sub">Projects further back: early, stalled or taking a different route. They move up to the race when they catch up with the leaders.</p>
-        </div>
-      </div>
-      <details class="fold">
-        <summary class="more-link" id="watch-toggle"></summary>
-        <div class="watch card" id="watch-list" role="table" aria-label="Watchlist" data-i18n-attr="aria-label:watch.title"></div>
-      </details>
-    </section>
+
+
+
 
     <section class="wrap section" id="toolkit" aria-labelledby="tool-title">
       <div class="section-head">
         <div>
-          <p class="kicker" data-i18n="tools.kicker">The asset side</p>
-          <h2 id="tool-title" data-i18n="tools.title">Toolkit</h2>
-          <p class="sub" data-i18n="tools.sub">These won't run the game, but every port leans on them: archive explorers, texture codecs and format notes.</p>
+          <p class="kicker" data-i18n="tools.kicker">BANCADA TÉCNICA</p>
+          <h2 id="tool-title" data-i18n="tools.title">Ferramentas</h2>
+          <p class="sub" data-i18n="tools.sub">Recursos para examinar arquivos, shaders, texturas e as camadas que conectam o jogo ao PC.</p>
         </div>
       </div>
       <details class="fold">
@@ -316,18 +312,18 @@
     <section class="wrap section" id="method" aria-labelledby="method-title">
       <div class="section-head">
         <div>
-          <p class="kicker" data-i18n="method.kicker">Methodology</p>
-          <h2 id="method-title" data-i18n="method.title">How the progress bar works</h2>
-          <p class="sub" data-i18n="method.sub">One scale for every project, in two parts. Getting in is a ladder to 50%: groundwork fills the first 10%, then each step needs the one before it, up to Playable. Playing well fills the rest: how far you can play, how right it looks, how fast it runs and how long it keeps running. 100% is the whole game, finished.</p>
+          <p class="kicker" data-i18n="method.kicker">CRITÉRIOS DA NOTA</p>
+          <h2 id="method-title" data-i18n="method.title">Pontuação</h2>
+          <p class="sub" data-i18n="method.sub">A pontuação combina duas dimensões: até onde o jogo inicia e avança, e a qualidade dessa experiência. Marcos de execução, desempenho, imagem, memória e estabilidade compõem os 100 pontos.</p>
         </div>
       </div>
       <div class="method">
         <ol class="ladder-explain" id="ladder-explain"></ol>
         <div class="card gw-explain">
-          <h3 data-i18n="method.gwTitle">Groundwork, weighted</h3>
+          <h3 data-i18n="method.gwTitle">Preparação técnica</h3>
           <ul id="gw-explain"></ul>
-          <p class="fine" data-i18n="method.fine1">Partial steps, such as a menu that renders but is broken, count half. The four tracks only count once a build is Playable: you can't judge how well a game plays before you can play it.</p>
-          <p class="fine" data-i18n="method.fine2">Maintain a project and think it's mis-scored? Open an issue with a link to your evidence.</p>
+          <p class="fine" data-i18n="method.fine1">Etapas incompletas também contam de forma proporcional. As medidas de qualidade só entram após o jogo responder aos comandos, seguindo a sequência dos marcos.</p>
+          <p class="fine" data-i18n="method.fine2">Quer contestar um resultado? Abra uma issue com os registros, a configuração usada e referências que ajudem a repetir a medição.</p>
         </div>
       </div>
     </section>
@@ -336,12 +332,12 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <div>
-        <a class="brand brand-sm" href="#top"><span>PortWatch<b>VI</b></span></a>
-        <p data-i18n="footer.disclaimer">Fan-made tracker. Not affiliated with or endorsed by Rockstar Games, Take-Two or Microsoft. Grand Theft Auto and related marks belong to their owners. No leaked game files, keys or executables are hosted or linked here.</p>
-        <p class="footer-ig" data-i18n="footer.sponsor">PortWatch VI is sponsored by Instant Gaming. Links marked Sponsored are affiliate links: we may earn a commission when you buy, at no extra cost to you.</p>
+        <a class="brand brand-sm" href="#top"><span>Build Tracker<b>VI</b></span></a>
+        <p data-i18n="footer.disclaimer">Projeto comunitário independente, sem vínculo com Rockstar Games, Take-Two ou Microsoft. Marcas e jogos pertencem aos respectivos titulares. Não hospedamos nem indicamos arquivos, chaves ou executáveis vazados.</p>
+
       </div>
       <div class="footer-meta">
-        <p><span data-i18n="footer.data">Data:</span> <a href="data/tracker.json">tracker.json</a><span data-i18n="footer.dataTail">, refreshed every 3 hours by the scout.</span></p>
+        <p><span data-i18n="footer.data">Dados:</span> <a href="data/tracker.json">tracker.json</a><span data-i18n="footer.dataTail"> · atualização automática a cada 3 horas.</span></p>
         <p id="scout-status">&nbsp;</p>
       </div>
     </div>

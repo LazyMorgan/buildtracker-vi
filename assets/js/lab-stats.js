@@ -1,4 +1,4 @@
-// PortWatch Lab: the Stats view for one build (lab/#stats/<id>), drawn from GET /api/lab/stats/<id>.
+// Build Tracker Lab: the Stats view for one build (lab/#stats/<id>), drawn from GET /api/lab/stats/<id>.
 // Plain numbers from testers' reports in the last 30 days, as they typed them; the score on the
 // build's card is still the number to quote. The charts are inline SVG and CSS, with no chart library.
 import { LADDER, LADDER_LABELS, PICTURE_STEPS, FEATURES, labNotice } from './lab-engine.js';

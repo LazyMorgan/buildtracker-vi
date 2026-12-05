@@ -1,4 +1,4 @@
-// PortWatch Lab scoring engine: turns community test reports into a trial score for each build.
+// Build Tracker Lab scoring engine: turns community test reports into a trial score for each build.
 // Dependency-free: it runs in the browser (lab/sim.html), in the Lab API (functions/api/lab, to check a
 // report as it comes in) and in Node (scripts/lab-aggregate.mjs).
 //
@@ -641,7 +641,7 @@ export const LAB_PLATFORMS = { 'victory-xmem': 'Linux', vktory: 'Linux' };
 // The systems the labels name. A PC's "System" in the Lab's form is Windows 11, Windows 10, Linux or Other.
 export const LAB_SYSTEM_NAMES = ['Windows', 'Linux'];
 export const osFamily = (os) => (/^windows/i.test(os || '') ? 'Windows' : /^linux/i.test(os || '') ? 'Linux' : null);
-// The marks are drawn for PortWatch, not copied from any logo artwork. Linux: the penguin's body takes the label's
+// The marks are drawn for Build Tracker, not copied from any logo artwork. Linux: the penguin's body takes the label's
 // text colour (its belly and eyes are cut out), beak and feet are amber. Windows: a window's four panes.
 const SYSTEM_MARKS = {
   Linux: '<svg class="plat-ic" viewBox="0 0 16 16" aria-hidden="true" focusable="false">'
@@ -732,7 +732,7 @@ export const needsTesters = (entry, mode) => modeTesters(entry, mode) < LAB_MIN_
 export const LAB_PARTS = ['perf', 'render', 'memory'];
 const PART_FIELDS = { perf: ['fps'], render: ['render'], memory: ['vramGb', 'ramGb'] };
 // Each part's mark where a page draws what a mode still lacks: a gauge, a picture, a memory stick. Line drawings
-// for a 24×24 viewBox in currentColor (the page wraps them in its own <svg>), drawn for PortWatch.
+// for a 24×24 viewBox in currentColor (the page wraps them in its own <svg>), drawn for Build Tracker.
 export const LAB_PART_MARKS = {
   perf: '<path d="M4 18a8 8 0 1 1 16 0"/><path d="m12 18 4.2-5.6"/><circle cx="12" cy="18" r="1.2"/>',
   render: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m5.5 17 4.5-5 3.2 3.2 2.3-2.3 3 4.1"/><circle cx="16" cy="8.5" r="1.4"/>',

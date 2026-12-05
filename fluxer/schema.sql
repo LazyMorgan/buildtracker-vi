@@ -1,11 +1,11 @@
--- PortWatch Lab database (Cloudflare D1, bound to the Pages project as LAB_DB).
+-- Build Tracker Lab database (Cloudflare D1, bound to the Pages project as LAB_DB).
 -- Run once in the Cloudflare dashboard: Workers & Pages → D1 → portwatch-lab → Console, paste, Execute.
 -- Safe to re-run. Kept off Supabase on purpose: that free-plan database is already at its limits.
 
 CREATE TABLE IF NOT EXISTS users (
   id TEXT PRIMARY KEY,                 -- Fluxer user id
   name TEXT NOT NULL,
-  joined_at INTEGER,                   -- when they joined the PortWatch Lab server (ms), from the guild member
+  joined_at INTEGER,                   -- when they joined the Build Tracker Lab server (ms), from the guild member
   first_seen INTEGER NOT NULL,
   points INTEGER NOT NULL DEFAULT 0,
   level INTEGER NOT NULL DEFAULT 0,    -- lab-engine.js LEVELS

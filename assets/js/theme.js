@@ -14,7 +14,7 @@
     if (choice === 'light' || choice === 'dark') root.setAttribute('data-theme', choice);
     else root.removeAttribute('data-theme');
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', isDark(choice) ? '#0b0c12' : '#ffffff');
+    if (meta) meta.setAttribute('content', isDark(choice) ? '#08060c' : '#f6f4fa');
   }
   apply(saved());
 
@@ -35,7 +35,7 @@
   };
 
   function mount() {
-    var nav = document.querySelector('.nav-inner');
+    var nav = document.querySelector('.nav-utilities') || document.querySelector('.nav-inner');
     if (!nav || nav.querySelector('.theme-pick')) return;
     var wrap = document.createElement('div');
     wrap.className = 'theme-pick';

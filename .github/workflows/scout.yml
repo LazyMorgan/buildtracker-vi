@@ -39,7 +39,7 @@ jobs:
 
       - name: Commit updated data
         run: |
-          git config user.name "portwatch-scout[bot]"
+          git config user.name "buildtracker-scout[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/tracker.json
           if git diff --cached --quiet; then

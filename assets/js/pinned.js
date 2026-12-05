@@ -56,11 +56,11 @@ export function fillPinned(box, p, { ago = () => '', when = (iso) => new Date(is
   const cta = pinnedCta(p?.cta);
   if (!box || !p || p.show === false || (!text && !gif && !cta)) { if (box) box.hidden = true; return false; }
 
-  const name = String(p.name || '4lwayz').slice(0, 40);
+  const name = String(p.name || 'Build Tracker VI — LazyMorgan').slice(0, 40);
   box.querySelector('.pin-name').textContent = name;
 
   const av = box.querySelector('.pin-avatar');
-  av.querySelector('b').textContent = ([...name][0] || '?').toUpperCase();
+  av.querySelector('b').textContent = /lazymorgan|build tracker/i.test(name) ? 'LM' : ([...name][0] || '?').toUpperCase();
   av.querySelector('img')?.remove();
   if (AVATAR_RE.test(p.avatar || '')) {
     const img = new Image();

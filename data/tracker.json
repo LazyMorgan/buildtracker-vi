@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-04T22:03:53.045Z",
+  "updated": "2026-12-04T12:00:00Z",
   "site": {
-    "title": "PortWatch VI",
-    "heroImage": "assets/img/hero-miami.jpg"
+    "title": "Build Tracker VI",
+    "heroImage": "assets/img/vc-paisagem.jpg",
+    "subtitle": "Live tracker of community PC compatibility & recompilation efforts"
   },
   "exe": {
     "status": "released",
@@ -11,10 +12,30 @@
     "timeAnnounced": true,
     "releasedAt": "2026-11-23T14:36:00Z",
     "by": "Cyberleek",
-    "note": "Cyberleek posted on Monday, Nov 23 at 15:36 CET (14:36 UTC) that the missing executable is out, about 2.5 hours before its own 18:00 CET deadline. XDA Developers, DSOGaming and other outlets have since reported the release, but none has shown the file is genuine and Rockstar hasn't confirmed the leak. Several projects now run the game's own code, and two report reaching its menus.",
+    "note": "A leaked Xbox Series executable, version 1.0.2.1, was reported released on 2026-11-23. This tracker measures progress in PC compatibility layers and recompilation efforts; it does not host executable or game files.",
     "source": "https://www.xda-developers.com/gta-6-xbox-executable-leaked-opening-door-for-pc-recompilation-projects-begin-testing/"
   },
-  "teamBars": [],
+  "teamBars": [
+    {
+      "id": "project-duval",
+      "name": "Project Duval",
+      "repo": "LazyMorgan/projectduval",
+      "avatar": "assets/img/pd-logo.jpg",
+      "summary": "Ajuste do projeto para NVIDIA RTX 5060 de 8 GB. Os detalhes técnicos foram informados pela equipe e podem ser conferidos nas referências do projeto.",
+      "parts": [
+        {
+          "label": "Benchmark da RTX 5060 de 8 GB",
+          "weight": 1,
+          "value": 0.775,
+          "note": "Benchmark informado como verificado: In-game, 30+ FPS e geração de quadros em 6x. A nota exibida segue o score do leaderboard."
+        }
+      ],
+      "goals": [
+        "Manter a configuração RTX 5060 de 8 GB responsiva enquanto controla a pressão sobre a VRAM."
+      ],
+      "updatedAt": "2026-12-04"
+    }
+  ],
   "news": [
     {
       "id": "2026-12-01-take-two-dmca-victory",
@@ -26,7 +47,7 @@
       "body": [
         "Take-Two has taken VIctory off GitHub. Its IP enforcement team filed 11 DMCA notices, which GitHub acted on between 18:43 and 19:00 UTC on Tuesday and posted to its public DMCA log as it went. One names Marvisak/VIctory, the code many builds on our board started from. Three more name projects that grew out of it: VIctory-NVIDIA, hyphennn's victory-fork and a version for Apple Silicon Macs.",
         "As with Leonida a week ago, Take-Two asked for every fork to go, and GitHub applied each notice to the project's whole fork network. VIctory-NVIDIA's network was the biggest of the day at 3.4k repositories, VIctory's was 2.7k and victory-fork's 1k, and those two notices list 49 more copies by name. By GitHub's own rounded counts the wave covers about 7,900 repositories, and nine in ten of them belong to VIctory's family. When we checked at 19:15 UTC, every port repository the notices name returned GitHub's 451 \"Unavailable For Legal Reasons\" error.",
-        "Nine builds we track are gone: VIctory, VIctory-NVIDIA, hyphennn, DexNom and AnyXboxX, plus four more that were open for testing in PortWatch Lab: VIctory-NVIDIA-HWRT, RAZDA4A-XEN, VIctoryNVIDIALINUX and VIctory-8GB. DexNom and those four weren't named; they sat inside the VIctory and VIctory-NVIDIA fork networks and fell with them. All nine now sit at the bottom of our race, marked as nuked, and the Lab no longer takes reports on them. Kelvaroq, XCL and foxhound aren't GitHub forks of any named repository, and all three still load. Two other VIctory-based builds we rated, Belobug and AvatarManz, were already gone: GitHub removed them on Nov 27 for a Terms of Service violation, and these notices don't name them.",
+        "Nine builds we track are gone: VIctory, VIctory-NVIDIA, hyphennn, DexNom and AnyXboxX, plus four more that were open for testing in Build Tracker Lab: VIctory-NVIDIA-HWRT, RAZDA4A-XEN, VIctoryNVIDIALINUX and VIctory-8GB. DexNom and those four weren't named; they sat inside the VIctory and VIctory-NVIDIA fork networks and fell with them. All nine now sit at the bottom of our race, marked as nuked, and the Lab no longer takes reports on them. Kelvaroq, XCL and foxhound aren't GitHub forks of any named repository, and all three still load. Two other VIctory-based builds we rated, Belobug and AvatarManz, were already gone: GitHub removed them on Nov 27 for a Terms of Service violation, and these notices don't name them.",
         "The new notices go further than the one against Leonida. Take-Two now says leaked Xbox and PlayStation 5 builds of GTA VI have been circulating since about Nov 20, and that decompiling and recompiling them into a PC version is unauthorized copying that creates infringing derivative works. Six of the notices point to the same commit message, \"Run Grand Theft Auto VI from first boot into the world\". Take-Two again calls the projects' \"bring your own files\" line misleading, and adds that its investigation is ongoing.",
         "GitHub didn't accept all of it. On nine of the notices it added a note saying it found too little to support Take-Two's anti-circumvention claim, but that the notices contain other valid copyright claims, so the repositories came down anyway.",
         "The other port projects named are Vice-Tay, AnyXboxX, klbf-lab, VI-BR-PORT, vilocity and ScarlettPort. The eleventh notice isn't about a port: it targets a fan remake of Street Trash 3 Dezombifier, an arcade game featured in GTA VI.",
@@ -187,23 +208,23 @@
       "date": "2026-11-29",
       "publishedAt": "2026-11-29T22:14:22Z",
       "category": "Lab",
-      "title": "PortWatch Lab is here: test GTA VI's PC builds yourself",
+      "title": "Build Tracker Lab is here: test GTA VI's PC builds yourself",
       "dek": "Run a build on your own PC, report how it went, and help us build a community score, starting with VIctory-NVIDIA and DexNom.",
       "body": [
-        "PortWatch Lab is open. Until now, every number on our board came from us: we read the code, watched the footage and checked the claims. The Lab brings in the people who actually run these builds. Log in with your Fluxer account, save your PC's specs once, then tell us how a build ran on your machine.",
+        "Build Tracker Lab is open. Until now, every number on our board came from us: we read the code, watched the footage and checked the claims. The Lab brings in the people who actually run these builds. Log in with your Fluxer account, save your PC's specs once, then tell us how a build ran on your machine.",
         "Every test follows one rule, so results from different PCs can be compared: rendered at 1440p and upscaled to a 4K output (DLSS or FSR on Quality, XeSS on Ultra Quality), with no frame generation of any kind. Ray tracing can be on or off, as long as you say which. A screenshot or a frame-time log backs your report up.",
         "Reports become a community score for each build, shown in a new experimental bar under our main one. It's a trial: while it collects data, it doesn't change the main progress bar or the race. Testers earn levels on our Fluxer server as their reports hold up, and Trusted Testers can put new builds forward.",
-        "The first two builds open for testing are VIctory-NVIDIA and DexNom. Join the PortWatch Lab server on Fluxer, a free, open-source Discord alternative, to compare results, get help and hear when new builds open."
+        "The first two builds open for testing are VIctory-NVIDIA and DexNom. Join the Build Tracker Lab server on Fluxer, a free, open-source Discord alternative, to compare results, get help and hear when new builds open."
       ],
       "sources": [
         {
-          "outlet": "PortWatch Lab",
+          "outlet": "Build Tracker Lab",
           "title": "Test a build",
           "url": "https://portwatch-vi.xyz/lab/"
         },
         {
           "outlet": "Fluxer",
-          "title": "Join the PortWatch Lab server",
+          "title": "Join the Build Tracker Lab server",
           "url": "https://fluxer.gg/OnlxqoHf"
         }
       ],
@@ -861,7 +882,7 @@
       ],
       "sources": [
         {
-          "outlet": "PortWatch VI",
+          "outlet": "Build Tracker VI",
           "title": "The race: tracked projects and their original repositories",
           "url": "#race"
         }
@@ -1137,7 +1158,7 @@
       "readmeChangedAt": "2026-12-01",
       "nuked": {
         "at": "2026-12-01",
-        "note": "Disabled on Dec 1 by Take-Two's DMCA notice against trustno1-coder/VIctory-NVIDIA and its fork network (HTTP 451). Retired from PortWatch Lab.",
+        "note": "Disabled on Dec 1 by Take-Two's DMCA notice against trustno1-coder/VIctory-NVIDIA and its fork network (HTTP 451). Retired from Build Tracker Lab.",
         "show": true
       }
     },
@@ -1257,7 +1278,7 @@
       "readmeChangedAt": "2026-12-01",
       "nuked": {
         "at": "2026-12-01",
-        "note": "Disabled on Dec 1 inside VIctory's fork network by Take-Two's DMCA notice against Marvisak/VIctory (HTTP 451). Retired from PortWatch Lab.",
+        "note": "Disabled on Dec 1 inside VIctory's fork network by Take-Two's DMCA notice against Marvisak/VIctory (HTTP 451). Retired from Build Tracker Lab.",
         "show": true
       }
     },
@@ -3540,6 +3561,299 @@
       "claims": [],
       "readmeSha": "606a7825ed39f0f9bc4443d316cc86eb625a4752eb940e39c636467f8768e241",
       "readmeChangedAt": "2026-11-28"
+    },
+    {
+      "id": "project-duval",
+      "name": "Project Duval",
+      "repo": "LazyMorgan/projectduval",
+      "branch": "main",
+      "avatar": "assets/img/pd-logo.jpg",
+      "tier": "tracked",
+      "featured": true,
+      "gpu": [
+        "NVIDIA"
+      ],
+      "approach": "Compatibility layer tuning",
+      "target": "GTA VI only",
+      "summary": "Featured 8 GB NVIDIA RTX 5060 tuning effort. Team-reported features include POOL_SMALL, calibrated interior lighting, DLSS Multi Frame Generation up to 6x, automatic VRAM garbage collection, responsive mouse input and custom bindings.ini.",
+      "highlights": [
+        "8 GB NVIDIA RTX 5060 tuning",
+        "POOL_SMALL option; interior lighting calibrated to ambient 0.8 + air cap 1",
+        "DLSS Multi Frame Generation up to 6x and automatic VRAM garbage collection",
+        "Stock responsive mouse with a custom bindings.ini"
+      ],
+      "blockers": [
+        "Owner-reported benchmark awaiting independent evidence before it can be marked verified"
+      ],
+      "groundwork": {
+        "loader": 0,
+        "shaders": 0,
+        "graphics": 0,
+        "proven": 0
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 0,
+        "boots": 0,
+        "menu": 0,
+        "world": 0,
+        "playable": 0,
+        "story": 0,
+        "render": 0,
+        "fps": 0,
+        "stability": "unknown"
+      },
+      "verification": "self-reported",
+      "stats": {},
+      "assessedAt": "2026-12-04",
+      "manualScore": 77.5,
+      "benchmark": {
+        "status": "owner-reported",
+        "gpu": "NVIDIA RTX 5060",
+        "vramGB": 8,
+        "inGame": true,
+        "fpsAtLeast30": true,
+        "frameGeneration": "DLSS Multi Frame Generation 6x",
+        "score": 77.5,
+        "verified": false,
+        "note": "Claim supplied by the project owner; independent test evidence has not been reviewed."
+      },
+      "assessedBy": "manual",
+      "claims": []
+    },
+    {
+      "id": "darner",
+      "name": "Darner",
+      "repo": "TrustNo1/Darner",
+      "branch": "main",
+      "tier": "tracked",
+      "gpu": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "release": "v2026.12.03.02",
+      "summary": "Active build with 4 KiB small-texture packing, 1440p and 4K support, FSR 4, and preloaded shaders.",
+      "highlights": [
+        "v2026.12.03.02",
+        "4 KiB small-texture packing",
+        "1440p and 4K; FSR 4; preloaded shaders"
+      ],
+      "blockers": [
+        "Performance and stability vary by hardware and settings"
+      ],
+      "groundwork": {
+        "loader": 0.8,
+        "shaders": 0.8,
+        "graphics": 0.8,
+        "proven": 0.8
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 1,
+        "playable": 1,
+        "story": 0,
+        "render": 0.6,
+        "fps": 19.2,
+        "stability": "unknown"
+      },
+      "verification": "community-tested",
+      "stats": {},
+      "assessedAt": "2026-12-04",
+      "assessedBy": "manual",
+      "claims": []
+    },
+    {
+      "id": "revictory",
+      "name": "ReVIctory",
+      "repo": "ReTerryDavis/ReVIctory",
+      "branch": "main",
+      "tier": "tracked",
+      "gpu": [
+        "AMD"
+      ],
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "summary": "AMD-focused VIctory-derived effort and a community favorite for FSR 4.",
+      "highlights": [
+        "AMD-focused effort",
+        "FSR 4 support is a key focus"
+      ],
+      "blockers": [
+        "Hardware coverage and independent measurements remain limited"
+      ],
+      "groundwork": {
+        "loader": 0.8,
+        "shaders": 0.7,
+        "graphics": 0.6,
+        "proven": 0.7
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 1,
+        "playable": 1,
+        "story": 0,
+        "render": 0.6,
+        "fps": 17.9,
+        "stability": "unknown"
+      },
+      "verification": "community-tested",
+      "stats": {},
+      "assessedAt": "2026-12-04",
+      "assessedBy": "manual",
+      "claims": []
+    },
+    {
+      "id": "foxhound",
+      "name": "FoxHound",
+      "repo": "sebbeeee/foxhound",
+      "branch": "main",
+      "tier": "tracked",
+      "gpu": [
+        "NVIDIA",
+        "AMD"
+      ],
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "release": "v0.8.3.5",
+      "summary": "Active FoxHound effort, tracked at v0.8.3.5.",
+      "highlights": [
+        "Version v0.8.3.5"
+      ],
+      "blockers": [
+        "Independent measurements vary by machine and settings"
+      ],
+      "groundwork": {
+        "loader": 0.8,
+        "shaders": 0.8,
+        "graphics": 0.6,
+        "proven": 0.8
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 1,
+        "playable": 1,
+        "story": 0,
+        "render": 0.62,
+        "fps": 15.4,
+        "stability": "unknown"
+      },
+      "verification": "community-tested",
+      "stats": {},
+      "assessedAt": "2026-12-04",
+      "assessedBy": "manual",
+      "claims": []
+    },
+    {
+      "id": "victory-belobug-amd",
+      "name": "VIctory-Belobug-AMD",
+      "repo": null,
+      "tier": "tracked",
+      "gpu": [
+        "AMD"
+      ],
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "summary": "Historical AMD build; its repository/account was removed on 2026-11-27. Kept in the tracker record with its takedown status.",
+      "highlights": [
+        "Previously tracked as an AMD build"
+      ],
+      "blockers": [
+        "Repository is unavailable; no longer an active PC compatibility effort"
+      ],
+      "groundwork": {
+        "loader": 0.8,
+        "shaders": 0.8,
+        "graphics": 0.8,
+        "proven": 0.8
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 1,
+        "playable": 1,
+        "story": 0.8,
+        "render": 0.8,
+        "fps": 22,
+        "stability": 1
+      },
+      "verification": "historical",
+      "stats": {
+        "missing": true,
+        "missingStatus": 404
+      },
+      "assessedAt": "2026-12-04",
+      "assessedBy": "manual",
+      "claims": [],
+      "nuked": {
+        "at": "2026-11-27",
+        "note": "Repository/account unavailable after removal by GitHub.",
+        "show": true,
+        "keepScore": true
+      }
+    },
+    {
+      "id": "victory",
+      "name": "VIctory",
+      "repo": "Marvisak/VIctory",
+      "branch": "main",
+      "tier": "tracked",
+      "gpu": [
+        "AMD"
+      ],
+      "approach": "Compatibility layer",
+      "target": "GTA VI only",
+      "summary": "Original VIctory effort; repository was disabled by a December 1, 2026 DMCA notice. Retained to document the active takedown status.",
+      "highlights": [
+        "Origin project for several compatibility-layer efforts"
+      ],
+      "blockers": [
+        "GitHub repository disabled after a DMCA notice on 2026-12-01"
+      ],
+      "groundwork": {
+        "loader": 0.6,
+        "shaders": 0.6,
+        "graphics": 0.5,
+        "proven": 0.5
+      },
+      "provenOn": null,
+      "gta": {
+        "loads": 1,
+        "boots": 1,
+        "menu": 1,
+        "world": 0,
+        "playable": 0,
+        "story": 0,
+        "render": 0,
+        "fps": 1,
+        "stability": "unknown"
+      },
+      "verification": "historical",
+      "stats": {
+        "missing": true,
+        "missingStatus": 451
+      },
+      "assessedAt": "2026-12-04",
+      "assessedBy": "manual",
+      "claims": [],
+      "nuked": {
+        "at": "2026-12-01",
+        "note": "Disabled by Take-Two DMCA notice; the tracker keeps its removal status visible.",
+        "show": true,
+        "keepScore": true
+      }
     }
   ],
   "tools": [

@@ -34,13 +34,15 @@ jobs:
       - name: Collect site files
         run: |
           mkdir -p _site
-          cp -r index.html assets data lab _site/   # dashboard/ is private and never deployed; the board was removed 2026-11-24; lab/ is the PortWatch Lab (LAB.md)
+          cp -r index.html assets data lab _site/   # dashboard/ is private and never deployed; the board was removed 2026-11-24; lab/ is the Build Tracker Lab (LAB.md)
           rm -f _site/lab/sim.html _site/assets/js/lab-sim.js   # the Lab simulator shows how cheating is caught; the owner keeps it off the live site (2026-11-29), it's for local testing only
           cp google*.html _site/   # Google Search Console ownership file; keep it, or Google un-verifies the site
           touch _site/.nojekyll
 
       - name: Build article pages, news archive, RSS feed and sitemap
         run: node scripts/build-site.mjs _site
+        env:
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
 
       # Pages lets browsers reuse files for 10 minutes, so after a deploy a browser could pair the new
       # page with a stylesheet or script it cached from the previous one. Giving every CSS/JS URL and

@@ -1,4 +1,4 @@
-// PortWatch Lab bot for Fluxer. One file, no packages: needs Node 22 or later (built-in WebSocket and fetch).
+// Build Tracker Lab bot for Fluxer. One file, no packages: needs Node 22 or later (built-in WebSocket and fetch).
 //   FLUXER_BOT_TOKEN=… FLUXER_GUILD_ID=… LAB_ADMIN_TOKEN=… node fluxer/bot.mjs
 // It must run all the time, so it lives on a small always-on machine (see LAB.md), not on the owner's PC.
 //
@@ -40,7 +40,7 @@ if (!TOKEN || !GUILD) { console.error('Set FLUXER_BOT_TOKEN and FLUXER_GUILD_ID.
 
 const RULE = 'Test at **1440p upscaled to 4K**: a **3840×2160 output**, rendered at 2560×1440 with **DLSS or FSR on Quality, XeSS on Ultra Quality**, or the game\'s own upscaler at a 67% render scale. No 4K screen? Turn on DSR (NVIDIA) or VSR (AMD): type `!4k` for how. No driver upscaling (RSR, NIS) and **no frame generation** of any kind (DLSS FG, FSR FG, AFMF, Smooth Motion, Lossless Scaling). Reports that break this are refused, and hidden frame generation stands out against every other card like yours. **Ray tracing** can be on or off, but say which: the two are scored separately, and only RT on can reach full Series X parity.';
 const HELP = [
-  '**PortWatch Lab**: community testing for GTA VI PC builds.',
+  '**Build Tracker Lab**: community testing for GTA VI PC builds.',
   `• \`!report [build]\`: report how a build ran on your PC → ${SITE}/lab/#report`,
   `• \`!specs\`: add your PC (needed for the Tester role) → ${SITE}/lab/#specs`,
   `• \`!nominate\`: put a build forward (Trusted Testers) → ${SITE}/lab/#nominate`,
@@ -268,7 +268,7 @@ async function enforce(msg, { reason, warn: counts, detail }) {
   await rest(`/channels/${msg.channel_id}/messages/${msg.id}`, { method: 'DELETE' }).catch((e) => log('delete failed', e.message));
   const uid = msg.author.id;
   const w = counts ? await warn(uid, reason) : null;
-  await dm(uid, `Your message in the PortWatch Lab was removed. ${reason}${w ? warnText(w) : ''}`);
+  await dm(uid, `Your message in the Build Tracker Lab was removed. ${reason}${w ? warnText(w) : ''}`);
   if (env.LAB_MODLOG_CHANNEL) await send(env.LAB_MODLOG_CHANNEL, `🧹 Removed a message from <@${uid}> in <#${msg.channel_id}>: ${reason}${detail ? ` (${detail})` : ''}${w ? ` (warning ${w.count}${w.muted ? `, muted ${w.muted}` : ''})` : ' (no warning)'}`);
 }
 
@@ -324,7 +324,7 @@ async function command(msg, member) {
       if (!uid) return reply('Usage: `!warn <@user> <reason>`');
       const reason = args.slice(1).join(' ') || 'Warned by staff';
       const w = await warn(uid, reason, msg.author.id);
-      await dm(uid, `You've been warned in the PortWatch Lab: ${reason}.${warnText(w)}`);
+      await dm(uid, `You've been warned in the Build Tracker Lab: ${reason}.${warnText(w)}`);
       if (env.LAB_MODLOG_CHANNEL) await send(env.LAB_MODLOG_CHANNEL, `⚠️ <@${msg.author.id}> warned <@${uid}>: ${reason} (warning ${w.count}${w.muted ? `, muted ${w.muted}` : ''})`);
       return reply(`Warned. That's warning ${w.count} in 30 days${w.muted ? `: muted for ${w.muted}` : ''}.`);
     }
@@ -439,7 +439,7 @@ async function onEdit(msg) {
 async function onMemberAdd(m) {
   if (m.guild_id !== GUILD || m.user?.bot) return;
   await dm(m.user.id, [
-    'Welcome to the **PortWatch Lab**. Here\'s how to start testing:',
+    'Welcome to the **Build Tracker Lab**. Here\'s how to start testing:',
     `1. Log in with Fluxer at ${SITE}/lab/ and add your PC's specs. That gives you the **Tester** role.`,
     '2. Pick a build in #now-testing, play it, and send a report from the Lab page.',
     `3. ${RULE}`,
@@ -526,7 +526,7 @@ function reconnectLater() {
 // is edited in place, and when a scoring post lands under it, it's posted again and the old one deleted.
 // Checked every 15 minutes. LAB_LEADERBOARD_CHANNEL picks another channel.
 const BOARD_TITLE = '🏆 Top testers';
-const OLD_BOARD_TITLE = '🏆 **PortWatch Lab · Top testers**'; // the first, text-only board (d0c3224)
+const OLD_BOARD_TITLE = '🏆 **Build Tracker Lab · Top testers**'; // the first, text-only board (d0c3224)
 const BOARD_EVERY = 15 * 60e3;
 const LAB_VIOLET = 0x7a5cff;
 const MEDALS = ['🥇', '🥈', '🥉'];
@@ -557,7 +557,7 @@ function boardEmbed(lb, { title = BOARD_TITLE, footer = 'Your points: !me in #bo
   const ranks = rankFields(testers.slice(3).map((u, i) => `\`${String(i + 4).padStart(2, ' ')}\` **${plain(u.name)}** · **${num(u.points)}** pts · ${u.level} · ${plural(u.builds, 'build')}`), 4);
   return {
     color: LAB_VIOLET,
-    author: { name: 'PortWatch Lab', url: `${SITE}/lab/`, icon_url: `${SITE}/assets/img/lab-icon.png` },
+    author: { name: 'Build Tracker Lab', url: `${SITE}/lab/`, icon_url: `${SITE}/assets/img/lab-icon.png` },
     title,
     url: `${SITE}/lab/`,
     description: 'Points for every report, more with a 4K screenshot or a frame-time log. Builds that still need testers pay the most.',

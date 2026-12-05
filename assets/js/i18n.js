@@ -98,7 +98,7 @@ const escText = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<'
 
 // Language menu in the nav bar, next to the theme menu and styled like it. Choosing a language saves it and reloads.
 function mountPicker() {
-  const nav = document.querySelector('.nav-inner');
+  const nav = document.querySelector('.nav-utilities') || document.querySelector('.nav-inner');
   if (!nav || nav.querySelector('.lang-pick')) return;
   const cur = LANGS.find((l) => l.code === lang) || LANGS[0];
   const label = `${t('lang.label')}: ${cur.name}`;

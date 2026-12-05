@@ -1,5 +1,5 @@
 param([string]$Out, [int]$Size = 1024)
-# Draws the PortWatch Lab icon (the flask badge from the site's Lab bar) as a PNG, using WPF (built into Windows).
+# Draws the Build Tracker Lab icon (the flask badge from the site's Lab bar) as a PNG, using WPF (built into Windows).
 Add-Type -AssemblyName PresentationCore, PresentationFramework, WindowsBase
 $S = [double]$Size
 $dv = New-Object System.Windows.Media.DrawingVisual

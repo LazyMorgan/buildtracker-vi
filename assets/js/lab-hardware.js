@@ -1,4 +1,4 @@
-// PortWatch Lab hardware tables, shared by the Lab form, the Lab API and the scoring engine.
+// Build Tracker Lab hardware tables, shared by the Lab form, the Lab API and the scoring engine.
 // Dependency-free, so it runs unchanged in browsers, Cloudflare Functions and Node.
 //
 // Each index is a rough relative performance figure, reference = 100 (RTX 4070 for graphics cards,

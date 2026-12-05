@@ -1,4 +1,4 @@
-// PortWatch Lab page (lab/index.html): builds being tested, the report form, specs, nominations, profile.
+// Build Tracker Lab page (lab/index.html): builds being tested, the report form, specs, nominations, profile.
 // Talks to functions/api/lab (same site) and reads the scores from data/community.json (the main bar and the race on the homepage since 2026-11-30).
 import { GPUS, CPUS, parseDxDiag, parseFrameLog, parseBenchmarkSummary, LOG_RULE } from './lab-hardware.js';
 import { LADDER, LADDER_LABELS, PICTURE_STEPS, FEATURES, SETTINGS_RULE, UPSCALERS, LAB_TRACKS, RT_CHOICES, FIDELITY_FULL_FPS, POINTS, LAB_MIN_TESTERS, LAB_ENOUGH_TESTERS, modeTesters, modeMissing, modeCounts, modeToGo, LAB_PART_MARKS, testerPoints, labNotice, labGpus, labSystems, labSystemMark, checkReport } from './lab-engine.js';
@@ -105,13 +105,13 @@ async function load() {
     who.innerHTML = '<a href="#me" data-nav="me">Me</a>';
   } else if (!me.signedIn) {
     state.gate = 'forms';
-    box.innerHTML = `${ICON.lock}<span><b>Log in to take part.</b> <span class="muted">For members of the PortWatch Lab server on Fluxer.</span></span><a class="btn primary" href="${login}">Log in with Fluxer</a>`;
+    box.innerHTML = `${ICON.lock}<span><b>Log in to take part.</b> <span class="muted">For members of the Build Tracker Lab server on Fluxer.</span></span><a class="btn primary" href="${login}">Log in with Fluxer</a>`;
     box.classList.add('gate');
     who.innerHTML = `<a class="login" href="${login}">Log in</a>`;
   } else {
     state.gate = me.banned != null ? 'always' : null;
     if (me.banned != null) {
-      box.innerHTML = `<b>You're banned from the PortWatch Lab${me.banned ? ` (${esc(me.banned)})` : ''}</b>, so you can't send reports, PCs, nominations or flags.`;
+      box.innerHTML = `<b>You're banned from the Build Tracker Lab${me.banned ? ` (${esc(me.banned)})` : ''}</b>, so you can't send reports, PCs, nominations or flags.`;
       box.classList.add('danger');
     }
     who.innerHTML = `<a class="who" href="#me" data-nav="me" title="${esc(me.user.name)}: ${esc(me.user.level.name)}, ${me.user.points} points">
@@ -337,7 +337,7 @@ flagDlg.addEventListener('click', (ev) => { if (ev.target === flagDlg) flagDlg.c
 function openFlag(id, name) {
   flagDlg.innerHTML = `<form method="dialog">
     <h2 id="lab-flag-title">Flag ${esc(name)}</h2>
-    <p class="small muted">Goes to staff with your name. Two flags put a build on hold (builds already on PortWatch stay open). Flagging builds you just don't like costs you your level.</p>
+    <p class="small muted">Goes to staff with your name. Two flags put a build on hold (builds already on Build Tracker stay open). Flagging builds you just don't like costs you your level.</p>
     <div class="choices">${Object.entries(FLAG_CHOICES).map(([k, l]) => `<label><input type="radio" name="reason" value="${k}" required> ${esc(l)}</label>`).join('')}</div>
     <label>What did you see? (optional) <textarea name="note" rows="2" maxlength="300"></textarea></label>
     <div class="done-actions"><button class="btn primary" type="submit" value="send">Send to staff</button><button class="btn" type="submit" value="cancel" formnovalidate>Cancel</button></div>
@@ -529,7 +529,7 @@ $('#nominate-form').onsubmit = async (ev) => {
   try {
     const r = await post('nominate', { repo: f.repo.value, exeName: f.elements.exeName.value, reason: f.reason.value });
     done(r.status === 'testing' ? 'Open for testing' : 'Nomination sent',
-      r.status === 'testing' ? '<p>It\'s already on PortWatch, so it\'s open for testing now.</p>' : '<p>It opens for testing once Trusted Testers endorse it.</p>',
+      r.status === 'testing' ? '<p>It\'s already on Build Tracker, so it\'s open for testing now.</p>' : '<p>It opens for testing once Trusted Testers endorse it.</p>',
       [{ label: 'See the builds', go: () => { location.hash = '#builds'; } }, { label: 'Done' }]);
     f.reset(); load();
   } catch (e) { flash(esc(e.message), true); }

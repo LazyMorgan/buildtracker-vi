@@ -1,4 +1,4 @@
-// PortWatch Lab API, a Cloudflare Pages Function: every /api/lab/* request lands here.
+// Build Tracker Lab API, a Cloudflare Pages Function: every /api/lab/* request lands here.
 // pages.yml's `wrangler pages deploy` compiles ./functions with the site, like functions/api/live.js.
 //
 // Fluxer has no slash commands, buttons or forms for bots yet (docs.fluxer.com, checked 2026-11-29), so
@@ -9,7 +9,7 @@
 // Settings (Cloudflare dashboard → the Pages project → Settings → Variables and secrets):
 //   FLUXER_CLIENT_ID, FLUXER_CLIENT_SECRET   the Fluxer application (redirect URI https://portwatch-vi.xyz/api/lab/callback)
 //   FLUXER_BOT_TOKEN                         the same application's bot, in the server with Manage Roles
-//   FLUXER_GUILD_ID                          the PortWatch Lab server
+//   FLUXER_GUILD_ID                          the Build Tracker Lab server
 //   LAB_ROLES                                JSON from fluxer/setup-server.ps1: {"tester":"…","trusted":"…","veteran":"…","lead":"…"}
 //   LAB_EVIDENCE_CHANNEL                     the #evidence channel id
 //   LAB_SESSION_SECRET                       any long random string
@@ -245,8 +245,8 @@ async function callback(req, env) {
   if (!/^\d{5,30}$/.test(uid)) return back('Could not read your Fluxer account.');
   // Only members of the Lab server can test. Their join date sets how much their first reports count.
   const member = await fluxer(env, `/guilds/${env.FLUXER_GUILD_ID}/members/${uid}`);
-  if (!member.ok) return back(`Join the PortWatch Lab server on Fluxer first${env.LAB_INVITE_URL ? `: ${env.LAB_INVITE_URL}` : ''}.`);
-  if ((await banReason(env, uid)) !== null) return back('You\'re banned from the PortWatch Lab.');
+  if (!member.ok) return back(`Join the Build Tracker Lab server on Fluxer first${env.LAB_INVITE_URL ? `: ${env.LAB_INVITE_URL}` : ''}.`);
+  if ((await banReason(env, uid)) !== null) return back('You\'re banned from the Build Tracker Lab.');
   const joined = Date.parse(member.body?.joined_at) || Date.now();
   const name = String(me.global_name || me.username || me.preferred_username || 'Tester').slice(0, 40);
   const now = Date.now();
@@ -1193,8 +1193,8 @@ export async function onRequest(context) {
       const user = await currentUser(req, env);
       if (!user) return fail(401, 'Sign in with Fluxer first.');
       const banned = await banReason(env, user.id);
-      if (banned !== null) return fail(403, `You're banned from the PortWatch Lab${banned ? ` (${banned})` : ''}, so you can't send anything.`);
-      if (!(await stillMember(env, user.id))) return fail(403, `Only members of the PortWatch Lab server on Fluxer can send anything${env.LAB_INVITE_URL ? `. Join here: ${env.LAB_INVITE_URL}` : '.'}`);
+      if (banned !== null) return fail(403, `You're banned from the Build Tracker Lab${banned ? ` (${banned})` : ''}, so you can't send anything.`);
+      if (!(await stillMember(env, user.id))) return fail(403, `Only members of the Build Tracker Lab server on Fluxer can send anything${env.LAB_INVITE_URL ? `. Join here: ${env.LAB_INVITE_URL}` : '.'}`);
       if (path === 'rig') return saveRig(req, env, user, context);
       if (path === 'report') return submitReport(req, env, user, context);
       if (path === 'nominate') return nominate(req, env, user, context);

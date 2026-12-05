@@ -1,13 +1,13 @@
-# PortWatch VI
+# Build Tracker VI
 
-**Does GTA VI run on PC yet?** A static GitHub Pages site that tracks every serious community effort to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC. All efforts are scored on one ladder, and a scout refreshes the data every 3 hours.
+**Live tracker of community PC compatibility & recompilation efforts.** Build Tracker VI is a static GitHub Pages dashboard for community projects. The data refresh scout can run without paid API keys; optional integrations can be enabled with secrets.
 
 - One headline progress bar shows the closest effort, with the top projects pinned to it.
-- A live countdown runs to the missing executable's expected drop.
+- The dashboard tracks the reported release of Xbox Series executable v1.0.2.1 and measures PC compatibility layer progress.
 - A leaderboard card per effort shows its own bar, milestone ladder, groundwork breakdown, what works and what's blocking.
 - Further sections cover the watchlist of early projects, a toolkit of asset tools, the scout's inbox of new candidates, and fake-download warnings.
 
-No leaked game files, keys or executables are hosted or linked, ever.
+No game files, keys or executables are hosted or linked.
 
 ## Deploy on GitHub Pages
 
@@ -16,7 +16,7 @@ No leaked game files, keys or executables are hosted or linked, ever.
 3. Open **Settings → Actions → General** and make sure workflows are allowed.
 4. Open **Actions → Scout → Run workflow** to run the first scout. It commits fresh data and deploys the site.
 
-Each deploy also runs `scripts/build-site.mjs`, which turns `data/tracker.json` into pages search engines can read: one page per news story (`news/<id>.html`), a news archive, an RSS feed (`news/feed.xml`) and `sitemap.xml`. It then pings [IndexNow](https://www.indexnow.org/) (Bing, Yandex and others; no account needed) with the URLs that changed since the last deploy. For Google, add the site in Search Console and submit `sitemap.xml`.
+Each deploy also runs `scripts/build-site.mjs`, which turns `data/tracker.json` into pages search engines can read: one page per news story (`news/<id>.html`), a news archive, an RSS feed (`news/feed.xml`) and `sitemap.xml`. The Pages workflow sets the repository's GitHub Pages URL for canonical, RSS, social and sitemap metadata. It then pings [IndexNow](https://www.indexnow.org/) with changed URLs. For Google, add the published site in Search Console and submit `sitemap.xml`.
 
 From then on, `Scout` runs every 3 hours (00:17, 03:17, 06:17 … UTC) on GitHub's servers, so no computer of yours needs to be on. Any push to `main` redeploys the site through `Deploy site`. To change the frequency, edit the `cron` line in `.github/workflows/scout.yml`. For example, `17 6 * * *` runs it once a day. GitHub can delay scheduled runs by a few minutes when it's busy.
 
@@ -28,18 +28,18 @@ From then on, `Scout` runs every 3 hours (00:17, 03:17, 06:17 … UTC) on GitHub
 4. **Filters out spam** such as clone networks, download lures and "PC installer" repos. Their names are counted under *There is no download*, never linked.
 5. **Filters out copies.** Re-uploads of tracked projects are flagged when they reuse a tracked project's name or have a README that is 60% or more identical, renamed copies included. Original fan games and repos without a real README are skipped too. Candidates already waiting are re-checked every run.
 6. **Scores substance** from code language, size, technical depth, status tables, tests and commit activity. Repos with real code go to **New candidates**, shown as plain text and not linked until reviewed. Thin or off-topic ones are remembered and skipped.
-7. **Writes news** (needs `ANTHROPIC_API_KEY`). Claude searches the web for takedowns, bans, confirmed leaks, legal news, scams and official announcements, then writes up to two short original articles. It runs at most every 11 hours, not on every 3-hourly scout run, to keep costs down. A source is kept only if it came up in Claude's own search. Each article's image is the source's preview image, credited and linked back; it falls back to a generated cover.
+7. **Writes news** when `ANTHROPIC_API_KEY` is configured. Without it, news generation is skipped and the scout continues normally.
 8. **Records** a change feed, the day's leader score for the sparkline, and a run summary.
 
 ### Optional secrets (Settings → Secrets and variables → Actions)
 
 | Secret | What it enables |
 |---|---|
-| `ANTHROPIC_API_KEY` | **Claude review.** When a tracked README changes, or a new candidate shows up, Claude (`claude-opus-5-5`) reads the README and recent commits and re-scores the effort. It also promotes or rejects candidates automatically. Guardrails clamp the output: a GTA VI milestone only counts if Claude quotes text that really appears in the repo, and groundwork can rise at most 0.3 per run. Reviews are capped at 12 per run. Each costs very roughly $0.05–0.20, depending on README size. |
-| `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | Reddit search. Reddit blocks anonymous API and RSS access, so Reddit is skipped without these. The API is free for small non-commercial use, but since late 2025 every new app needs Reddit's manual approval. Create a "script" app at reddit.com/prefs/apps, request access, and paste the client ID and secret here once approved. |
-| `X_BEARER_TOKEN` | X recent search. This needs a paid X API tier. |
+| `ANTHROPIC_API_KEY` | Optional AI review and news writing. Not needed to build the site or run the scout. |
+| `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | Optional Reddit search. Reddit is skipped if credentials are absent or access is unavailable. |
+| `X_BEARER_TOKEN` | Optional X search; omit it to keep the scout keyless. |
 
-Without any secrets the scout still runs on every keyless source, and new finds wait in *New candidates* for review.
+Without these optional secrets, the scout still runs on its public sources. GitHub's anonymous rate limit is lower; set the free workflow `GITHUB_TOKEN` for higher limits. Private or unauthenticated GitHub repositories are treated as unavailable and do not stop the static site build.
 
 ### Daily Claude editor (alternative to an API key)
 
@@ -50,7 +50,7 @@ Instead of `ANTHROPIC_API_KEY`, a scheduled Claude session on the maintainer's P
 Everything lives in `data/tracker.json`:
 
 - `efforts[]`: each effort has a `tier` (`tracked` puts it in the race, `watchlist` lists it below). Each also carries `groundwork` (four 0–1 values), `gta` (`loads`/`boots`/`menu`/`ingame` are 0, 0.5 or 1, plus `fps` and `stability`), and short `highlights` and `blockers`.
-- `exe`: drives the countdown. If the release time is announced, set `expectedAt` (ISO time) and `timeAnnounced: true`. When it drops, set `status: "released"` and `releasedAt`, and the countdown turns into a "time since release" clock.
+- `exe`: records the reported Xbox Series executable v1.0.2.1 release. The tracker measures PC compatibility layer progress.
 - `candidates[]`: move one into `efforts` to promote it, or into `ignored` to dismiss it.
 - `teamBars[]`: a team tracked on its own goals, shown as a collapsed card under the headline bar. Each has `parts` (`label`, `weight`, `note`, and either `value` from 0 to 1 or `current` against `target` with a `unit`, such as 17 of 30 fps), and its score is their weighted average. `avatar`, `summary`, `goals`, `later` (plans for after 100%), `access` and `updatedAt` are optional. Team bars aren't ranked and don't count in the headline.
 - `site.heroImage`: the hero photo (see below). An optional `site.heroCredit` adds a credit line under it.
@@ -59,7 +59,7 @@ Scoring is in `assets/js/scoring.js`, shared by the site and the scout. Groundwo
 
 ## Hero photo
 
-The hero shows an original sunset illustration until the photo loads. The photo is `assets/img/hero-miami.jpg` (2400px wide): Brickell, Miami, at night, by Steele Rutherford on Unsplash, free to use under the Unsplash License without a credit line. `assets/img/social-miami.jpg` (1200×630) is the share card, made from the same photo. Give a replaced image a new filename: images are cached for 4 hours in browsers and for days by link previews. Don't use GTA VI artwork or footage there.
+The hero uses `assets/img/hero-miami.jpg`. `assets/img/social-build-tracker.png` is the Build Tracker VI share card.
 
 ## Local preview
 
@@ -69,7 +69,7 @@ Any static server works. On Windows without Node or Python:
 powershell -ExecutionPolicy Bypass -File tools/serve.ps1 -Port 8080
 ```
 
-Then open http://localhost:8080. To try the scout locally with Node 20+, run `node scripts/scout.mjs --dry-run`. Setting `GITHUB_TOKEN` avoids the 60-requests-per-hour anonymous limit.
+Then open http://localhost:8080. To try the scout locally with Node 20+, run `node scripts/scout.mjs --dry-run`. Setting `GITHUB_TOKEN` avoids the 60-requests-per-hour anonymous limit. Generate the news archive, RSS feed and sitemap with `node scripts/build-site.mjs`; the build needs no API keys.
 
 ## Disclaimer
 

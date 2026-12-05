@@ -1,4 +1,4 @@
-// PortWatch Lab scoring run (.github/workflows/lab.yml, every 15 minutes).
+// Build Tracker Lab scoring run (.github/workflows/lab.yml, every 15 minutes).
 //  1. Downloads the last 30 days of reports from the Lab API (functions/api/lab, admin token).
 //  2. Runs the engine (assets/js/lab-engine.js) over all of them.
 //  3. Writes data/community.json, which the site reads (the main bar, the race and the Lab page).
@@ -79,7 +79,7 @@ const efforts = Object.fromEntries((tracker.efforts || []).map((e) => [e.id, e])
 // fps is put on, which the Lab page shows.
 const out = {
   updated: new Date().toISOString(),
-  note: 'Scores from PortWatch Lab reports. Since 2026-11-30 they are the site\'s main progress bar and race.',
+  note: 'Scores from Build Tracker Lab reports. Since 2026-11-30 they are the site\'s main progress bar and race.',
   reference: result.model?.reference || null,
   totals: { testers: Object.keys(result.users).length, reports: result.model?.reportsUsed ?? 0 },
   builds: {},

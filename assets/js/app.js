@@ -71,260 +71,11 @@ const savedRunsOn = (() => {
 })();
 const state = { data: null, lab: [], sort: 'score', rt: '', ...savedRunsOn };
 
-// ---------- Sponsored placements: Instant Gaming ----------
-// The GTA VI deal under the hero's answer and the deals banner between News and the Watchlist. Every link carries
-// the affiliate code and rel="sponsored", and every placement is labelled Sponsored. Kept apart from the race, the
-// scores and the news.
-//
-// Both are built here, in the page's own script, and every class name they use is made up afresh on each page load
-// (spName): no fixed id, class or file names them. Their styles are SPONSOR_CSS, with each `__name` swapped for that
-// load's class name. main() runs renderSponsor without waiting on it, and a failure in it only leaves them out.
-//
-// Prices come from data/deals.json, which scripts/update-deals.mjs refreshes every few hours
-// (.github/workflows/deals.yml); that script reads the products from the `path:` entries below. Each price shows only
-// for PRICE_TTL_MS after it was checked, then that product falls back to "Get the key", so the page never shows a
-// stale price. Never put an API key or other secret here or in deals.json.
-const IG = 'https://www.instant-gaming.com';
-const IG_REF = 'gamer-053645e'; // affiliate code (?igr=)
-// Instant Gaming's store for each site language. It redirects the English product slugs and keeps ?igr=.
-const IG_STORE = { en: 'en', 'pt-BR': 'br', es: 'es' };
-const PRICE_TTL_MS = 24 * 3600e3;
-const PRICE_WAIT_MS = 4000; // past this, the placements render without prices instead of waiting on deals.json
-const IG_CDN = 'https://gaming-cdn.com/images/products';
-
-const IG_PRODUCTS = {
-  xbox: { path: '15505-buy-grand-theft-auto-vi-xbox-series-x-s-microsoft-store/', name: 'Grand Theft Auto VI', plat: 'Xbox Series X|S', short: 'Xbox Series X|S',
-    img: `${IG_CDN}/15505/380x218/grand-theft-auto-vi-xbox-series-x-s-microsoft-store-cover.jpg` },
-  ps5: { path: '15506-buy-grand-theft-auto-vi-playstation-5-playstation-store/', name: 'Grand Theft Auto VI', plat: 'PlayStation 5', short: 'PS5',
-    img: `${IG_CDN}/15506/380x218/grand-theft-auto-vi-playstation-5-playstation-store-cover.jpg` },
-  ultimate: { path: '23073-buy-grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store/', name: 'GTA VI Ultimate Edition', plat: 'Xbox Series X|S',
-    img: `${IG_CDN}/23073/380x218/grand-theft-auto-vi-ultimate-edition-xbox-series-x-s-microsoft-store-cover.jpg` },
-  gtav: { path: '4211-buy-grand-theft-auto-v-enhanced-pc-rockstar/', name: 'GTA V Enhanced', plat: 'PC · Rockstar',
-    img: `${IG_CDN}/4211/380x218/grand-theft-auto-v-enhanced-pc-rockstar-cover.jpg` },
-  rdr2: { path: '5653-buy-red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar/', name: 'RDR2 Ultimate Edition', plat: 'PC · Rockstar',
-    img: `${IG_CDN}/5653/380x218/red-dead-redemption-2-ultimate-edition-ultimate-edition-pc-game-rockstar-cover.jpg` },
-};
-
-// The prices start loading with the page: { [Instant Gaming product id]: { price, off } }, fresh ones only.
-const igPrices = fetch(`data/deals.json?ts=${Math.floor(Date.now() / 6e4)}`, { cache: 'no-cache', signal: AbortSignal.timeout?.(PRICE_WAIT_MS) })
-  .then((r) => (r.ok ? r.json() : null))
-  .then((d) => Object.fromEntries(Object.entries(d?.prices || {})
-    .filter(([, p]) => Date.now() - Date.parse(p.checked) < PRICE_TTL_MS && Number(p.price) > 0)))
-  .catch(() => ({}));
-
-// This page load's class name for `key`: a letter from b to z, then six random letters or digits.
-const spNames = {};
-function spName(key) {
-  if (!spNames[key]) {
-    const bytes = crypto.getRandomValues(new Uint8Array(7));
-    let name = String.fromCharCode(98 + (bytes[0] % 25));
-    for (const b of bytes.subarray(1)) name += (b % 36).toString(36);
-    spNames[key] = name;
-  }
-  return spNames[key];
-}
-
-// Instant Gaming's brand orange is #ff5400. The hero deal sits on the hero photo and the banner is a dark "night"
-// card in both themes, so both use fixed light-on-dark colours.
-const SPONSOR_CSS = `
-.__head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 6px; }
-.__ad { padding: 2px 8px; border: 1px solid rgba(255, 255, 255, .42); border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .88); }
-.__logo { display: block; width: auto; height: 30px; }
-.__off { padding: 3px 7px; border-radius: 8px; background: #170b30; color: #ffd27a; font-size: 12.5px; font-weight: 800; line-height: 1.2; font-variant-numeric: tabular-nums; white-space: nowrap; }
-
-.__deal {
-  max-width: 560px;
-  margin: 26px 0 0;
-  padding: 14px 14px 14px 18px;
-  border-radius: 22px;
-  background: linear-gradient(135deg, rgba(255, 84, 0, .26), rgba(255, 255, 255, .09) 60%);
-  border: 1px solid rgba(255, 255, 255, .26);
-  backdrop-filter: blur(18px) saturate(1.3);
-  -webkit-backdrop-filter: blur(18px) saturate(1.3);
-  box-shadow: 0 20px 60px rgba(10, 6, 30, .35);
-  animation: rise .6s ease both;
-}
-.__pitch { margin: 0 0 12px; font-size: 15px; line-height: 1.45; color: rgba(255, 255, 255, .88); }
-.__pitch b { color: #fff; font-weight: 800; }
-.__buy { display: flex; flex-wrap: wrap; gap: 10px; }
-.__btn {
-  position: relative; isolation: isolate; overflow: hidden;
-  flex: 1 1 210px; min-width: 0;
-  display: flex; align-items: center; gap: 10px;
-  padding: 9px 10px 9px 16px;
-  border-radius: 15px;
-  color: #fff; text-decoration: none;
-  background: linear-gradient(135deg, #ff7a2a, #ff5400 55%, #e64200);
-  box-shadow: 0 8px 24px rgba(255, 84, 0, .42), inset 0 1px 0 rgba(255, 255, 255, .3);
-  transition: transform .15s, box-shadow .15s, filter .15s;
-}
-.__btn::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, .4) 50%, transparent 65%); transform: translateX(-100%); animation: __shine 6s ease-in-out 1.5s infinite; }
-.__btn + .__btn::after { animation-delay: 1.8s; }
-@keyframes __shine { 0%, 60% { transform: translateX(-100%); } 85%, 100% { transform: translateX(100%); } }
-.__btn:hover { transform: translateY(-2px); filter: brightness(1.06); box-shadow: 0 12px 32px rgba(255, 84, 0, .62), inset 0 1px 0 rgba(255, 255, 255, .3); }
-.__btn:active { transform: none; }
-.__btn:focus-visible, .__tile:focus-visible, .__all:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.__btnText { display: grid; min-width: 0; margin-right: auto; line-height: 1.15; }
-.__btnText small { overflow: hidden; font-size: 12px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; opacity: .92; }
-.__btnText b { font-family: var(--display); font-size: 20px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.__go { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: rgba(255, 255, 255, .2); }
-.__go svg, .__all svg, .__cta svg { width: 16px; height: 16px; transition: transform .15s; }
-.__btn:hover .__go svg, .__all:hover svg, .__tile:hover .__cta svg { transform: translateX(2px); }
-@media (max-width: 520px) {
-  .__deal { margin-top: 20px; padding: 13px 12px 12px 14px; border-radius: 20px; }
-  .__pitch { font-size: 14.5px; }
-  .__btn { flex-basis: 100%; }
-}
-
-.__banner {
-  position: relative; isolation: isolate; overflow: hidden;
-  padding: 30px 32px 28px;
-  border-radius: 28px;
-  color: #fff;
-  background:
-    radial-gradient(70% 90% at 100% 0%, rgba(255, 84, 0, .42), transparent 62%),
-    radial-gradient(60% 90% at 0% 100%, rgba(122, 92, 255, .38), transparent 62%),
-    linear-gradient(160deg, #26124d 0%, #160b2e 55%, #0e0a1d 100%);
-  box-shadow: var(--shadow-lg);
-}
-.__sun {
-  position: absolute; z-index: -1; right: -70px; top: -150px;
-  width: 340px; height: 340px; border-radius: 50%;
-  background: linear-gradient(#fff1b0, #ffb05c 55%, #ff3d7f);
-  opacity: .42;
-  -webkit-mask-image: linear-gradient(#000 0 56%, transparent 56% 59%, #000 59% 68%, transparent 68% 72%, #000 72% 80%, transparent 80% 85%, #000 85%);
-  mask-image: linear-gradient(#000 0 56%, transparent 56% 59%, #000 59% 68%, transparent 68% 72%, #000 72% 80%, transparent 80% 85%, #000 85%);
-}
-.__banner .__logo { height: 38px; }
-.__bannerHead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; margin: 0 0 24px; }
-.__title {
-  margin: 10px 0 8px;
-  font-size: clamp(28px, 3.6vw, 44px); font-weight: 900; line-height: 1.02; letter-spacing: -.035em;
-  background: linear-gradient(90deg, #fff 0%, #ffe2a8 55%, #ff8a5c 100%);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-  padding-bottom: .08em;
-}
-.__sub { max-width: 58ch; margin: 0; font-size: 15.5px; color: rgba(255, 255, 255, .8); }
-.__all {
-  flex: none; display: inline-flex; align-items: center; gap: 8px;
-  padding: 13px 18px 13px 22px; border-radius: 999px;
-  background: linear-gradient(135deg, #ff7a2a, #ff5400 55%, #e64200);
-  color: #fff; font-weight: 800; text-decoration: none;
-  box-shadow: 0 10px 28px rgba(255, 84, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .3);
-  transition: transform .15s, box-shadow .15s;
-}
-.__all:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(255, 84, 0, .65), inset 0 1px 0 rgba(255, 255, 255, .3); }
-.__groups { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 18px; }
-.__groupLabel { margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .68); }
-.__tiles { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; }
-.__tile {
-  display: flex; flex-direction: column; min-width: 0;
-  border-radius: 16px; overflow: hidden;
-  background: rgba(255, 255, 255, .07);
-  border: 1px solid rgba(255, 255, 255, .12);
-  color: #fff; text-decoration: none;
-  transition: transform .18s, border-color .18s, background .18s, box-shadow .18s;
-}
-.__tile:hover { transform: translateY(-4px); border-color: rgba(255, 122, 42, .85); background: rgba(255, 255, 255, .1); box-shadow: 0 14px 34px rgba(255, 84, 0, .3); }
-.__cover { position: relative; display: block; aspect-ratio: 380 / 218; overflow: hidden; background: linear-gradient(135deg, #4b2386, #e0337f 60%, #ff7a4d); }
-.__cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
-.__tile:hover .__cover img { transform: scale(1.05); }
-.__cover .__off { position: absolute; left: 8px; top: 8px; background: #ff5400; color: #fff; box-shadow: 0 4px 12px rgba(0, 0, 0, .35); }
-.__tileBody { display: grid; gap: 1px; padding: 10px 12px 12px; }
-.__plat { font-size: 11.5px; font-weight: 700; letter-spacing: .02em; color: rgba(255, 255, 255, .62); }
-.__name { overflow: hidden; font-size: 14px; font-weight: 700; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap; }
-.__row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; }
-.__price { font-family: var(--display); font-size: 19px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.__cta { display: inline-flex; align-items: center; gap: 4px; padding: 5px 9px 5px 12px; border-radius: 999px; background: #ff5400; font-size: 12.5px; font-weight: 800; }
-.__cta svg { width: 14px; height: 14px; }
-@media (max-width: 1000px) { .__groups { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 760px) {
-  .__banner { padding: 24px 18px 20px; border-radius: 22px; }
-  .__sun { right: -140px; top: -190px; opacity: .26; }
-  .__banner .__logo { height: 32px; }
-  .__all { width: 100%; justify-content: center; }
-  .__tiles { grid-auto-columns: minmax(190px, 68%); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -18px; padding: 0 18px 4px; scroll-padding: 0 18px; }
-  .__tiles::-webkit-scrollbar { display: none; }
-  .__tile { scroll-snap-align: start; }
-  .__tile:hover { transform: none; }
-}
-`;
-
-async function renderSponsor() {
-  const lede = $('.hero-copy .lede');
-  const news = $('#news');
-  if (!lede && !news) return;
-  const prices = await igPrices;
-  const k = spName;
-  const priceOf = (p) => prices[p.path.split('-')[0]];
-  const igUrl = (path = '') => `${IG}/${IG_STORE[getLang()] || 'en'}/${path}?igr=${IG_REF}`;
-  const offChip = (d) => (Number(d?.off) > 0 ? `<span class="${k('off')}">-${Math.round(d.off)}%</span>` : '');
-  const money = (n) => new Intl.NumberFormat(locale(), { style: 'currency', currency: 'EUR' }).format(n);
-  const linkAttrs = (href, label) => `href="${esc(href)}" target="_blank" rel="sponsored noopener"${label ? ` aria-label="${esc(label)}"` : ''}`;
-  const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  const head = `<p class="${k('head')}"><img class="${k('logo')}" src="assets/img/instant-gaming-logo.svg" alt="Instant Gaming" width="1218" height="348">` +
-    `<span class="${k('ad')}">${esc(t('ig.sponsored'))}</span></p>`;
-
-  const style = document.createElement('style');
-  style.textContent = SPONSOR_CSS.replace(/__([a-zA-Z]+)/g, (_, key) => k(key));
-  document.head.append(style);
-
-  // Hero deal: GTA VI on console, right under the answer.
-  if (lede) {
-    const btn = (p) => {
-      const d = priceOf(p);
-      return `<a class="${k('btn')}" ${linkAttrs(igUrl(p.path), t('ig.buyFor', { game: p.name, plat: p.plat }))}>` +
-        `<span class="${k('btnText')}"><small>${esc(p.short)}</small><b>${d ? esc(money(d.price)) : esc(t('ig.getKey'))}</b></span>` +
-        offChip(d) +
-        `<span class="${k('go')}">${arrow}</span></a>`;
-    };
-    const deal = document.createElement('aside');
-    deal.className = k('deal');
-    deal.setAttribute('aria-label', t('ig.aria'));
-    deal.innerHTML = head +
-      `<p class="${k('pitch')}"><b>${esc(t('ig.dealLead'))}</b> ${esc(t('ig.dealText'))}</p>` +
-      `<div class="${k('buy')}">${btn(IG_PRODUCTS.xbox)}${btn(IG_PRODUCTS.ps5)}</div>`;
-    lede.after(deal);
-  }
-
-  // Deals banner: its own section after News, apart from the race and the news.
-  if (news) {
-    const tile = (p) => {
-      const d = priceOf(p);
-      return `<a class="${k('tile')}" ${linkAttrs(igUrl(p.path), t('ig.buyFor', { game: p.name, plat: p.plat }))}>` +
-        `<span class="${k('cover')}"><img src="${esc(p.img)}" alt="" width="380" height="218" loading="lazy" decoding="async" referrerpolicy="no-referrer">` +
-        offChip(d) + '</span>' +
-        `<span class="${k('tileBody')}"><span class="${k('plat')}">${esc(p.plat)}</span><b class="${k('name')}">${esc(p.name)}</b>` +
-        `<span class="${k('row')}"><span class="${k('price')}">${d ? esc(money(d.price)) : ''}</span><span class="${k('cta')}">${esc(t('ig.buy'))}${arrow}</span></span></span></a>`;
-    };
-    const group = (label, products) => `<div><p class="${k('groupLabel')}">${esc(label)}</p>` +
-      `<div class="${k('tiles')}">${products.map(tile).join('')}</div></div>`;
-    const banner = document.createElement('section');
-    banner.className = 'wrap section';
-    banner.setAttribute('aria-label', t('ig.aria'));
-    banner.innerHTML =
-      `<div class="${k('banner')}">` +
-        `<div class="${k('sun')}" aria-hidden="true"></div>` +
-        `<div class="${k('bannerHead')}">` +
-          `<div>${head}<h2 class="${k('title')}">${esc(t('ig.bannerTitle'))}</h2><p class="${k('sub')}">${esc(t('ig.bannerText'))}</p></div>` +
-          `<a class="${k('all')}" ${linkAttrs(igUrl('l/gta6'))}>${esc(t('ig.allDeals'))}${arrow}</a>` +
-        '</div>' +
-        `<div class="${k('groups')}">` +
-          group(t('ig.consoleGroup'), [IG_PRODUCTS.xbox, IG_PRODUCTS.ps5, IG_PRODUCTS.ultimate]) +
-          group(t('ig.pcGroup'), [IG_PRODUCTS.gtav, IG_PRODUCTS.rdr2]) +
-        '</div>' +
-      '</div>';
-    // A cover the CDN can't serve leaves the tile's gradient instead of a broken image.
-    for (const img of banner.querySelectorAll(`.${k('cover')} img`)) img.addEventListener('error', () => img.remove(), { once: true });
-    news.after(banner);
-  }
-}
-
 async function main() {
   // The pinned message is optional: it loads alongside and never holds up or breaks the page.
   const pinned = fetch(`data/pinned.json?ts=${Math.floor(Date.now() / 6e4)}`, { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  // PortWatch Lab's scores (data/community.json, rewritten about every 15 minutes by the Lab's scoring run) drive the main
+  // Build Tracker Lab's scores (data/community.json, rewritten about every 15 minutes by the Lab's scoring run) drive the main
   // bar and the race. If the file can't be read, both show "collecting data" and the rest of the page carries on.
   const community = fetch(`data/community.json?ts=${Math.floor(Date.now() / 6e4)}`, { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : null)).catch(() => null);
@@ -334,7 +85,7 @@ async function main() {
     community,
     initI18n(),
   ]);
-  renderSponsor().catch((err) => console.warn('Sponsor placements skipped:', err));
+
   const data = await res.json();
   state.data = data;
   for (const e of data.efforts) Object.assign(e, { _s: scoreEffort(e) });
@@ -367,6 +118,16 @@ function renderMeta(data) {
     ? `${t('footer.scoutRun', { ago: ago(sc.lastRun) })}${sc.lastSummary ? `: ${sc.lastSummary}` : ''}`
     : t('inbox.every');
   window.addEventListener('scroll', () => $('#nav').classList.toggle('is-scrolled', window.scrollY > 8), { passive: true });
+  const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+  const navTargets = navLinks.map((link) => ({ link, target: document.querySelector(link.getAttribute('href')) })).filter((x) => x.target);
+  const updateNavCurrent = () => {
+    const active = navTargets.filter((x) => x.target.getBoundingClientRect().top <= 180)
+      .sort((a, b) => b.target.getBoundingClientRect().top - a.target.getBoundingClientRect().top)[0] || navTargets[0];
+    navTargets.forEach((x) => x.link.classList.toggle('is-current', x === active));
+  };
+  window.addEventListener('scroll', updateNavCurrent, { passive: true });
+  window.addEventListener('hashchange', updateNavCurrent);
+  updateNavCurrent();
 }
 
 function renderHeroArt(site) {
@@ -449,8 +210,8 @@ function startCountdown(exe) {
   setInterval(tick, 1000);
 }
 
-/* ---------- PortWatch Lab: the scores behind the main bar and the race ----------
-   Since 2026-11-30 (owner's call: the Lab's trial is over) the headline and the race come from PortWatch Lab:
+/* ---------- Build Tracker Lab: the scores behind the main bar and the race ----------
+   Since 2026-11-30 (owner's call: the Lab's trial is over) the headline and the race come from Build Tracker Lab:
    data/community.json, rewritten about every 15 minutes by the Lab's scoring run from testers' reports at 1440p upscaled to
    4K with no frame generation. The Lab squeezes the site's ladder into 0-30% (Playable at LADDER_SHARE), then
    frame rate, graphical fidelity and memory use fill the rest. tracker.json's hand-set scores still drive the
@@ -565,7 +326,13 @@ function renderOverall(c) {
     ${c?.totals?.reports ? `<span class="lab-note">${esc(t('ov.labFoot', { n: c.totals.reports.toLocaleString(locale()) }))}</span>` : ''}
     <span class="lab-links"><a class="lab-cta" href="lab/">${esc(t('lab.join'))} <span aria-hidden="true">→</span></a></span>`;
 
-  const draw = () => { drawMarkers(ranked.slice(0, 6), top); layoutMegaLabels(); };
+  const duvalEffort = state.data.efforts.find((e) => e.id === 'project-duval');
+  const duvalScore = duvalEffort?._s?.score;
+  const duvalMarker = duvalEffort && Number.isFinite(duvalScore) ? {
+    id: duvalEffort.id, name: duvalEffort.name, repo: duvalEffort.repo, effort: duvalEffort,
+    lab: { score: duvalScore, reached: 'groundwork' }, testers: 0, featured: true,
+  } : null;
+  const draw = () => { drawMarkers([...ranked.slice(0, 6), ...(duvalMarker ? [duvalMarker] : [])], top); layoutMegaLabels(); };
   draw();
   document.fonts?.ready.then(draw); // Inter swaps in after first paint and changes label widths
   let raf;
@@ -602,8 +369,8 @@ function drawMarkers(builds, leader) {
       const b = it.b;
       const src = labAvatar(b);
       const face = src ? `<img src="${esc(src)}" alt="" loading="lazy" data-fallback="${esc(b.name.slice(0, 2))}">` : `<span class="mk-fallback">${esc(b.name.slice(0, 2))}</span>`;
-      const tip = [msLabel(b.lab.reached), labRt(b), tn('lab.testers', b.testers)].filter(Boolean).join(' · ');
-      return `<a class="marker ${b === leader ? 'is-leader' : ''}" href="#lab-${esc(labHash(b))}" style="left:${it.a}px;bottom:${H - avatarY - 32}px;--i:${i}"
+      const tip = b.featured ? 'Pontuação informada pelo projeto · aguardando verificação independente' : [msLabel(b.lab.reached), labRt(b), tn('lab.testers', b.testers)].filter(Boolean).join(' · ');
+      return `<a class="marker ${b === leader ? 'is-leader' : ''} ${b.featured ? 'is-featured' : ''}" href="#lab-${esc(labHash(b))}" style="left:${it.a}px;bottom:${H - avatarY - 32}px;--i:${i}"
                 data-tip-title="${esc(b.name)} · ${pct(b.lab.score)}%" data-tip="${esc(tip)}">
                 <span class="mk-name">${esc(b.name)} · ${pct(b.lab.score)}%</span>
                 ${face}
@@ -661,6 +428,7 @@ function renderTeamBars(teams) {
 
 function teamCard(tm) {
   const score = teamScore(tm.parts);
+  const segmentScore = Math.round(score / 10) * 10;
   const total = tm.parts.reduce((s, p) => s + weightOf(p), 0);
   const src = /^assets\/img\/[\w/.-]+$/.test(tm.avatar || '') ? tm.avatar : '';
   const parts = tm.parts.map((p) => {
@@ -680,7 +448,7 @@ function teamCard(tm) {
         <span class="kicker">${esc(t('team.kicker'))}</span>
         <span class="team-name">${esc(tm.name)}${tm.access ? `<span class="team-private"><span class="pb-lock" aria-hidden="true"></span>${esc(t('effort.privateBadge'))}</span>` : ''}</span>
       </span>
-      <span class="bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(score)}" aria-label="${esc(t('team.barLabel', { name: tm.name }))}"><span class="bar-fill" data-width="${score}"></span></span>
+      <span class="bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(score)}" aria-label="${esc(t('team.barLabel', { name: tm.name }))}"><span class="bar-fill" data-width="${segmentScore}"></span></span>
       <span class="team-score">${pct(score)}<small>%</small></span>
       <span class="team-toggle"><span class="team-show">${esc(t('effort.details'))}</span><span class="team-hide">${esc(t('effort.hideDetails'))}</span></span>
     </summary>
@@ -714,7 +482,7 @@ const gpuTags = (e) => (Array.isArray(e.gpu) ? e.gpu : []).filter((v) => GPU_CLA
   .map((v) => `<span class="tag ${GPU_CLASS[v]}" title="${esc(gpuTitle(v))}">${esc(v)}</span>`).join('');
 
 /* ---------- Race ----------
-   The builds open for testing in PortWatch Lab, ranked by their community-tested score, as on the Lab's own
+   The builds open for testing in Build Tracker Lab, ranked by their community-tested score, as on the Lab's own
    cards. The ray-tracing chips show each build in its better mode, or only with RT on or off. Builds whose mode
    doesn't count yet (LAB_MIN_TESTERS testers and every part measured: modeCounts) follow them, unranked, with the
    points a report on them earns (the owner had them first for an evening on 2026-11-30, then moved them back
@@ -741,9 +509,36 @@ function renderRace() {
     : `<li class="empty">${esc(t('race.emptyMeasured', { n: LAB_MIN_TESTERS }))}</li>`;
   const more = list.length > RACE_MAX
     ? `<li class="race-more"><a class="lab-btn" href="lab/#builds">${esc(t('race.more', { n: list.length }))}</a></li>` : '';
-  $('#race-list').innerHTML = (list.slice(0, RACE_MAX).map((v) => labCard(v, ranked.indexOf(v) + 1)).join('') || empty) + more +
+  $('#race-list').innerHTML = duvalRaceCard() + (list.slice(0, RACE_MAX).map((v) => labCard(v, ranked.indexOf(v) + 1)).join('') || empty) + more +
     (wait.length ? labWaiting(wait) : '') + labNuked(state.data.nukedBuilds || []);
   observeBars();
+}
+
+// Duval is featured as a tracked effort, but stays outside the Lab rankings until independent reports exist.
+function duvalRaceCard() {
+  const e = state.data.efforts.find((item) => item.id === 'project-duval');
+  if (!e) return '';
+  const url = 'https://github.com/LazyMorgan/projectduval';
+  const benchmark = e.benchmark || {};
+  const score = Number.isFinite(e._s?.score) ? e._s.score : benchmark.score;
+  const scoreLabel = Number.isFinite(score) ? `${pct(score)}%` : '—';
+  const milestones = [
+    `${benchmark.inGame ? 'In-game' : 'In-game pendente'} · ${benchmark.verified ? 'verificado' : 'informado'}`,
+    `${benchmark.fpsAtLeast30 ? '30+ FPS' : '30+ FPS pendente'} · ${benchmark.verified ? 'verificado' : 'informado'}`,
+    `${benchmark.frameGeneration || '6x FG'} · ${benchmark.verified ? 'verificado' : 'informado'}`,
+  ];
+  return `<li class="effort duval-feature" id="lab-project-duval">
+    <div class="e-rank">★</div><div class="e-main">
+      <div class="e-top"><img class="e-avatar" src="${esc(effortAvatar(e))}" alt="Logo do Project Duval" loading="lazy" data-hide-on-error><div class="e-title"><h3><a href="${url}" target="_blank" rel="noopener nofollow">Project Duval</a></h3><p class="e-by">LazyMorgan/projectduval · destaque acompanhado</p></div>
+      <div class="e-score"><b>${scoreLabel}</b><small>${benchmark.verified ? 'benchmark verificado' : 'pontuação informada'}</small></div></div>
+      <div class="tags"><span class="tag tag-duval">Destaque Build Tracker VI</span><span class="tag tag-duval">RTX 5060 · 8 GB</span></div>
+      <p class="lab-facts">${benchmark.verified ? 'Medições independentes confirmadas.' : 'Métricas informadas pelo projeto; aguardando evidências independentes.'}</p>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Number.isFinite(score) ? score : 0}" aria-label="Pontuação informada do Project Duval: ${scoreLabel}"><div class="bar-track"><div class="bar-fill" data-width="${Number.isFinite(score) ? score : 0}"></div></div></div>
+      <div class="duval-milestones">${milestones.map((item) => `<span>${esc(item)}</span>`).join('')}</div>
+      <ul class="duval-highlights">${(e.highlights || []).map((item) => `<li>${esc(item)}</li>`).join('')}</ul>
+      <div class="e-foot"><a class="lab-btn is-primary" href="${url}" target="_blank" rel="noopener nofollow">Ver projeto</a><span class="spacer"></span><span class="lab-pts">Aguardando testes comunitários</span></div>
+    </div>
+  </li>`;
 }
 
 // Builds taken off GitHub (tracker.json `nukedBuilds`, owner's call 2026-12-01), greyed at the bottom of the race
@@ -775,7 +570,7 @@ function labNuked(list) {
         ${scored ? `<span class="ln-score" title="${esc(t('nuked.lastTip', { mode, n: L.testers ?? 0 }))}"><b>${pct(L.score)}<span>%</span></b><small>${esc(t('nuked.last'))}</small></span>` : ''}
         <span class="ln-tags">
           ${L.testers ? `<span class="tag" title="${esc(t('nuked.testersTip'))}">${esc(tn('lab.testers', L.testers))}</span>` : ''}
-          ${link ? `<a class="tag ln-cause" href="${esc(link)}" target="_blank" rel="noopener" title="${esc(causeTip)}">${esc(t(cause === 'tos' ? 'nuked.tos' : 'nuked.dmca'))}</a>` : `<span class="tag ln-cause" title="${esc(causeTip)}">${esc(t(cause === 'tos' ? 'nuked.tos' : 'nuked.dmca'))}</span>`}
+          ${link ? `<a class="tag ln-cause ln-cause-${cause}" href="${esc(link)}" target="_blank" rel="noopener" title="${esc(causeTip)}">${esc(t(cause === 'tos' ? 'nuked.tos' : 'nuked.dmca'))}</a>` : `<span class="tag ln-cause ln-cause-${cause}" title="${esc(causeTip)}">${esc(t(cause === 'tos' ? 'nuked.tos' : 'nuked.dmca'))}</span>`}
           ${when ? `<time class="ln-when" datetime="${esc(n.at)}">${esc(when)}</time>` : ''}
         </span>
       </li>`;
@@ -993,17 +788,27 @@ function renderWatchlist(data) {
   const rows = data.efforts.filter((e) => e.tier === 'watchlist' && !e.nuked).sort((a, b) => b._s.score - a._s.score || byStars(a, b));
   if (!rows.length) { $('#watchlist').hidden = true; return; }
   foldLabel($('#watch-toggle'), t('fold.projects', { n: rows.length }));
-  const head =['watch.project', 'watch.approach', 'watch.progress', 'watch.stars', 'watch.lastPush'].map((k) => `<span>${esc(t(k))}</span>`).join('');
-  $('#watch-list').innerHTML = `
-    <div class="w-row w-head" role="row">${head}</div>` +
-    rows.map((e) => `
-    <div class="w-row" role="row" id="effort-${esc(e.id)}">
-      <div class="w-name"><a href="${esc(repoUrl(e.repo, e.branch))}" target="_blank" rel="noopener">${esc(e.name)}</a><p>${esc(e.summary)}</p></div>
-      <span class="w-muted">${esc(e.approach)}${e.target && /gta|ps5/i.test(e.target) ? ` · ${esc(e.target)}` : ''}${e.gpu?.length ? `<span class="w-gpu">${gpuTags(e)}</span>` : ''}</span>
-      <div class="w-bar"><div class="bar-track"><div class="bar-fill" data-width="${e._s.score}"></div></div><b>${pct(e._s.score)}%</b></div>
-      <span class="w-muted">★ ${fmtK(e.stats?.stars)}</span>
-      <span class="w-muted">${esc(ago(e.stats?.pushedAt))}</span>
-    </div>`).join('');
+  const labBuild = (e) => state.lab.find((b) => b.effortId === e.id || (e.labId && b.id === e.labId) || b.id === e.id);
+  const modeScore = (build, mode) => {
+    const value = build?.modes?.[mode]?.lab?.score ?? build?.modes?.[mode]?.score;
+    return Number.isFinite(value) ? value : null;
+  };
+  const miniMode = (build, mode, label) => {
+    const score = modeScore(build, mode);
+    return `<div class="w-mode"><span>${label}</span><div class="w-mini-track" role="progressbar" aria-label="${label}: ${score == null ? 'sem medições' : `${pct(score)}%`}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${score == null ? 0 : score}"><i data-width="${score == null ? 0 : score}"></i></div><b>${score == null ? '—' : `${pct(score)}%`}</b></div>`;
+  };
+  $('#watch-list').innerHTML = `<div class="watch-grid">${rows.map((e) => {
+    const build = labBuild(e);
+    const reportHref = build ? `lab/#report/${esc(labHash(build))}` : 'lab/#nominate';
+    const reportText = build ? t('watch.test') : t('watch.nominate');
+    return `<article class="w-card" id="effort-${esc(e.id)}">
+      <header class="w-card-head"><div class="w-name"><a href="${esc(repoUrl(e.repo, e.branch))}" target="_blank" rel="noopener">${esc(e.name)}</a><p>${esc(e.summary)}</p></div><span class="w-status">${esc(msLabel(e._s.reached))}</span></header>
+      <p class="w-card-route">${esc(e.approach)}${e.target && /gta|ps5/i.test(e.target) ? ` · ${esc(e.target)}` : ''}</p>
+      ${e.gpu?.length ? `<div class="w-gpu">${gpuTags(e)}</div>` : ''}
+      <div class="w-modes">${miniMode(build, 'on', t('lab.rtOn'))}${miniMode(build, 'off', t('lab.rtOff'))}</div>
+      <footer class="w-card-foot"><span>★ ${fmtK(e.stats?.stars)} · ${esc(ago(e.stats?.pushedAt))}</span><a class="w-test" href="${reportHref}">${esc(reportText)} <span aria-hidden="true">↗</span></a></footer>
+    </article>`;
+  }).join('')}</div>`;
 }
 
 /* ---------- Toolkit ---------- */
@@ -1059,21 +864,22 @@ function storyMedia(n) {
 
 function renderNews(news) {
   // Newest first, by publish time (or day, for older posts); ties keep their order in the data.
-  const items = [...news].sort(byNewest);
+  // Lab announcements stay in the archive and tracker data, but the homepage feed only features site news.
+  const items = [...news].filter((n) => String(n.category || '').toLowerCase() !== 'lab').sort(byNewest);
   if (!items.length) { $('#news').hidden = true; return; }
   // Real links to each article's own page (built at deploy) so search engines can follow them;
   // a plain click opens the article in the reader instead.
-  const card = (n, small) => `
-    <a class="story ${small ? 'is-small' : ''}" href="${esc(articlePath(n) || '#news')}" data-story="${esc(n.id)}">
+  const card = (n, featured) => `
+    <a class="story ${featured ? 'story-featured' : 'story-news-card'}" href="${esc(articlePath(n) || '#news')}" data-story="${esc(n.id)}">
       ${storyMedia(n)}
       <div class="story-body">
         ${whenTag(n)}
         <h3>${esc(n.title)}</h3>
         <p>${esc(n.dek)}</p>
-        ${!small && n.image?.credit ? `<span class="story-credit">${esc(t('news.image'))} ${esc(n.image.credit)}</span>` : ''}
+        ${featured && n.image?.credit ? `<span class="story-credit">${esc(t('news.image'))} ${esc(n.image.credit)}</span>` : ''}
       </div>
     </a>`;
-  $('#news-list').innerHTML = card(items[0], false) + `<div class="news-list">${items.slice(1, 7).map((n) => card(n, true)).join('')}</div>`;
+  $('#news-list').innerHTML = `<div class="news-featured">${card(items[0], true)}</div><div class="news-grid">${items.slice(1, 7).map((n) => card(n, false)).join('')}</div>`;
   const heads = (state.data.headlines || []).slice(0, 10);
   if (heads.length) {
     $('#news-list').insertAdjacentHTML('afterend', `
@@ -1102,7 +908,7 @@ function renderNews(news) {
         <div class="sources">
           <h4>${esc(t(n.by === 'announcement' ? 'news.links' : 'news.sources'))}</h4>
           <ul>${(n.sources || []).map((s) => `<li><a href="${esc(safeLink(s.url))}" ${s.url?.startsWith('#') ? '' : 'target="_blank" rel="noopener"'}>${esc(s.outlet)}: ${esc(s.title)}</a></li>`).join('')}</ul>
-          <p class="fine">${n.image?.credit ? `${esc(t('news.image'))} <a href="${esc(safeHttp(n.image.link || n.image.url))}" target="_blank" rel="noopener">${esc(n.image.credit)}</a>. ` : ''}${esc(n.by === 'claude' ? t('news.byClaude') : n.by === 'report' ? t('news.byReport') : n.by === 'announcement' ? t('news.byAnnouncement') : t('news.byPortWatch'))}${page ? ` <a href="${esc(page)}">${esc(t('news.link'))}</a>` : ''}</p>
+          <p class="fine">${n.image?.credit ? `${esc(t('news.image'))} <a href="${esc(safeHttp(n.image.link || n.image.url))}" target="_blank" rel="noopener">${esc(n.image.credit)}</a>. ` : ''}${esc(n.by === 'claude' ? t('news.byClaude') : n.by === 'report' ? t('news.byReport') : n.by === 'announcement' ? t('news.byAnnouncement') : t('news.byBuildTracker'))}${page ? ` <a href="${esc(page)}">${esc(t('news.link'))}</a>` : ''}</p>
         </div>
       </div>`;
     dlg.showModal();

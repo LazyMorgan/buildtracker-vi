@@ -1,9 +1,9 @@
-// Private dashboard, Lab tab: PortWatch Lab testers, reports, open builds and warnings, from
+// Private dashboard, Lab tab: Build Tracker Lab testers, reports, open builds and warnings, from
 // GET /api/lab/admin/stats with the Lab admin token. Separate from the Supabase sign-in on the Site tab,
 // so it works when Supabase doesn't. Runs only on this PC (tools/serve.ps1, localhost:8080); the API
 // answers browsers only from localhost:8080 and :8081.
 const LAB_API = 'https://portwatch-vi.xyz/api/lab';
-const REPO = '4lwayz/portwatch-vi';
+const REPO = 'LazyMorgan/buildtracker-vi';
 const TOKEN_KEY = 'pw-lab-admin-token';
 const HISTORY_KEY = 'pw-lab-score-history';
 const JUMP = 10; // points between two scoring runs, as in scripts/lab-aggregate.mjs
