@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:55:55.287Z",
+  "updated": "2026-12-12T10:34:43.940Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -3160,8 +3160,8 @@
         "forks": 2,
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
-        "pushedAt": "2026-11-26T22:55:43Z",
-        "commits7d": 0,
+        "pushedAt": "2026-12-12T08:46:40Z",
+        "commits7d": 16,
         "archived": false,
         "missing": false
       },
@@ -3988,8 +3988,8 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1172,
-        "pushedAt": "2026-12-11T11:21:26Z"
+        "stars": 1173,
+        "pushedAt": "2026-12-12T09:08:04Z"
       }
     },
     {
@@ -4119,7 +4119,7 @@
       "name": "LNX-victory",
       "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "language": "Rust",
-      "stars": 25,
+      "stars": 26,
       "createdAt": "2026-11-24T21:56:08Z",
       "pushedAt": "2026-12-11T18:11:10Z",
       "defaultBranch": "main",
@@ -4194,9 +4194,9 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 401,
+      "stars": 403,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-11T16:34:44Z",
+      "pushedAt": "2026-12-12T10:22:26Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4269,7 +4269,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1.",
       "language": "Rust",
-      "stars": 178,
+      "stars": 177,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-05T07:54:26Z",
       "defaultBranch": "main",
@@ -9411,13 +9411,6 @@
       "pushedAt": "2026-11-30T04:59:02.983Z"
     },
     {
-      "repo": "bybixi/win-wireless-battery-tray",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-11-30",
-      "pushedAt": "2026-11-30T08:39:31Z"
-    },
-    {
       "repo": "electiveDev/gta6-recomp-news",
       "reason": "thin (substance 22)",
       "auto": true,
@@ -12560,6 +12553,55 @@
       "pushedAt": "2026-12-12T07:50:08Z"
     },
     {
+      "repo": "1ilence/lasvegas-launcher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T10:26:38Z"
+    },
+    {
+      "repo": "bybixi/win-wireless-battery-tray",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T09:06:59Z"
+    },
+    {
+      "repo": "leonchik27182-lgtm/KefirLauncher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T08:36:42Z"
+    },
+    {
+      "repo": "dazacode/keystone",
+      "reason": "thin (substance 8)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T08:06:05Z"
+    },
+    {
+      "repo": "hasoonai734-oss/future-magic-deck-source",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T09:57:31Z"
+    },
+    {
+      "repo": "c4k3ss/GTA-VI-Spotify-Radio",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T10:23:11Z"
+    },
+    {
+      "repo": "integralfx/MemTestHelper",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2024-06-07T00:30:10Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12811,7 +12853,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 77)."
+      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 75)."
     },
     {
       "date": "2026-12-12",
@@ -13186,9 +13228,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-12T07:55:55.287Z",
-    "lastSummary": "19 refreshed, 1 READMEs changed, 165 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-12T07:55:55.287Z",
+    "lastRun": "2026-12-12T10:34:43.940Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 162 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-12T10:34:43.940Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13197,6 +13239,13 @@
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
       "date": "2026-12-12T06:20:49.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Leak: CYBERLEEK Threatens to Release the Full Build to ‘Millions of Gamers’",
+      "outlet": "Tbreak UAE",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlRHNEp0WXRoSmNfWHVxdjRpeTBzQmNsTUx1LW9vYjRGYjhrcXJHM1pFUU11YVJBM19zc1Z6bWFpeU9MaU0wZC00MmFLNjdCZkpYMnJuX0dEdHRZTGZ6bTY4WlJLUUoyU21TTGFiNzdDUnFVZmoxNlBRdnd5MDJQbGs0Yw?oc=5",
+      "date": "2026-12-12T05:42:55.000Z",
       "via": "Google News"
     },
     {
@@ -13222,8 +13271,8 @@
     },
     {
       "title": "GTA 6 Modders on PC Have Added a Fully Functioning iPhone to the Game",
-      "outlet": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEgwQkxBdjdKVl81eGdjTzdYNEpDUS1NWDltelo2OUJlUFVLcWF4eUIyd09MUVA4QTFidHZiVmFvZ1A0ZlpWUzE3bDZVbVgtc19KaHUxZUp4WjlLYlc1ZUpKcWhzOFAyT0NMS05XZ3VpUGkxY1pEcy1sdjlhcnRoOWNB?oc=5",
+      "outlet": "Gadget Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVNKN0pUZzFacWc5QTFHY0FKT20wZWZGZlZxM1p4RGRKN2JIc2ZIekxxZEQtOVBVdEc2dGlwb0puMkdSXzM5a3p2MHd4VkxxcUE4bzh1SUZ2ZmVJMGdnTHlzT1B1eVRRYUFiMUVvV0I1X05ETlNhSUFpV3VKSkt3eEpqZnk4ZW4xRlQxdTdRS1JjajJfN0ZvemJoenBEZ3c?oc=5",
       "date": "2026-12-11T18:30:05.000Z",
       "via": "Google News"
     },
@@ -13249,6 +13298,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 malware: fake leaked builds on piracy sites are traps",
+      "outlet": "Tbreak UAE",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLd18zU0thOWJCVThWMW93eUVFa25uQWFJX3U0eVRQR0lnd1FKT0hoaGhRQ2NMTUt5RTlyMlJucDdvdDFqQWhuS09FQk1fU0FRUkVvVVRxdW94XzRmaG8xVjl3?oc=5",
+      "date": "2026-12-11T15:18:52.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "ClickFix Campaign uses GTA VI as a Lure to Target PC Users",
       "outlet": "KnowBe4 Blog",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnEteHZSd2pQcF9mMDNOMlFJR25sU2paZFFqSWJLVGFfczdfaDRmRUJyYkZYWVQ3QkMzRTREZmRpUEJ5UkhnWlFUYm9WQTBXVzlSNEY1d2huSktRX2FGeGJ6YmRJVUkwM3RMZ3RTQmVHYTl6SFE5ODJIeWpOT2t5aWhhVl9USUtueW5Z?oc=5",
@@ -13264,9 +13320,16 @@
     },
     {
       "title": "GTA 6 PC Port Not Yet Completed: Developers \"Forced to Halt\" by Claude AI – Company Usage Quota Exhausted & $600,000 Lawsuit Claim Faced",
-      "outlet": "36氪",
+      "outlet": "36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GRk5GczdHcGNXQjc3X2NYcnNuVWVLbllJY1dFUnZDRVhkUl9ZQzR4NktJcmVVcVpXUXpNTjd1TjM5T2ZBZk9oUjktQTloY1A3WDJJ?oc=5",
       "date": "2026-12-11T10:53:06.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar Games says GTA 6 leaks were emotionally invasive and difficult to handle",
+      "outlet": "Tech Edition",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjRTQjJlTDhlMXNySXhXc19odm9Ka25aYjBwaW9HdkRnQ2pQZ0pVd0Y5WXg1ei1FdXZxbUVWWWNHLWRBd1J5eFN1R1JlXzRFa0s4YnBya21QNmk5cDZ2cDJkREV5bzQyakxwWlNORUtFcU5XTi1zeHl4OGFyUnI0WE50Y1BkMng0bEZlTFVhMExoalVuTExOOXk5M3pndUtHZ0JzQW1YRlg?oc=5",
+      "date": "2026-12-11T09:19:56.000Z",
       "via": "Google News"
     },
     {
@@ -13379,27 +13442,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHN0NzNheXRkMHJncUdkUnJ2a05pXzdZMEVzcVR5ZEV2d1VHTi1TT1MzWVQtZWhVWWg4SVV6S1FTMTVRU0hnQ2hJdXZrMTVZU3FMZjViazdpYkUyT3NzZXNsWEQ4eEQtcHZEbVZCcl9FNllEdlhfNFh1ZXNKT05aYy1qWWl5WXVMU29GaEJSYVJDdEVvVndNd0VodlZTTGxBOVl5ZE9DRmE1azZYbDE4?oc=5",
       "date": "2026-12-10T17:52:52.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-10T17:48:15.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
-      "outlet": "PlayStation LifeStyle",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkhYMHlHbDhNVTU3VVhDdkhRNkFmSnZFNjd2QW0zYndOcFpSbjVocVJ1V2F2bFI5T0JOS1dYOXQtQ3BQc1N3NEk2SFFDTVJ0TlZIT3Y0cDVmeFFwcEFOYXhrNDZDMmdZYjA3RmZyS1hzZW9yRHZRazluc19CaVVNWHdCaENWSmVZX083Z0ZRRHRWd0pJbzBoYkdNVXVmd9IBowFBVV95cUxQMkhMdy13dFY4dFhZRjNZSEZsXzZvWjN0SHhqUTFKdXFkNXJnYnFoS25RRDRHR3dQc3BRQmViTU4tWGw1LXpRbE80Y2gxY3htaE9zNmdlLUVXNVdPb3BySm91TGY3THlsT1J4b3lJWjhMaElaYVVNZUg1YjRBVjNEcjNMMGJPRzhkNkFSZ3RyM2N2UU1JbFJXNHdlMVJCd3cwWUNZ?oc=5",
-      "date": "2026-12-10T17:16:10.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online Mode Release Window Leak Confirms We're In For A Long Wait",
-      "outlet": "IMDb",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OG9MMUlPUWk1NkczUG1PWjRZV0ZsUHZZUS1ocktVVkxfWEp0REszdDdZbW16eDBTYWl0UTh4V1pQMG5kdzI3NXdmeUc4UQ?oc=5",
-      "date": "2026-12-10T16:19:54.000Z",
       "via": "Google News"
     }
   ],
