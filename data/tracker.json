@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:34:43.940Z",
+  "updated": "2026-12-12T13:39:59.740Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -3049,7 +3049,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
         "pushedAt": "2026-12-10T18:25:18Z",
-        "commits7d": 69,
+        "commits7d": 59,
         "archived": false,
         "missing": false
       },
@@ -3917,7 +3917,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 192,
-        "pushedAt": "2026-12-11T20:59:49Z"
+        "pushedAt": "2026-12-12T13:32:19Z"
       }
     },
     {
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1173,
+        "stars": 1176,
         "pushedAt": "2026-12-12T09:08:04Z"
       }
     },
@@ -3998,7 +3998,7 @@
       "kind": "Asset explorer",
       "desc": "Read-only Python toolkit: browse your packages and extract textures, audio, video and shaders.",
       "stats": {
-        "stars": 26,
+        "stars": 27,
         "pushedAt": "2026-12-03T17:34:46Z"
       }
     },
@@ -4028,7 +4028,7 @@
       "kind": "Audio extractor",
       "desc": "Pulls music streams (AWC) out of RPF9 archives.",
       "stats": {
-        "stars": 22,
+        "stars": 23,
         "pushedAt": "2026-11-30T18:54:02Z"
       }
     },
@@ -4194,9 +4194,9 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 403,
+      "stars": 424,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-12T10:22:26Z",
+      "pushedAt": "2026-12-12T11:55:16Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4319,7 +4319,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 48,
+      "stars": 49,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -4501,7 +4501,7 @@
       "language": "Rust",
       "stars": 2,
       "createdAt": "2026-11-24T14:49:14Z",
-      "pushedAt": "2026-12-09T22:48:23Z",
+      "pushedAt": "2026-12-11T16:45:53Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4907,7 +4907,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 104,
+      "count": 106,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -5013,7 +5013,9 @@
         "wheres863/Save-where",
         "JoshCheuk/vodka",
         "QuasarFlash/vodka",
-        "xtfargo1/save-garage"
+        "xtfargo1/save-garage",
+        "rozbh/chai-nabat",
+        "sal34/vodka-private"
       ]
     },
     {
@@ -6718,13 +6720,6 @@
       "auto": true,
       "seenAt": "2026-11-23",
       "pushedAt": "2026-11-22T17:21:09Z"
-    },
-    {
-      "repo": "gagarinbefree/KeyWASD",
-      "reason": "thin (substance 28)",
-      "auto": true,
-      "seenAt": "2026-11-23",
-      "pushedAt": "2026-11-23T07:36:06Z"
     },
     {
       "repo": "Aritoys89/gta6-01",
@@ -12602,6 +12597,27 @@
       "pushedAt": "2024-06-07T00:30:10Z"
     },
     {
+      "repo": "Vertixx01/vi-tweaks",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T12:15:40Z"
+    },
+    {
+      "repo": "gagarinbefree/KeyWASD",
+      "reason": "thin (substance 13)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T12:27:11Z"
+    },
+    {
+      "repo": "8797a/888888888",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T12:26:21Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12848,7 +12864,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted DamiMV3/Project-Nyxaris (possible effort, substance 73)."
+      "text": "Scout spotted DamiMV3/Project-Nyxaris (possible effort, substance 68)."
     },
     {
       "date": "2026-12-12",
@@ -12968,7 +12984,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted larpalpatin/LarpCeption (possible effort, substance 90)."
+      "text": "Scout spotted SousaTrashBin/larp (possible effort, substance 80)."
     },
     {
       "date": "2026-12-12",
@@ -13228,12 +13244,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-12T10:34:43.940Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 162 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-12T10:34:43.940Z",
+    "lastRun": "2026-12-12T13:39:59.740Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 165 new candidates, 2 flagged.",
+    "lastDmcaCheck": "2026-12-12T13:39:59.740Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-12T12:47:26.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA VI now includes a built-in PS6SX2 emulator for running PlayStation 2 games.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2tyeFRlZU5HX1NxNlVmb3h2RHZXRC1XUzlhX1Q0Ni03Z3lqVTRtd0NYRGFVV3NBZ2RqNUJLOEVXa1NLS294UHpxX3hWOVlCbEdEX3lwWmZVajRzb08zLVBFOHg2MDMtY0ZzazgxalA3bkNJUEVfMzdVMFRCVG44d2dYVkszSXZTSC1XVEtqaTNBdTU3cEF2UUI5Nm5NeG1PVU9F?oc=5",
+      "date": "2026-12-12T11:43:58.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Leak Recap: 90 Videos, 1 Rockstar Statement",
       "outlet": "shattered.io",
@@ -13246,6 +13276,13 @@
       "outlet": "Tbreak UAE",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlRHNEp0WXRoSmNfWHVxdjRpeTBzQmNsTUx1LW9vYjRGYjhrcXJHM1pFUU11YVJBM19zc1Z6bWFpeU9MaU0wZC00MmFLNjdCZkpYMnJuX0dEdHRZTGZ6bTY4WlJLUUoyU21TTGFiNzdDUnFVZmoxNlBRdnd5MDJQbGs0Yw?oc=5",
       "date": "2026-12-12T05:42:55.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Grand Theft Auto 6 Likely Passed 60 Million Sales in 21 Days, Report Says",
+      "outlet": "Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXlpVjdXS3k1a1J0R0xiVjlTV3hlc1F2eVlFY0ZKYzIzMzd3UHBKamtGRnJPS09Tbl9mdnBkamtQY2MzbDFwMUxaVGZtdVlZendvU3BZS1R2cEk4QVJsR2s2WU1NaFBMZ1hjbjVudVp0MFd1V1h3X2ViTjRrVDFXVA?oc=5",
+      "date": "2026-12-12T04:58:00.000Z",
       "via": "Google News"
     },
     {
@@ -13271,8 +13308,8 @@
     },
     {
       "title": "GTA 6 Modders on PC Have Added a Fully Functioning iPhone to the Game",
-      "outlet": "Gadget Review",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVNKN0pUZzFacWc5QTFHY0FKT20wZWZGZlZxM1p4RGRKN2JIc2ZIekxxZEQtOVBVdEc2dGlwb0puMkdSXzM5a3p2MHd4VkxxcUE4bzh1SUZ2ZmVJMGdnTHlzT1B1eVRRYUFiMUVvV0I1X05ETlNhSUFpV3VKSkt3eEpqZnk4ZW4xRlQxdTdRS1JjajJfN0ZvemJoenBEZ3c?oc=5",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEgwQkxBdjdKVl81eGdjTzdYNEpDUS1NWDltelo2OUJlUFVLcWF4eUIyd09MUVA4QTFidHZiVmFvZ1A0ZlpWUzE3bDZVbVgtc19KaHUxZUp4WjlLYlc1ZUpKcWhzOFAyT0NMS05XZ3VpUGkxY1pEcy1sdjlhcnRoOWNB?oc=5",
       "date": "2026-12-11T18:30:05.000Z",
       "via": "Google News"
     },
@@ -13309,6 +13346,13 @@
       "outlet": "KnowBe4 Blog",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNnEteHZSd2pQcF9mMDNOMlFJR25sU2paZFFqSWJLVGFfczdfaDRmRUJyYkZYWVQ3QkMzRTREZmRpUEJ5UkhnWlFUYm9WQTBXVzlSNEY1d2huSktRX2FGeGJ6YmRJVUkwM3RMZ3RTQmVHYTl6SFE5ODJIeWpOT2t5aWhhVl9USUtueW5Z?oc=5",
       "date": "2026-12-11T15:04:18.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 fans brace for huge Netflix reveal after major gameplay leaks",
+      "outlet": "Herald.Wales",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGd2X1otUDdfZTNSZHZia3ctR3JMUkdEMGI2WngwUjR4VTItZktFNTNveENaamY3Z1cyRDFJWFlLY29wQnZTNFVieW1fbEhRd3FWMU1ta2t2MDNycm1WSVZUNTdNLXc3UVRTRjdKLWc1UGZMcnJra3JyWXJFMG5WQ3ZUd2hyc1ZfXzVIekNObUo1Tkpfb3pvOHA0R1JWdzBkYXhwbU1R?oc=5",
+      "date": "2026-12-11T13:26:52.000Z",
       "via": "Google News"
     },
     {
@@ -13414,34 +13458,6 @@
       "outlet": "Yahoo Tech",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLTh6dmdxUno5bXU0OTZHUUI2QUtGMllOU1F5Ujg3QmpTWDE0MnFQWlRvNGdjZ1M1dks4TUV2Wk1NRmkwS2Qxd1p4UGtiUWw2RFZaOFNrUGNVWjJSTi0zUzhYaTVmRFRwSXhlazJodmRjdFVFRWREQzNmVFdUcDJNMndPSFg5dw?oc=5",
       "date": "2026-12-10T19:27:30.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC Version Gets Official Confirmation as New Steam Update Sparks Speculation",
-      "outlet": "NoobFeed",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfRUJoWE5KeEkyTmlhb3pRNG03OGpmUUplSlRPZ3QxT013V1VqZXNxUk5pUkl5elNoM0RYYjlwSTNWZmZyTU03ZkVVZV9zZXBpcE53b0FpSWVNNXo5VlpBdHBFQk1sRVBX?oc=5",
-      "date": "2026-12-10T18:51:09.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 radio host rejected songs for his station because he actually “hates” the bands",
-      "outlet": "Dexerto",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZTRqNjhiY25aRmZ5emowMmFodFBvR2VwQm9Rb2JaRnE1amJsb21oSFFRV0pFdGV3dTh5emh6azJlYVRDTnRjVHoyRWZ2XzdROUt5amRTUjhHQ0F2d1NsdEVWRWx0STFLS0V0Zk44QXdvZlRwV0JSaEpfc0dkNkg5c3pFXzhzRFlGczNNajRWWmdzN2ZRNGVqQXN0VkRoZkx6enZjX3dNODlCd3B2Vy1jYnZLSm9rQi16TVVXTg?oc=5",
-      "date": "2026-12-10T18:37:04.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: Two Lures, One Backdoor",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JX2trM0NlQ2FPZUVuVFlMY2M2Z19TeV9oVnZnMXBmTlNrbnpqbEI2Wk1ycU84dm1XMEdkNEJnOGZ0elRFbXc1dUZhdXpHRFlNdGhBdzBsY1JEQQ?oc=5",
-      "date": "2026-12-10T17:58:33.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online Files Leaked via Xbox Store Unveil Modular Downloads & Free-to-Play Hints",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHN0NzNheXRkMHJncUdkUnJ2a05pXzdZMEVzcVR5ZEV2d1VHTi1TT1MzWVQtZWhVWWg4SVV6S1FTMTVRU0hnQ2hJdXZrMTVZU3FMZjViazdpYkUyT3NzZXNsWEQ4eEQtcHZEbVZCcl9FNllEdlhfNFh1ZXNKT05aYy1qWWl5WXVMU29GaEJSYVJDdEVvVndNd0VodlZTTGxBOVl5ZE9DRmE1azZYbDE4?oc=5",
-      "date": "2026-12-10T17:52:52.000Z",
       "via": "Google News"
     }
   ],
