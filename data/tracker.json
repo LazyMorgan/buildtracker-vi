@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:47:49.263Z",
+  "updated": "2026-12-12T07:55:55.287Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2613,7 +2613,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 99,
+        "stars": 100,
         "forks": 14,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -2672,22 +2672,22 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-11T11:07:50Z",
-        "commits7d": 31,
+        "pushedAt": "2026-12-12T06:07:15Z",
+        "commits7d": 32,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "668ed4ed709fe5f1d3c3a336fd5a161f2dda05a7e7be6e0f479214a9a4dfbb5a",
+      "readmeSha": "603598020d37334c7060647b438e56f6caf4bd3d0a4cc69d617fc3178ce2d4a0",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-11"
+      "readmeChangedAt": "2026-12-12"
     },
     {
       "id": "scarab",
@@ -3719,7 +3719,7 @@
       "stats": {
         "stars": 1185,
         "forks": 259,
-        "openIssues": 110,
+        "openIssues": 116,
         "createdAt": "2026-11-27T20:34:18Z",
         "pushedAt": "2026-12-09T06:29:53Z",
         "archived": false,
@@ -3916,7 +3916,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 191,
+        "stars": 192,
         "pushedAt": "2026-12-11T20:59:49Z"
       }
     },
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1169,
+        "stars": 1172,
         "pushedAt": "2026-12-11T11:21:26Z"
       }
     },
@@ -4108,7 +4108,7 @@
       "kind": "Archive explorer",
       "desc": "OpenIV-style desktop explorer for the RPF9 archives of your own install; views models and catalogs data.",
       "stats": {
-        "stars": 84,
+        "stars": 85,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -4194,7 +4194,7 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 396,
+      "stars": 401,
       "createdAt": "2026-11-26T15:13:55Z",
       "pushedAt": "2026-12-11T16:34:44Z",
       "defaultBranch": "main",
@@ -4774,7 +4774,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 17,
+      "stars": 18,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-11T09:44:28Z",
       "defaultBranch": "main",
@@ -12546,6 +12546,20 @@
       "pushedAt": "2026-12-12T03:13:07Z"
     },
     {
+      "repo": "Gatewayzero/larp-zer0-amd",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T07:45:02Z"
+    },
+    {
+      "repo": "Viannh/Lucia-Bust-Fit",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T07:50:08Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12554,6 +12568,21 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-12",
+      "kind": "new",
+      "text": "Scout spotted kaazyxx/yasmani-menu (possible effort, substance 56)."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "new",
+      "text": "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 46)."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "new",
+      "text": "Scout spotted lyrio4148-code/victory-poors-edition (possible effort, substance 47)."
+    },
     {
       "date": "2026-12-12",
       "kind": "new",
@@ -12642,7 +12671,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted 0xjohnnydev/macbox-gdk (possible effort, substance 79)."
+      "text": "Scout spotted 0xjohnnydev/macbox-gdk (possible effort, substance 75)."
     },
     {
       "date": "2026-12-12",
@@ -12782,7 +12811,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 78)."
+      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 77)."
     },
     {
       "date": "2026-12-12",
@@ -12842,6 +12871,11 @@
     {
       "date": "2026-12-12",
       "kind": "new",
+      "text": "Scout spotted virutas7/Darper (possible effort, substance 85)."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "new",
       "text": "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 66)."
     },
     {
@@ -12893,26 +12927,6 @@
       "date": "2026-12-12",
       "kind": "new",
       "text": "Scout spotted larpalpatin/LarpCeption (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "new",
-      "text": "Scout spotted larpcity/larp (possible effort, substance 87)."
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "new",
-      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "new",
-      "text": "Scout spotted san7712/San-AMD-Enhanced (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "new",
-      "text": "Scout spotted Paradoxo321/rodrion-vi (possible effort, substance 59)."
     },
     {
       "date": "2026-12-12",
@@ -13172,12 +13186,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-12T04:47:49.263Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 167 new candidates, 1 flagged.",
-    "lastDmcaCheck": "2026-12-12T04:47:49.263Z",
+    "lastRun": "2026-12-12T07:55:55.287Z",
+    "lastSummary": "19 refreshed, 1 READMEs changed, 165 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-12T07:55:55.287Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Leak Recap: 90 Videos, 1 Rockstar Statement",
+      "outlet": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
+      "date": "2026-12-12T06:20:49.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "'GTA 6' on PC update: What we know about when it releases",
+      "outlet": "Mashable",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TdXBVeWdzSDFQU1VJdDRtWk81ck9yOVV6U0dEMEMycDFjQ084V244QmNBcDRMcDBCcWRRMGd0UlBqUTc4TjNackQwS0EzVC0xVDNlN1hISlRRMldhcEZYZ0ZZT2c2X1pxVFA0bVZKY0l1TXZqWFVJ?oc=5",
+      "date": "2026-12-12T04:30:57.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Chapter 5 Leak Resurfaces: 5 Claims, 0 Confirmed",
       "outlet": "shattered.io",
@@ -13236,7 +13264,7 @@
     },
     {
       "title": "GTA 6 PC Port Not Yet Completed: Developers \"Forced to Halt\" by Claude AI – Company Usage Quota Exhausted & $600,000 Lawsuit Claim Faced",
-      "outlet": "36Kr",
+      "outlet": "36氪",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GRk5GczdHcGNXQjc3X2NYcnNuVWVLbllJY1dFUnZDRVhkUl9ZQzR4NktJcmVVcVpXUXpNTjd1TjM5T2ZBZk9oUjktQTloY1A3WDJJ?oc=5",
       "date": "2026-12-11T10:53:06.000Z",
       "via": "Google News"
@@ -13372,20 +13400,6 @@
       "outlet": "IMDb",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OG9MMUlPUWk1NkczUG1PWjRZV0ZsUHZZUS1ocktVVkxfWEp0REszdDdZbW16eDBTYWl0UTh4V1pQMG5kdzI3NXdmeUc4UQ?oc=5",
       "date": "2026-12-10T16:19:54.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online Could Reportedly Arrive in Summer 2027 or Later",
-      "outlet": "TechJuice",
-      "link": "https://www.techjuice.pk/gta-6-online-could-reportedly-arrive-in-summer-2027-or-later/",
-      "date": "2026-12-10T16:00:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-      "outlet": "Bitsight",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-      "date": "2026-12-10T14:20:58.000Z",
       "via": "Google News"
     }
   ],
