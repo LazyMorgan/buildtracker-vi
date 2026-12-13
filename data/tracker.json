@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:18:30.757Z",
+  "updated": "2026-12-13T10:42:34.294Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2010,7 +2010,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 272,
+        "stars": 271,
         "forks": 22,
         "openIssues": 24,
         "createdAt": "2026-11-20T06:54:47Z",
@@ -2673,7 +2673,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-12T22:41:30Z",
-        "commits7d": 19,
+        "commits7d": 17,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3719,7 +3719,7 @@
       "stats": {
         "stars": 1190,
         "forks": 258,
-        "openIssues": 119,
+        "openIssues": 121,
         "createdAt": "2026-11-27T20:34:18Z",
         "pushedAt": "2026-12-09T06:29:53Z",
         "archived": false,
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1181,
+        "stars": 1182,
         "pushedAt": "2026-12-12T09:08:04Z"
       }
     },
@@ -4774,9 +4774,9 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 27,
+      "stars": 28,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-13T07:09:38Z",
+      "pushedAt": "2026-12-13T10:01:57Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -12734,6 +12734,48 @@
       "pushedAt": "2026-12-13T08:11:05Z"
     },
     {
+      "repo": "TobyToadLive/Lowend_ViceCity",
+      "reason": "thin (substance 14)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-12-13T10:35:33Z"
+    },
+    {
+      "repo": "Kittycarmeow/Kittycar",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-12-13T10:29:23Z"
+    },
+    {
+      "repo": "April142521/WirelessBatteryMonitor",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-12-13T10:02:49Z"
+    },
+    {
+      "repo": "LeMaxou/DroidDeck-LeMaxou",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-12-13T10:39:22Z"
+    },
+    {
+      "repo": "janblade/OptiScaler-F5-DLSSNR-Multipass",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-12-09T13:32:50Z"
+    },
+    {
+      "repo": "ekisu/mpv-webm",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-13",
+      "pushedAt": "2026-10-04T05:20:24Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12742,6 +12784,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "text": "Scout spotted pauliusmed/gta-kaunas-2 (tool, substance 47)."
+    },
     {
       "date": "2026-12-13",
       "kind": "new",
@@ -12865,6 +12912,16 @@
     {
       "date": "2026-12-13",
       "kind": "new",
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
+      "text": "Scout spotted Tiny-Lane/vicebox (possible effort, substance 74)."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "new",
       "text": "Scout spotted astronordic/shardt-larp (possible effort, substance 84)."
     },
     {
@@ -12905,17 +12962,7 @@
     {
       "date": "2026-12-13",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "new",
       "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "new",
-      "text": "Scout spotted Tiny-Lane/vicebox (possible effort, substance 74)."
     },
     {
       "date": "2026-12-13",
@@ -13025,7 +13072,7 @@
     {
       "date": "2026-12-13",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 93)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 92)."
     },
     {
       "date": "2026-12-13",
@@ -13096,11 +13143,6 @@
       "date": "2026-12-13",
       "kind": "new",
       "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "new",
-      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
     },
     {
       "date": "2026-12-13",
@@ -13368,9 +13410,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-13T08:18:30.757Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 170 new candidates, 1 flagged.",
-    "lastDmcaCheck": "2026-12-13T08:18:30.757Z",
+    "lastRun": "2026-12-13T10:42:34.294Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 168 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-13T10:42:34.294Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13386,6 +13428,13 @@
       "outlet": "Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1MyZXlzcU5rZkdXLWJMVVhiVHd5d2RmV2N4SXlpVWZiYWpKQ2tvV195RHlzdXJKZURId2R1MW1WSUZlUkRSM0VjSkZzZm5maVRnNmlPQm5POEhfVzBEMXY0VVBwV0EtNTJuN0t0QzFjajUzWW9uSFE4TDZzTXRZclMydjJmOWFEQnVYeC1NbENMOE9sU0pwTEpMVjFQSGhoaWlhWldUM3NSeFl2VVh3Vmx0RUZMY01MNWZSYQ?oc=5",
       "date": "2026-12-13T02:59:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 New Content Update: Liberty City Map & DLC Leaks",
+      "outlet": "MMOexp",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEY5WFQ1bVJmdkhNTUVSREdpbXd1X2JFZzd6R0RxU3BLWnJzTTFZSk14ZG5HN0NqdVJkVEdkMlBlRWF1VGo1TVUxdHdWQXo4NTM3dTYxTDNYTEhFdU9mUlYwS20tSno4UU9GbGhORk5PaTRvNTU2YjctLWpEMkFURHVZTFZpSFlpbllXMQ?oc=5",
+      "date": "2026-12-13T02:26:18.000Z",
       "via": "Google News"
     },
     {
@@ -13575,13 +13624,6 @@
       "outlet": "Digg",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1SjhxbGdOM21FMzZBTWFpOUpUV3VGd2xaN2JFMUtsdE9vY0piU2JRSUR5dTM2RU1mOHJnSzFKMUFzTmwyTzdB?oc=5",
       "date": "2026-12-11T06:51:27.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "What PC do you need for GTA 6? Building a rig for a steady 60 FPS",
-      "outlet": "NEWS.am TECH",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiaHFZNm1QZGhBVHVEYjI2RWQ0cE5jd2JZZzhncGQ2UzkyenZ2b3NqVUVKZm1SZ0tmWVZCMEktLXFGM2JVcW9fOQ?oc=5",
-      "date": "2026-12-11T06:30:00.000Z",
       "via": "Google News"
     }
   ],
