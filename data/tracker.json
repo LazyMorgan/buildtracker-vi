@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:04:31.400Z",
+  "updated": "2026-12-14T08:47:13.226Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1892,7 +1892,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1816,
+        "stars": 1817,
         "forks": 117,
         "openIssues": 57,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3717,7 +3717,7 @@
       },
       "verification": "community-tested",
       "stats": {
-        "stars": 1184,
+        "stars": 1183,
         "forks": 258,
         "openIssues": 118,
         "createdAt": "2026-11-27T20:34:18Z",
@@ -3896,8 +3896,8 @@
       "kind": "Archive toolkit",
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
-        "stars": 30,
-        "pushedAt": "2026-12-14T04:57:53Z"
+        "stars": 31,
+        "pushedAt": "2026-12-14T08:47:16Z"
       }
     },
     {
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1201,
+        "stars": 1204,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -4121,7 +4121,7 @@
       "language": "Rust",
       "stars": 27,
       "createdAt": "2026-11-24T21:56:08Z",
-      "pushedAt": "2026-12-13T18:00:24Z",
+      "pushedAt": "2026-12-14T06:13:59Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4196,7 +4196,7 @@
       "language": "Rust",
       "stars": 456,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-14T01:39:45Z",
+      "pushedAt": "2026-12-14T08:28:05Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4776,7 +4776,7 @@
       "language": "HLSL",
       "stars": 37,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-14T04:04:24Z",
+      "pushedAt": "2026-12-14T08:43:31Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -12943,14 +12943,71 @@
       "pushedAt": "2026-12-14T04:15:18Z"
     },
     {
+      "repo": "LivingPrism/LivingPrism",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T05:56:41Z"
+    },
+    {
+      "repo": "SkyJinXX/RunAnywhere",
+      "reason": "thin (substance 2)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T08:19:33Z"
+    },
+    {
+      "repo": "mentoll197/GTA6-Auto-Tuner",
+      "reason": "thin (substance 10)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T08:47:07Z"
+    },
+    {
+      "repo": "chakbing/gta6-photo-tool",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T06:36:53Z"
+    },
+    {
+      "repo": "haha2345/gta4-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T07:46:48Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-14",
       "pushedAt": "2026-12-06T23:10:27Z"
+    },
+    {
+      "repo": "gitlab.com/ramezbean/sugtazz",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T05:11:58.562Z"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-14",
+      "kind": "new",
+      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
+      "text": "Scout spotted pauliusmed/gta-kaunas-2 (tool, substance 47)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
+      "text": "Scout spotted unluckiestly/larp-amd-mix (possible effort, substance 90)."
+    },
     {
       "date": "2026-12-14",
       "kind": "new",
@@ -12959,17 +13016,12 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted kaazyxx/yasmani-menu (possible effort, substance 56)."
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-14",
       "kind": "new",
       "text": "Scout spotted czdtech/gta6-pc-port-checksums (possible effort, substance 38)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-14",
@@ -12999,17 +13051,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 37)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
       "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 86)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted NitricAcidDev/Omega-VI (possible effort, substance 65)."
     },
     {
       "date": "2026-12-14",
@@ -13164,7 +13206,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted Danxney/mandy-android-port (possible effort, substance 78)."
+      "text": "Scout spotted Danxney/mandy-android-port (possible effort, substance 76)."
     },
     {
       "date": "2026-12-14",
@@ -13314,7 +13356,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 68)."
+      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 65)."
     },
     {
       "date": "2026-12-14",
@@ -13585,9 +13627,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-14T05:04:31.400Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 171 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-14T05:04:31.400Z",
+    "lastRun": "2026-12-14T08:47:13.226Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 168 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-14T08:47:13.226Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13655,6 +13697,13 @@
       "via": "Google News"
     },
     {
+      "title": "Someone Already Beat GTA 6 on PC, but You Probably Shouldn’t Try It",
+      "outlet": "DealNTech",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVjkxRE0xaVNWZHN0N3loTkpNTUVMZ045RTY3ODhEMWl5d2wxNHdHRktGQWdMcmNYSy0xbzJFWlY1NndWLTlOTXpPMHkyM3lsR1I0QzR4Q1FDaHhzR2xrMGVtWW1rUFNkNDlWbUVnTk1idzZ5TzhUNXE0REZ0NjR3YU1uMDlzeElYcEFKYm5haVFWZ2NQLW1V?oc=5",
+      "date": "2026-12-13T15:33:50.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "Grand Theft Auto VI launched on iPhone via the Madeira PC emulator.",
       "outlet": "GameGPU",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdTN6SFRockQyMFdDejFOQTRZN0lYazA1ME5YWGxRVTRNSDhnMzk1anVVcU1XajNRZnlOMUlzYnVTMURsaGNWM3h0RV81bjk2MEFjYnU3V21VUGl0TlNKV21CbDZSZENZYzhkcFlydEFWaGlUTHQwMkxaSGI4Wm1wWjN3aHcyVkNWQUhsOXgyblROZWFnaWNBSk1fdXFNYUN5WXc?oc=5",
@@ -13673,6 +13722,13 @@
       "outlet": "Sportskeeda Tech",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NRUhyV2pUaEY2em90S2ExaEtYQ3Frdkd2YmVvT0owNm90YkZNdEtpRE5YMlQxTkVhMFh0N254SVlBRHJhVGU3VUNfTW9yakdFdnNZT3AyWE5NSVJ0TzBySGxPUktJVXFFWGZiNHVDTUN1ZEtqZ3NUaG9xU0VVWHc?oc=5",
       "date": "2026-12-13T06:07:18.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "VODKA 0.7.0 update improves performance of the unofficial launcher of Grand Theft Auto VI on PC.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTGNWRjBsc1JaUHhOeVRaT3NSeEEya1VrR1I5MzdnMTFtS2p6LXNJRkRENEdLbWlvOTNNT2RjSzdKa19rSE5kNW5NcnlsYVBzWVhPNF9IWElid3gxQzNORGtWRnhqVHZhSXdwVFZRZUNBSHB5ay1OUllYbmc4V3NQSWhMOUpkZmZpZUEwZl9Rd2pZVWpDMXZHa2Z6V1I4SnVDQkpHemh2SzhITmFtU2lOYTlSUkxIbTZlMHhHYmZJakJXdVdwdVVZMXVR?oc=5",
+      "date": "2026-12-13T06:00:37.000Z",
       "via": "Google News"
     },
     {
@@ -13785,20 +13841,6 @@
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
       "date": "2026-12-12T06:20:49.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak: CYBERLEEK Threatens to Release the Full Build to ‘Millions of Gamers’",
-      "outlet": "Tbreak UAE",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlRHNEp0WXRoSmNfWHVxdjRpeTBzQmNsTUx1LW9vYjRGYjhrcXJHM1pFUU11YVJBM19zc1Z6bWFpeU9MaU0wZC00MmFLNjdCZkpYMnJuX0dEdHRZTGZ6bTY4WlJLUUoyU21TTGFiNzdDUnFVZmoxNlBRdnd5MDJQbGs0Yw?oc=5",
-      "date": "2026-12-12T05:42:55.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Grand Theft Auto 6 Likely Passed 60 Million Sales in 21 Days, Report Says",
-      "outlet": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXlpVjdXS3k1a1J0R0xiVjlTV3hlc1F2eVlFY0ZKYzIzMzd3UHBKamtGRnJPS09Tbl9mdnBkamtQY2MzbDFwMUxaVGZtdVlZendvU3BZS1R2cEk4QVJsR2s2WU1NaFBMZ1hjbjVudVp0MFd1V1h3X2ViTjRrVDFXVA?oc=5",
-      "date": "2026-12-12T04:58:00.000Z",
       "via": "Google News"
     }
   ],
