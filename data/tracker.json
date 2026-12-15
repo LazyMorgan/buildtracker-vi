@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:16:41.137Z",
+  "updated": "2026-12-15T10:58:00.382Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -3717,14 +3717,14 @@
       },
       "verification": "community-tested",
       "stats": {
-        "stars": 1178,
+        "stars": 1179,
         "forks": 255,
         "openIssues": 118,
         "createdAt": "2026-11-27T20:34:18Z",
         "pushedAt": "2026-12-09T06:29:53Z",
         "archived": false,
         "missing": false,
-        "commits7d": 96,
+        "commits7d": 92,
         "mentions7d": 1
       },
       "assessedAt": "2026-12-04",
@@ -3774,7 +3774,7 @@
       "verification": "community-tested",
       "stats": {
         "stars": 4,
-        "forks": 507,
+        "forks": 505,
         "openIssues": 0,
         "createdAt": "2026-11-27T08:32:37Z",
         "pushedAt": "2026-11-27T08:19:51Z",
@@ -3897,7 +3897,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-15T05:58:26Z"
+        "pushedAt": "2026-12-15T09:29:28Z"
       }
     },
     {
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1213,
+        "stars": 1214,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -4190,31 +4190,6 @@
       "status": "new"
     },
     {
-      "repo": "Androtim/MiniVI",
-      "name": "MiniVI",
-      "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
-      "language": "Rust",
-      "stars": 467,
-      "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-14T16:36:03Z",
-      "defaultBranch": "main",
-      "sources": [
-        "GitHub search"
-      ],
-      "links": [],
-      "foundAt": "2026-11-27T13:30:14.187Z",
-      "substance": 98,
-      "signals": [
-        "Rust",
-        "26 technical terms",
-        "status table",
-        "tests",
-        "100+ commits/7d"
-      ],
-      "kind": "effort",
-      "status": "new"
-    },
-    {
       "repo": "hello3928/Project-VI",
       "name": "Project-VI",
       "description": "GTA VI (Xbox Series X|S) natively on Windows, from your own dump. Built on VIctory; focused on NVIDIA, frame rate and memory.",
@@ -4396,7 +4371,7 @@
       "language": "Rust",
       "stars": 7,
       "createdAt": "2026-11-26T04:55:30Z",
-      "pushedAt": "2026-12-14T03:29:26Z",
+      "pushedAt": "2026-12-15T09:42:10Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4774,7 +4749,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 47,
+      "stars": 48,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-15T05:58:28Z",
       "defaultBranch": "main",
@@ -4865,6 +4840,31 @@
         "status table",
         "tests",
         "37 commits/7d"
+      ],
+      "kind": "effort",
+      "status": "new"
+    },
+    {
+      "repo": "zhu120212-dot/scarlett-larp-nvidia",
+      "name": "scarlett-larp-nvidia",
+      "description": "Scarlett-era Xbox Series X|S compatibility layer for Windows (larp, NVIDIA-tuned): d3d12_xs -> d3d12 translation, RDNA2 -> DXIL shader recompiler, DLSS-G frame generation, native PC mouse & keyboard. Runs an unpacked GDK title from your own dump. Ships no game data and no title executable.",
+      "language": "Rust",
+      "stars": 4,
+      "createdAt": "2026-12-09T04:18:52Z",
+      "pushedAt": "2026-12-13T05:35:30Z",
+      "defaultBranch": "main",
+      "sources": [
+        "GitHub search"
+      ],
+      "links": [],
+      "foundAt": "2026-12-15T10:58:00.382Z",
+      "substance": 98,
+      "signals": [
+        "Rust",
+        "12 technical terms",
+        "status table",
+        "tests",
+        "100+ commits/7d"
       ],
       "kind": "effort",
       "status": "new"
@@ -13131,6 +13131,13 @@
       "pushedAt": "2026-12-10T12:49:24Z"
     },
     {
+      "repo": "Androtim/MiniVI",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-15",
+      "pushedAt": "2026-12-14T16:36:03Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13139,6 +13146,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-15",
+      "kind": "new",
+      "text": "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 51)."
+    },
     {
       "date": "2026-12-15",
       "kind": "new",
@@ -13193,11 +13205,6 @@
       "date": "2026-12-15",
       "kind": "new",
       "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 45)."
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "new",
-      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
     },
     {
       "date": "2026-12-15",
@@ -13272,6 +13279,11 @@
     {
       "date": "2026-12-15",
       "kind": "new",
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "new",
       "text": "Scout spotted viper-community/viper (possible effort, substance 75)."
     },
     {
@@ -13288,11 +13300,6 @@
       "date": "2026-12-15",
       "kind": "new",
       "text": "Scout spotted hexcess/hexcess.github.io (possible effort, substance 63)."
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
     },
     {
       "date": "2026-12-15",
@@ -13781,12 +13788,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-15T08:16:41.137Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-15T08:16:41.137Z",
+    "lastRun": "2026-12-15T10:58:00.382Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 175 new candidates, 0 flagged, 2 errors.",
+    "lastDmcaCheck": "2026-12-15T10:58:00.382Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA inside GTA: Modders get Vice City Stories running in GTA 6, GameRant reports",
+      "outlet": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfSlNwU25xZDBmRDVGNXNYTXZzQU9lYWhyVDdzaWY5aVNkMzg0UVMtVzNrLXlKNlRUQTFRV3VhWDRoT1RCcXpj?oc=5",
+      "date": "2026-12-15T10:15:20.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 March 2027 Release: It's a Vice City Soundtrack Album, Not the PC Version",
+      "outlet": "Around Prague",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXJqQ1JxckNZVGpZWVJ0Ykg0NjdHdU1VOElhelRtS2xjZW9FMGtKWEhyQ1p4SGg5Nm5NVnFiRXJBZWcxWjFXOU9uRHNwakFzNDhhOURKMlZFYkgwcFBDaF9zbHp3RkI5MVZnLXBWaHFJZWZkeVp0MXFwV2lsVkVLSzIzQlFncTBpaGpmOHludWdzeDlfTVR0c2lMNVMtMW40WXZSWEVoOFpxOE43ckxZVG9jZC1qdGpzdzFQYw?oc=5",
+      "date": "2026-12-15T09:12:09.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
       "outlet": "Huntress",
@@ -13817,9 +13838,9 @@
     },
     {
       "title": "FF7 Revelation PC Specs Confirm It's Bigger Than GTA 6 (In Storage) - IGN Daily Fix",
-      "outlet": "IGN",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYlJBYXlhN25DTVhSOFlqN05hVnZGeVA3U1Npa0Zsam9xcVpqQmgtc3ZsUVc5WmRuaHZJYTNhZHBzOFpsWEtYcFZTcjNtRm5NQmdzdWwwUGlsZ1JBNHVfZmhPU1lpVjI5ZFFVTU1fWTdXakRBaFRJdzdERFl2S0hYWHZwaVd1bVlfMG5lZ2tpbnVqNjl0RWpmM2IweXdSSXNvdHVZYmxVd1k?oc=5",
-      "date": "2026-12-14T22:15:00.000Z",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUJGSXo0UExLczZZZS1jVWNiUzRzcl9OU1h6d2lUdUNGR1BqSDZneWFzWk82UWlTU1VvRndVVmlwaldPYUR4SzZYbkNzbjNWYlF5ZjM4aVdEUFRYYnlkbHU3RXltU0dhTG9jTFEwODQxeWFqZTAzNmMxNmVXeDFpMVRB?oc=5",
+      "date": "2026-12-14T22:15:01.000Z",
       "via": "Google News"
     },
     {
@@ -13865,9 +13886,9 @@
       "via": "Google News"
     },
     {
-      "title": "GTA 6 Modder Builds Working PS2 Emulator That Lets You Play Classic Games on Jason's TV",
-      "outlet": "Gadget Review",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORVJkc3hPQVBlOGVueUNlNWRIR2R3VkV1eEU5WTA0ZXVTSUhnU3ZzY0YyYzktY1BuU1pRbTZXS2ZENDBzbk5rT3lJM1k1MnFPYURZSEhJbnQ0S2J6YVBWQnRvYkNBR2pmX3RWMXA5WnZLcHF2THplc2VnVENRRnVyVElQSHRVRXcyZEY4T2tRVkxXSFBRMlQ0aVVFT3NHeGNMRGZIWXlsRUl2YnlRSWxTYU8zY3NWUQ?oc=5",
+      "title": "GTA 6 Modder Builds Working PS2 Emulator That Lets You Play Classic Games on Jason’s TV",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNzlKMjFsaGlSSlNDTTVZT19yblBUNDFSRXJrRnRTeWc0TTE3QnFsY1M3Q1ctZzVHc2ZNajB2TndqcG5uN2J4MjNjVDhwN0UxMjREdWRjMlpSdjlkWnlxUllwVUR6MWcxT0cxWDNUcWtiZVR2YlRUQ3Fwa1BPOHlIejdXVzRSZnlR?oc=5",
       "date": "2026-12-14T18:40:05.000Z",
       "via": "Google News"
     },
@@ -13981,20 +14002,6 @@
       "outlet": "Mezha",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rU2VRTXh3VkdRZi1DWnZfc0tUNjhWcGJaMmo5ZmpveWhnNTdDTVVhdmNhdkh2RTJBT2FlRm9iREc0dVRrUzR4VjdZd1Jsb2ZCSUNhNlV1WDl2Q3pFQ2N3VlljT0RjeGFmaVNKbdIBckFVX3lxTE5MM0RNRzlsZjJpeGZJWERkZHJBaTFJa2FtX1JUbUl5c0xQWGYxSzBEWlBXRzJLcF81TTk4Tkg2cjd6cnNhQmRnc1hBRXJib21YQndmTzRiLVNFcG1KaEwxcDNOSThHQTl4VUlSYmJIS0lrZw?oc=5",
       "date": "2026-12-14T13:33:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Huntress warns fake GTA 6 PC ports are spreading crypto-stealing malware",
-      "outlet": "Cryptonews.net",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2M0JOcGVrMjJCLXl0N2c5TGVxLW5uNXVESGZhWHBWdHhhWVVqUVBJV0RhemVPZWNQUjNEcFFVMElWbVozdkdBNk8wam5vRWdYZHEtMjQ0VWlKdw?oc=5",
-      "date": "2026-12-14T13:03:02.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
-      "outlet": "Decrypt",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpuTU5LaDFTNTQ0TUJCbTU4a2tLTXpLc3R0a2NvVjduWjZ5cUdYblhZWHhWWTBCMlNKdkVCUmpGTUZVdnlTTGZXbTl4dUEzbWNBLWtnQWlKWXIxV3NDdl9kRlBuRUtyaVQ1WHY1UHVkMGd3bUNwTDdrTTdIWUFpSXNDcG13RDJyOVE0?oc=5",
-      "date": "2026-12-14T12:20:45.000Z",
       "via": "Google News"
     }
   ],
