@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:56:20.172Z",
+  "updated": "2026-12-15T08:16:41.137Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1892,7 +1892,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1814,
+        "stars": 1813,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3049,7 +3049,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
         "pushedAt": "2026-12-10T18:25:18Z",
-        "commits7d": 4,
+        "commits7d": 3,
         "archived": false,
         "missing": false
       },
@@ -3717,14 +3717,14 @@
       },
       "verification": "community-tested",
       "stats": {
-        "stars": 1181,
+        "stars": 1178,
         "forks": 255,
         "openIssues": 118,
         "createdAt": "2026-11-27T20:34:18Z",
         "pushedAt": "2026-12-09T06:29:53Z",
         "archived": false,
         "missing": false,
-        "commits7d": 100,
+        "commits7d": 96,
         "mentions7d": 1
       },
       "assessedAt": "2026-12-04",
@@ -3774,7 +3774,7 @@
       "verification": "community-tested",
       "stats": {
         "stars": 4,
-        "forks": 508,
+        "forks": 507,
         "openIssues": 0,
         "createdAt": "2026-11-27T08:32:37Z",
         "pushedAt": "2026-11-27T08:19:51Z",
@@ -3897,7 +3897,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-15T04:14:59Z"
+        "pushedAt": "2026-12-15T05:58:26Z"
       }
     },
     {
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1212,
+        "stars": 1213,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -4119,7 +4119,7 @@
       "name": "LNX-victory",
       "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "language": "Rust",
-      "stars": 31,
+      "stars": 32,
       "createdAt": "2026-11-24T21:56:08Z",
       "pushedAt": "2026-12-14T06:13:59Z",
       "defaultBranch": "main",
@@ -4194,7 +4194,7 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 466,
+      "stars": 467,
       "createdAt": "2026-11-26T15:13:55Z",
       "pushedAt": "2026-12-14T16:36:03Z",
       "defaultBranch": "main",
@@ -4501,7 +4501,7 @@
       "language": "Rust",
       "stars": 2,
       "createdAt": "2026-11-24T14:49:14Z",
-      "pushedAt": "2026-12-11T16:45:53Z",
+      "pushedAt": "2026-12-14T20:27:41Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4774,9 +4774,9 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 46,
+      "stars": 47,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-15T04:48:41Z",
+      "pushedAt": "2026-12-15T05:58:28Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -13117,6 +13117,20 @@
       "pushedAt": "2026-12-15T01:54:58.519Z"
     },
     {
+      "repo": "MehrsamMod/MaureBox",
+      "reason": "thin (substance 33)",
+      "auto": true,
+      "seenAt": "2026-12-15",
+      "pushedAt": "2026-12-10T11:05:11Z"
+    },
+    {
+      "repo": "RPCS3/rpcs3",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-15",
+      "pushedAt": "2026-12-10T12:49:24Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13125,6 +13139,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-15",
+      "kind": "new",
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 57)."
+    },
     {
       "date": "2026-12-15",
       "kind": "new",
@@ -13183,7 +13202,7 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 86)."
+      "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 60)."
     },
     {
       "date": "2026-12-15",
@@ -13323,11 +13342,6 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted MehrsamMod/MaureBox (possible effort, substance 46)."
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "new",
       "text": "Scout spotted ExCorvus/whibwhi-linux (possible effort, substance 69)."
     },
     {
@@ -13423,7 +13437,7 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 49)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 51)."
     },
     {
       "date": "2026-12-15",
@@ -13767,12 +13781,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-15T04:56:20.172Z",
-    "lastSummary": "19 refreshed, 1 READMEs changed, 173 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-15T04:56:20.172Z",
+    "lastRun": "2026-12-15T08:16:41.137Z",
+    "lastSummary": "19 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-15T08:16:41.137Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-15T05:33:36.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Fake GTA 6 PC Ports Could Jack Your Crypto Stash, Security Researchers Warn",
       "outlet": "Bitcoin News",
@@ -13781,17 +13802,17 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 Online Rumored for Summer 2027: Map Expansions, Story DLC & Christmas Leaks",
+      "outlet": "MMOexp",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEFGNHNrRWpBTVhib29kRFhYcTRMTXFaS0NBSFlaSjU5OWFzZ29iUGltTWpidnY4M1FxaGZ5NUhPRGVzUGhReTlPSVZqNlN5MDA3WFY2U29HR2pDV2lPMjdveTdVV2xsOVJvQldROUVPNlB0cHViaFMtb2FwaDFiZlBsNnZDQmpfeTFOWGdBTjF4QWNHUl9DcEZ5WVlNeWN1ekJvanpITmhqdEhFRmNz?oc=5",
+      "date": "2026-12-15T03:01:10.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
       "date": "2026-12-15T00:56:44.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-14T23:28:19.000Z",
       "via": "Google News"
     },
     {
@@ -13974,13 +13995,6 @@
       "outlet": "Decrypt",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEpuTU5LaDFTNTQ0TUJCbTU4a2tLTXpLc3R0a2NvVjduWjZ5cUdYblhZWHhWWTBCMlNKdkVCUmpGTUZVdnlTTGZXbTl4dUEzbWNBLWtnQWlKWXIxV3NDdl9kRlBuRUtyaVQ1WHY1UHVkMGd3bUNwTDdrTTdIWUFpSXNDcG13RDJyOVE0?oc=5",
       "date": "2026-12-14T12:20:45.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Radeon RX 9070 XT Delivered up to 120 FPS in the PC version of GTA 6 with FSR 4.1 technology",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjRHY05rWGFMRU9na2RPMElzQVE2UlRmQlFjNW83bHVaVHJzOFFndlNuMUJZQmZ6VzBaVkdZSEh2MFJfTHBNYTZBZFVLdWJ0Ny1CWHh5VGZhT3BnNWpCdkZ1aWVmenhNSy1PNk03cGxpWGVzdllqQ0IydHcwaUNNam5KVlN0cEdMMWUyWExSeUJJZGYzRXM2X0ktM2p5cFplcTVseEFoQ2ZTdnc4WVE?oc=5",
-      "date": "2026-12-14T11:47:49.000Z",
       "via": "Google News"
     }
   ],
