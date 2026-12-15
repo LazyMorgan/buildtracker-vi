@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:58:27.098Z",
+  "updated": "2026-12-15T04:56:20.172Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2672,22 +2672,22 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-13T13:50:34Z",
-        "commits7d": 9,
+        "pushedAt": "2026-12-15T02:36:31Z",
+        "commits7d": 10,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "bf62e3e9cb367927287aa56761219e33e995db253dacd79e1d25b325357f3578",
+      "readmeSha": "d0617622d3d481eb994e3faff0b2f01d2f77bc4a5d83d165b5477b5097c9d6cd",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-13"
+      "readmeChangedAt": "2026-12-15"
     },
     {
       "id": "scarab",
@@ -3897,7 +3897,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-15T01:58:29Z"
+        "pushedAt": "2026-12-15T04:14:59Z"
       }
     },
     {
@@ -3988,7 +3988,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1209,
+        "stars": 1212,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -4119,7 +4119,7 @@
       "name": "LNX-victory",
       "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "language": "Rust",
-      "stars": 30,
+      "stars": 31,
       "createdAt": "2026-11-24T21:56:08Z",
       "pushedAt": "2026-12-14T06:13:59Z",
       "defaultBranch": "main",
@@ -4269,7 +4269,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1.",
       "language": "Rust",
-      "stars": 182,
+      "stars": 183,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-14T05:19:05Z",
       "defaultBranch": "main",
@@ -4776,7 +4776,7 @@
       "language": "HLSL",
       "stars": 46,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-14T18:17:06Z",
+      "pushedAt": "2026-12-15T04:48:41Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -13110,18 +13110,18 @@
       "pushedAt": "2026-12-09T02:45:39Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-15",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/Syping/gta5view",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-15",
       "pushedAt": "2026-12-15T01:54:58.519Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-15",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -13173,7 +13173,7 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 46)."
+      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 45)."
     },
     {
       "date": "2026-12-15",
@@ -13188,17 +13188,17 @@
     {
       "date": "2026-12-15",
       "kind": "new",
+      "text": "Scout spotted HXCK3D-off/xbox-gdk-android (possible effort, substance 79)."
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "new",
       "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 66)."
     },
     {
       "date": "2026-12-15",
       "kind": "new",
       "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "new",
-      "text": "Scout spotted HXCK3D-off/xbox-gdk-android (possible effort, substance 78)."
     },
     {
       "date": "2026-12-15",
@@ -13253,12 +13253,12 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
+      "text": "Scout spotted viper-community/viper (possible effort, substance 75)."
     },
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted viper-community/viper (possible effort, substance 75)."
+      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
     },
     {
       "date": "2026-12-15",
@@ -13483,7 +13483,7 @@
     {
       "date": "2026-12-15",
       "kind": "new",
-      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 57)."
+      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 56)."
     },
     {
       "date": "2026-12-15",
@@ -13767,12 +13767,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-15T01:58:27.098Z",
-    "lastSummary": "19 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged, 2 errors.",
-    "lastDmcaCheck": "2026-12-15T01:58:27.098Z",
+    "lastRun": "2026-12-15T04:56:20.172Z",
+    "lastSummary": "19 refreshed, 1 READMEs changed, 173 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-15T04:56:20.172Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Fake GTA 6 PC Ports Could Jack Your Crypto Stash, Security Researchers Warn",
+      "outlet": "Bitcoin News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3plT3J4dHRLUzA3TUVfV00yQ1NPRHAzZlhQRFNzNzllVVN3Ulk2anROWVFKaWZ5VWJHTjdwbXBuYmhnSTBIRTdWRGtFREtSRVp3RjJCOVFoczZNQ2FQVUNEOVZ6R1FTVVZSNHNKTHNpTXBrWDhSaVo4STdJQlhfZWZUbHAtak95VWdvWkdsQnNRM2xqSDVqNmJuTTMtVDBfdGxhUnY0bWd5bmdUS2c?oc=5",
+      "date": "2026-12-15T04:30:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
+      "outlet": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
+      "date": "2026-12-15T00:56:44.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
       "outlet": "Huntress",
@@ -13800,6 +13814,20 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTi1VU1dZLWRDNmhhZWVoS2NfeHZvUVFKUnRFNFdBVHItTDJ2QVpZTWpvazc1YzJRVXVzTWJHR2FFNGxnY004cVdzNnpwM1lnWlhIY3hKbFpkZXllVmJNa1gxTzlEbzhha3B5SVhDWDNrS3YwNmJhNmNDMWdHc3FqVUwzR1JNMzhEcVJHVVVOekZWTllIdzFjTXVaamx3QnV4STJRTE5FQWdzQTk2VkxHcTVZWlpUU0VfWmcxZFBKZ20?oc=5",
       "date": "2026-12-14T21:21:03.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "GTA 6 players are modding Jason and Lucia’s body but could risk bans",
+      "outlet": "Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnFGOF9rX1RBTElEMDJqcGFNVUFSTFBxLWpHbENzVGgzM0hxalRWVWQtMU01Skx2VzVzTldVWFlLbUEwa2otRzdCUXNiZERtdGNtcjdnZl9sRGNNZGJKOE5XR3N0Z1B3WnpBejBDY08wZGdWYUdGRzBySE1SWWRVbDJhUzUtcEk3RFJFMng4cU8zV0oweThRNDVTb3hyQS1lUFlpLTZqYw?oc=5",
+      "date": "2026-12-14T20:14:09.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC version offers advanced features compared to consoles",
+      "outlet": "SomeOrdinaryGamers on MSN",
+      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/gta-6-pc-version-offers-advanced-features-compared-to-consoles/vi-AA2jzlJZ",
+      "date": "2026-12-14T19:48:02.000Z",
+      "via": "Bing News"
     },
     {
       "title": "Exclusive chat with a gamer who has spent 50+ hours in an unofficial GTA VI PC port",
@@ -13847,7 +13875,14 @@
       "title": "GTA 6 achievement bans are being fixed, says Xbox Support, after gamers hit with 48-hour suspensions",
       "outlet": "PC Guide",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczhMR1ZJeTA4NGNKdld2SXlCVmFLaXl3YWxibUl5TnlobnQ5MDl0bEdBc0JpQ1FYY3dsN2MtWk5WeXIzY2gzYkFheTlmblNnb0E1M1JEbzB0MzQ3N0lKbnoyb3htNmtUbFQzbHNLRGdQalhFT2FkQlA3NTc2YjNEZW5ab2lLa0I4QXppQ3VpUVpQT09xdFp2d2tyenhEMmNELXhSSEVCbnhNSV9UWWxhWkpaSFU5WlBJRUowSFU3TmNMSnF3Q0ww?oc=5",
-      "date": "2026-12-14T17:01:38.000Z",
+      "date": "2026-12-14T17:11:20.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Oops: AI Accidentally Bans Xbox GTA 6 Players for a Really Stupid Reason",
+      "outlet": "PCMag",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV3BzZ2phcTE2NElCaGhreEg3OWZwRkNPVVFCdHNiejViUkhjR2I2QWk3cFNDdENjRHZOd3JkVkxCVXNVcWk3VVBtbVhHVkZmWG4wc1ZaLXJ0Y1RKSDRnb2VYUzhPdFJ4UXhyLTBzSUhXLUhudVFBb2JWYW5lc19kLTdaSHFxWl95eWNKWlNpNDRHNjdGM2piMDNiWGhiV3M?oc=5",
+      "date": "2026-12-14T17:05:02.000Z",
       "via": "Google News"
     },
     {
@@ -13862,13 +13897,6 @@
       "outlet": "dev.ua",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQ3VNTFc5czVqSU83Nm9GQ01mNy12UGJ0VkxGYjF0UFdQUWRBREJfMC1MbmRWcG9MNGxzZktDd3ZkS0htTnU0MDBMMUR1VTIzRklzZGFyOVUxNlhvSURNdGtqOWJPRDQ?oc=5",
       "date": "2026-12-14T16:52:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 players are modding Jason and Lucia’s body but could risk bans",
-      "outlet": "Dexerto",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnFGOF9rX1RBTElEMDJqcGFNVUFSTFBxLWpHbENzVGgzM0hxalRWVWQtMU01Skx2VzVzTldVWFlLbUEwa2otRzdCUXNiZERtdGNtcjdnZl9sRGNNZGJKOE5XR3N0Z1B3WnpBejBDY08wZGdWYUdGRzBySE1SWWRVbDJhUzUtcEk3RFJFMng4cU8zV0oweThRNDVTb3hyQS1lUFlpLTZqYw?oc=5",
-      "date": "2026-12-14T16:48:46.000Z",
       "via": "Google News"
     },
     {
@@ -13953,34 +13981,6 @@
       "outlet": "GameGPU",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjRHY05rWGFMRU9na2RPMElzQVE2UlRmQlFjNW83bHVaVHJzOFFndlNuMUJZQmZ6VzBaVkdZSEh2MFJfTHBNYTZBZFVLdWJ0Ny1CWHh5VGZhT3BnNWpCdkZ1aWVmenhNSy1PNk03cGxpWGVzdllqQ0IydHcwaUNNam5KVlN0cEdMMWUyWExSeUJJZGYzRXM2X0ktM2p5cFplcTVseEFoQ2ZTdnc4WVE?oc=5",
       "date": "2026-12-14T11:47:49.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Release Date: Platforms, Price and PC Status",
-      "outlet": "Digital Boom",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Z0ZGQlU5N0RTaVdTZzNpLUo0UXBseUJNbXpDY2JrNlFQRXJPMHJ1RnlOMEZIS1g0X2JOTU5CWTFCM3g3a01BNlc1N3ZKZmwwSDc3X3dPY29zSEhhMmQzejF3?oc=5",
-      "date": "2026-12-14T11:26:22.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "VODKA 0.7.1 for GTA 6 on PC received a Linux launcher and graphics fixes.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd09kRFZxQ016QjVHWFc3QmJaX2oyYlhITEw3VnFEYUthdG1MdnU2bjhuTUpOMnhGNDhwZHJLd1NUTmkwckNqVGhSS3FxZk1jemJsV2VpcWxHSFV6RDdSWVkxR1Z2N082X20zNzFLNGVoMXFHLTZFd1I4SWhEamdqbWhpMnJVWVc0clY2NUpSdTNEUDNmaWpiVlQyWjFPWEVJVUt1V3BCSlZNTVdLTnI3Sll6aw?oc=5",
-      "date": "2026-12-14T11:16:30.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: Two Lures, One Backdoor",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JX2trM0NlQ2FPZUVuVFlMY2M2Z19TeV9oVnZnMXBmTlNrbnpqbEI2Wk1ycU84dm1XMEdkNEJnOGZ0elRFbXc1dUZhdXpHRFlNdGhBdzBsY1JEQQ?oc=5",
-      "date": "2026-12-14T11:02:14.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Fake GTA 6 GitHub Projects Steal Steam Accounts and Crypto Wallets Through Malicious PC Installers",
-      "outlet": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFNDU0NQaUlOM3hOSDV3ZjFTTzdzTzVMVExEXzBRSlhUMWhxdkNhVUhLS2thSGQ3OThERVl6TlFvajl6MDI2UnJmd0hGZ2ozNGdYWV9wRkFUdWxYR3FIVFRPWjZCcFNwTHVYVXFNakQ5b0R6MWNLOVQ1VnA0UFRvSV9NVGFFdWFEVG9TeC02Qi1VemJXMkc0Y1RSZDlyUVFuVVVmaFEzd2FXWHBDY2pRSlhvU1J5dlh4cXpXb2NR?oc=5",
-      "date": "2026-12-14T10:12:53.000Z",
       "via": "Google News"
     }
   ],
