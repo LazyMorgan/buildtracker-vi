@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:17:09.034Z",
+  "updated": "2026-12-16T10:05:23.051Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1815,
+        "stars": 1814,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3911,7 +3911,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-16T07:12:19Z"
+        "pushedAt": "2026-12-16T10:05:24Z"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1222,
+        "stars": 1224,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -13244,16 +13244,6 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted Sumo1433/SumoNoir-Achievements (tool, substance 38)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
-      "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
       "text": "Scout spotted ImMrHak/LarpWheel (possible effort, substance 66)."
     },
     {
@@ -13284,17 +13274,17 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted unluckiestly/larp-amd-mix (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
       "text": "Scout spotted BeNulster/tahiti (possible effort, substance 54)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted GenryTheFox0/Project-IV (possible effort, substance 52)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 57)."
     },
     {
       "date": "2026-12-16",
@@ -13330,6 +13320,16 @@
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 45)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 35)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted mthblnnn/KovaGTA6 (possible effort, substance 68)."
     },
     {
       "date": "2026-12-16",
@@ -13389,17 +13389,17 @@
     {
       "date": "2026-12-16",
       "kind": "new",
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
       "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
     },
     {
       "date": "2026-12-16",
@@ -13524,7 +13524,7 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
     },
     {
       "date": "2026-12-16",
@@ -13539,12 +13539,12 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted dhannyell/chomp (tool, substance 67)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 51)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 51)."
+      "text": "Scout spotted dhannyell/chomp (tool, substance 67)."
     },
     {
       "date": "2026-12-16",
@@ -13891,12 +13891,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-16T07:17:09.034Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 170 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-16T07:17:09.034Z",
+    "lastRun": "2026-12-16T10:05:23.051Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-16T10:05:23.051Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-16T07:55:50.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC port update: Current status explored",
+      "outlet": "Sportskeeda Tech",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeE5GODE5OHN6U2t2QUlqcDBWQ1hqcHZ0SlRSLUZNaFAxWUFaSXdKZjh3MVVzajNiYXNVMm40VlNhYnVwbWg5ZlJGd29VeU9FdUs0Z0dVbVdxZXhEMzVVSTRNaTc5ejBVQzMyclZJUV9TOVZCSmE1Z3N5eWlDa0ljRC01N1d3b05Jb3E3MnFn?oc=5",
+      "date": "2026-12-16T07:38:16.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Hackers Use Fake GTA 6 PC Version to Spread Malware and Steal Crypto Wallet Data",
       "outlet": "WEEX",
@@ -13912,10 +13926,10 @@
       "via": "Google News"
     },
     {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-16T00:54:46.000Z",
+      "title": "GTA 6 PC Port Reaches SteamOS Handhelds as EA Moves Toward Linux Support",
+      "outlet": "NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHRfeEZhYTQ2T1JOb0VkaVBUM0NWZjVKQU5vVEl2VW5RbzhsZllsdkdjbHJnNWtZTDZFbmJGSWg2aW1nZmNLLUpSUU9DSWpQR21zMmNGVGQwZ21ZYWV5LTNIMUZmOXo1VnQ1Q3pVanYtVUxLeDNISDBrb2lEckJNcXY1bHY?oc=5",
+      "date": "2026-12-16T04:47:03.000Z",
       "via": "Google News"
     },
     {
@@ -13986,6 +14000,13 @@
       "outlet": "destroy all fanboys!",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeW9RUTd0U1FSMGYyOU1lR2pjelVLOU40eG1tYkxndHZKYlpuaDFRazNVMU1hTXItQWhFNlFXSS1UOHhPLUdYQ3Fzazh5NWFyUGlPMUdxY2daOU9xX3d2UVFvTnJkb3NvdzV4OFpfZmVoZlYzZmxQV1BuZ3EtVlZtaE92SUs2ZU1jSndYdUNxOHpVWWc?oc=5",
       "date": "2026-12-15T16:32:19.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "An unofficial port of GTA 6 was benchmarked on an old GeForce GTX 1050 Ti and a hard drive.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGIzSFI0MzlibklBZFpmTnFzZ2ZSVy1QZE1QN1EwZzFnV1FNNWhLbTRPMEpTaFdOZFdFOUZtb01uMlFWY1ZaX09nZXUyem9YMU9QYnlsQjNrNGphdzVBdW1pUHhZUjhfLUR5UkRhLWZjN1BEU2taR2tVR0lfd01rd2NQWmJrYjBqWmNxbDl5UHRyaWk2cDRWRjNDMG9NMzV1b2w1WHZyXzlJcjFUdDdGRFg5ZG9RVHhodEc1Ri1RQVI?oc=5",
+      "date": "2026-12-15T15:27:13.000Z",
       "via": "Google News"
     },
     {
@@ -14084,27 +14105,6 @@
       "outlet": "Bitcoin News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3plT3J4dHRLUzA3TUVfV00yQ1NPRHAzZlhQRFNzNzllVVN3Ulk2anROWVFKaWZ5VWJHTjdwbXBuYmhnSTBIRTdWRGtFREtSRVp3RjJCOVFoczZNQ2FQVUNEOVZ6R1FTVVZSNHNKTHNpTXBrWDhSaVo4STdJQlhfZWZUbHAtak95VWdvWkdsQnNRM2xqSDVqNmJuTTMtVDBfdGxhUnY0bWd5bmdUS2c?oc=5",
       "date": "2026-12-15T04:30:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Trying To Download GTA 6 For PC? Watch Out For These Fake GitHub Projects",
-      "outlet": "Gizbot",
-      "link": "https://www.gizbot.com/gaming/news/trying-to-download-gta-6-for-pc-watch-out-for-these-fake-github-projects-130359.html",
-      "date": "2026-12-15T03:33:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "GTA 6 Online Rumored for Summer 2027: Map Expansions, Story DLC & Christmas Leaks",
-      "outlet": "MMOexp",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEFGNHNrRWpBTVhib29kRFhYcTRMTXFaS0NBSFlaSjU5OWFzZ29iUGltTWpidnY4M1FxaGZ5NUhPRGVzUGhReTlPSVZqNlN5MDA3WFY2U29HR2pDV2lPMjdveTdVV2xsOVJvQldROUVPNlB0cHViaFMtb2FwaDFiZlBsNnZDQmpfeTFOWGdBTjF4QWNHUl9DcEZ5WVlNeWN1ekJvanpITmhqdEhFRmNz?oc=5",
-      "date": "2026-12-15T03:01:10.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
-      "outlet": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
-      "date": "2026-12-15T00:56:44.000Z",
       "via": "Google News"
     }
   ],
