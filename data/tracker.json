@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:27:51.722Z",
+  "updated": "2026-12-16T03:56:50.560Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1813,
+        "stars": 1814,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3911,7 +3911,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-16T00:27:56Z"
+        "pushedAt": "2026-12-16T03:46:05Z"
       }
     },
     {
@@ -3931,7 +3931,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 195,
-        "pushedAt": "2026-12-16T01:15:14Z"
+        "pushedAt": "2026-12-16T03:45:01Z"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1220,
+        "stars": 1221,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -4124,7 +4124,7 @@
       "kind": "Archive explorer",
       "desc": "OpenIV-style desktop explorer for the RPF9 archives of your own install; views models and catalogs data.",
       "stats": {
-        "stars": 97,
+        "stars": 98,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -13205,25 +13205,52 @@
       "pushedAt": "2026-12-13T21:04:09Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-16",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "RetroDECK/RetroDECK",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-16",
       "pushedAt": "2026-12-15T08:17:48Z"
+    },
+    {
+      "repo": "sp00nznet/ps3recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-16",
+      "pushedAt": "2026-12-07T04:18:36Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-16",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted shyncf-source/gta6-runtime-hashes (possible effort, substance 45)."
+      "text": "Scout spotted AJNXKJ/gta6-vi-swap (possible effort, substance 36)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted jzvgrow-dot/Xanax (possible effort, substance 71)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 74)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted shyncf-source/gta6-runtime-hashes (possible effort, substance 44)."
     },
     {
       "date": "2026-12-16",
@@ -13243,12 +13270,17 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 57)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
     },
     {
       "date": "2026-12-16",
@@ -13418,7 +13450,7 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 77)."
+      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 76)."
     },
     {
       "date": "2026-12-16",
@@ -13443,12 +13475,12 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 80)."
+      "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 80)."
     },
     {
       "date": "2026-12-16",
@@ -13488,7 +13520,7 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted dhannyell/chomp (tool, substance 70)."
+      "text": "Scout spotted dhannyell/chomp (tool, substance 67)."
     },
     {
       "date": "2026-12-16",
@@ -13543,6 +13575,11 @@
     {
       "date": "2026-12-16",
       "kind": "new",
+      "text": "Scout spotted san7712/San-AMD-Enhanced (possible effort, substance 84)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
       "text": "Scout spotted VGLALALA/vodka-rdna (possible effort, substance 74)."
     },
     {
@@ -13589,36 +13626,6 @@
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted gitlab.com/Ahmet-Dedeler/Percy6Stars (substance 44)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "Kelvaroq is named in a new DMCA notice (2026-12-15)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "VIctory-NVIDIA is named in a new DMCA notice (2026-12-15)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "DexNom is named in a new DMCA notice (2026-12-15)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "ReVIctory is named in a new DMCA notice (2026-12-15)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "FoxHound is named in a new DMCA notice (2026-12-15)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "flag",
-      "text": "New Take-Two DMCA notice on GitHub (12 repos, mentions GTA VI)."
     }
   ],
   "history": [
@@ -13870,18 +13877,18 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-16T01:27:51.722Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 173 new candidates, 0 flagged, 1 errors.",
-    "lastDmcaCheck": "2026-12-16T01:27:51.722Z",
+    "lastRun": "2026-12-16T03:56:50.560Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 172 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-16T03:56:50.560Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
     {
-      "title": "New Take-Two DMCA notice filed on GitHub (12 repositories)",
-      "outlet": "GitHub DMCA log",
-      "link": "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
-      "date": "2026-12-15T12:00:00.000Z",
-      "via": "DMCA watch"
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-16T00:54:46.000Z",
+      "via": "Google News"
     },
     {
       "title": "Modder demos Vice City Stories on GTA 6’s in-game TV, VideoCardz reports",
@@ -13909,13 +13916,6 @@
       "outlet": "games.gg",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmxxZ0hPSG1BaUtYdU5oelVSR09HUVB0VU9saFJ4UGh5S3JvbWM1aW54Mktjb2VBZGUxeWJldG43V3BleS1vR0Z3UDhYWVB4Y2g1aTJldFpkOFpWY2J3aVFWVmNVT0h6M2Q0c29zVVdsWEttV0cyNklyOS1rWS1oenJtcjhWS3RWUWJoNzM3Mm4wLUVieUJGSmZGSDY?oc=5",
       "date": "2026-12-15T19:13:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-15T17:47:54.000Z",
       "via": "Google News"
     },
     {
@@ -13994,6 +13994,13 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPREJ5b01IOEFNQTdkLW5ZTmw2Q2FIRU14NFFTSlZxQ1dpS011Mll2VmpZdFZwT0QyNlQ1LURQLWNsRzY3bkxTVWlKNVpsLW04X3pYZUE2X0NnTjI4eWN1RE9xY0RkQS04REI2R2xub1gzR0c1U3Fsbm95VVdNLXllU09feXZKRTJxejN5UnE2TG5nYzNmX0tSMTB1OW5fUnpWRWt3eDAwYw?oc=5",
       "date": "2026-12-15T12:36:00.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "New Take-Two DMCA notice filed on GitHub (12 repositories)",
+      "outlet": "GitHub DMCA log",
+      "link": "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
+      "date": "2026-12-15T12:00:00.000Z",
+      "via": "DMCA watch"
     },
     {
       "title": "GTA 6 for PC Download: Beware of Fake GitHub Projects Spreading Malware",
