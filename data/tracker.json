@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:17:17.941Z",
+  "updated": "2026-12-17T09:59:49.840Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1235,
+        "stars": 1237,
         "pushedAt": "2026-12-16T12:51:13Z"
       }
     },
@@ -4260,7 +4260,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1",
       "language": "Rust",
-      "stars": 195,
+      "stars": 196,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-14T05:19:05Z",
       "defaultBranch": "main",
@@ -13389,6 +13389,27 @@
       "pushedAt": "2026-12-15T11:35:41Z"
     },
     {
+      "repo": "MelvuAPP/USix",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T07:47:36Z"
+    },
+    {
+      "repo": "INTJ2k/Dispatch-Saver",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T07:33:41Z"
+    },
+    {
+      "repo": "Leering/PandaMart",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-16T19:37:09Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13400,22 +13421,17 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 74)."
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "new",
       "text": "Scout spotted shyncf-source/gta6-runtime-hashes (possible effort, substance 40)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
     },
     {
       "date": "2026-12-17",
@@ -13450,7 +13466,7 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 84)."
+      "text": "Scout spotted Hdpjiax/VICE-CORE (possible effort, substance 90)."
     },
     {
       "date": "2026-12-17",
@@ -13465,12 +13481,17 @@
     {
       "date": "2026-12-17",
       "kind": "new",
+      "text": "Scout spotted Americas-Launcher-desktop/AmericasLauncher (possible effort, substance 66)."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "new",
       "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 72)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 83)."
+      "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 79)."
     },
     {
       "date": "2026-12-17",
@@ -13620,7 +13641,12 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "new",
+      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
       "date": "2026-12-17",
@@ -13651,11 +13677,6 @@
       "date": "2026-12-17",
       "kind": "new",
       "text": "Scout spotted atrawgn/FEFP (possible effort, substance 91)."
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "new",
-      "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
       "date": "2026-12-17",
@@ -14055,12 +14076,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-17T07:17:17.941Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 177 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-17T07:17:17.941Z",
+    "lastRun": "2026-12-17T09:59:49.840Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 178 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-17T09:59:49.840Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA: Vice City Stories Runs Inside GTA 6 via Third-Party Emulator",
+      "outlet": "hi-Tech.ua",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDRtTG9EMkxURldERld2ZUNYR0tSV3E1ak1oRDlLNnFTNWYyT2p5bDFteDNNREs1alY4MnBSUHlodXdwaTkwN295VUxUWDBHSUZ2emJ1WFVqUTJvWnBNR2s4dGlDYkZqUHNhMFh0eVowQ3F0NnhtQ2VEU3NKYVlNU3NINU9VS296SWI2MC1FZ04?oc=5",
+      "date": "2026-12-17T08:22:18.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
+      "outlet": "ScreenRant",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50M0gtQVhZNkhJdnBTYkhDU1RWVEVVLXpDZDVqMjBxTk1BX05pTk83RURfTGVMLW95Tnk3SUZrSi1YbnhxT3RJY09JRklBQ2hQdnVoS1pBQjJONnh2SHpNN3NB?oc=5",
+      "date": "2026-12-17T08:01:19.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 on PC compared with ports of VODKA 0.7.5 and LarpCity v1.4 GeForce RTX 3060 Ti",
       "outlet": "GameGPU",
@@ -14071,7 +14106,7 @@
     {
       "title": "Unofficial GTA 6 PC Ports Won't Die, Despite Take-Two's Widening Crackdown",
       "outlet": "PCMag Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3RGZGEtLTdTd2J3SWRQbmdtSVFlVWI3eHRXNVJ4VW04WkFvRGw4SUk4UHlHd0VQZmJVbVVFNVVoUnMyMVRhVzZQVm9vbFVZanYwQk5EdFQxcm92OVlxRkgxeld6LUZ0RlBoVnVGazNXRDhGTk0xc3Y4eGp1Sko5NkVCWHpqeWZTNHVpd041eHVRLWpHZno2X0txUWw0elRqNTdhTHF5c3Zodw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFljVG55Wjd6UU5ueFVvdzBOU2l0QTNPZFJLWVdPTEtrLTh0QU1fMjVZb0hmb0kxcGFoZk1tVjZuT0xQVHcxZVJKNUlMNWo0RnRTTDJSU19LZ3BPZGUwZ2paVjlJTXdpRm1kbjhWYnlUUk0yVXlMUkJ1Nl80QmFhSEwwdVNERjdUQjFQSUx0MThuaElXeVI3eERURXNiZ2VURzZsQmtTWDVxekk?oc=5",
       "date": "2026-12-17T05:05:19.000Z",
       "via": "Google News"
     },
@@ -14255,20 +14290,6 @@
       "outlet": "Oyun Günlüğü",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWVfcTRTZUZyWFFUdWxxV25RYmFzYkpHRXM0aWU3OGtZazVNRTBmd0dlZk1rNmdZcTJlcGt6SG1VN2RBei02X284SDRHMkxIMmJzaTVjVXA2WXI4dUx6a1BXU1R1ZkJuX3pZZElEVGJfQ3FWOGJfU3lMYTlaMkpZcFVPN1h2T2VHNk1hMGRDdHVWZzZfV3Nj?oc=5",
       "date": "2026-12-15T22:19:29.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 unofficial VODKA PC port gains up to 20% performance and exceeds 40 FPS with ray tracing on RTX 5080",
-      "outlet": "TweakTown",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTXpoY1ZFMmh1b0dWR2pNZzk4VmhWcll1WEhMTFpCZmh6T2VwenR1QkFvM1lKTmptV1JGUW0yQzltbGN3cnFPRlpleHM0WXRwMVlRRjZ0QTRwR3NaeXpoZHZPbmh2aFZfQXI2QzRQX0tHM2dEMFVnMGFBSWtuLTFTOVBBTGVtRHBEUndVNGRDTFBLMGRWbTBvSHpVTkx2MERtcDlIbGJhazRRRTZrRTEyQk8xWjR3LTM0b3lxN3FIb2NCNDFKOE9COG5odzJTSWxkam1CVHp2VkpBb0djaHNYYlhDYTV0MlJMd0RHQTFfSW5vczVa?oc=5",
-      "date": "2026-12-15T22:02:02.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak",
-      "outlet": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUl1TFBaQWZaU3p0am5fbHk4c2NOX2lKaEhXd05jRlF0cTMwc01BbXA5a2F2UmkyR2tfWEhDYUlFeUllM1RSSzNLQVRQd3BPQmNtUm4yWTFRdVg0eFVqOXp2UUFhckpjcVhpVTVfajI3c2E0Z1pxWU1ZbVdmY0tfMFYtQkpyaXc1TUVzaHJkTXE?oc=5",
-      "date": "2026-12-15T22:01:15.000Z",
       "via": "Google News"
     }
   ],
