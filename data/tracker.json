@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:53:36.301Z",
+  "updated": "2026-12-17T18:59:51.986Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,7 +2676,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-17T10:29:07Z",
+        "pushedAt": "2026-12-17T18:01:58Z",
         "commits7d": 11,
         "archived": false,
         "missing": false,
@@ -3053,7 +3053,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-22T14:40:55Z",
         "pushedAt": "2026-12-10T18:25:18Z",
-        "commits7d": 3,
+        "commits7d": 0,
         "archived": false,
         "missing": false
       },
@@ -3930,7 +3930,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 200,
+        "stars": 202,
         "pushedAt": "2026-12-17T02:52:00Z"
       }
     },
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1239,
+        "stars": 1242,
         "pushedAt": "2026-12-16T12:51:13Z"
       }
     },
@@ -11792,13 +11792,6 @@
       "pushedAt": "2026-12-10T19:46:48Z"
     },
     {
-      "repo": "0Batataaa0/report-builds",
-      "reason": "thin (substance 21)",
-      "auto": true,
-      "seenAt": "2026-12-10",
-      "pushedAt": "2026-12-10T19:46:04Z"
-    },
-    {
       "repo": "silviohmartins/clancy-larp",
       "reason": "no real README",
       "auto": true,
@@ -13445,18 +13438,39 @@
       "pushedAt": "2026-12-17T14:07:26Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/rogersumatera99/propertypartnersgtaup",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-17",
       "pushedAt": "2026-12-17T14:27:03.227Z"
+    },
+    {
+      "repo": "0Batataaa0/report-builds",
+      "reason": "thin (substance 26)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T17:56:50Z"
+    },
+    {
+      "repo": "franklinclintonn/aura",
+      "reason": "thin (substance 28)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T18:49:57Z"
+    },
+    {
+      "repo": "garuspl/gta6-gps-hud",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-17T15:04:05Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-17",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -13693,7 +13707,7 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
+      "text": "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54)."
     },
     {
       "date": "2026-12-17",
@@ -13748,12 +13762,12 @@
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 42)."
+      "text": "Scout spotted dhannyell/chomp (tool, substance 72)."
     },
     {
       "date": "2026-12-17",
       "kind": "new",
-      "text": "Scout spotted dhannyell/chomp (tool, substance 72)."
+      "text": "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 42)."
     },
     {
       "date": "2026-12-17",
@@ -14118,12 +14132,33 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-17T15:53:36.301Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 176 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-17T15:53:36.301Z",
+    "lastRun": "2026-12-17T18:59:51.986Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 177 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-17T18:59:51.986Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Runs on SteamOS as EA Javelin Anti-Cheat Support Approaches",
+      "outlet": "NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWRPTk1adlRHbW1FS0dhWWJIcFNsNElfYnRiTUhFVWZlclVlZ2ZKOHp2bWE0el9qSHExSkgyNG9BRFltcjF3aU9leWdXUUFSQzZDQ1RvWHRPb244V01rcHNxLU5fSHBzZkpzaWNuUXZLbmFFZkN3TkZCSGhQZ0ZLWGtXWQ?oc=5",
+      "date": "2026-12-17T17:04:28.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 unofficial PC port gets a new update claiming up to 13% better performance and 92% fewer stutters",
+      "outlet": "PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEg0WjFybmdCSEp0emFsVGpsUDJ0V1Y5NDlodEptVDdwU3huclpCTnpHc0w2RmE5Umo1SEVhbVN2bFlaV2pFTTFWSVhjM1JHSlFfZ292emp2blNJeGlsaGFRcWpWUWE3c2ZtYUp0bjNBekNWNXpQVU8xSkpURVZZVWhlcUpYM215WjdNTHZBZGRYUExUSkc5QjB6dmQ5YXFCd1p4UTY0U29laGNzbHBFc2U5TklpblhCWldzR1RIZjRicnoxZUJiVE5FTQ?oc=5",
+      "date": "2026-12-17T16:27:25.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Online release window reportedly revealed, and fans could be waiting months",
+      "outlet": "PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDB5SjFuSHhIYWM0Q2N4M0pnWEZyeXRpX3NZRkZRZHFMcU42TE9KbnpPOXpyWHFjaG5rT0s5Wks1VjU2dE5ycGxiYlhpbTRKRGhKYVpLTFlkdWJEb2NfYVoyWkxMdkVkVENSb2ltY1ZndC1yc3VORnVQWFVVOFJ2MXIzdndoSlZ4WGtfQnFrWHBaRklBVjJqbHRfS00zRHNaeXRaLU9YRThMZVpMYUUw?oc=5",
+      "date": "2026-12-17T15:55:25.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 leads Newzoo’s November consoles; Fortnite tops PC charts",
       "outlet": "A 90s Kid",
@@ -14136,6 +14171,20 @@
       "outlet": "IGN Pakistan",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjVrUU9kVGhfejFqVkloR1F2R3FaV2hXRTdLMUNOM1dlX0ppQkVRYUdCeXEtQ1oxWHJTcUlIYXc5OWxhMUdOU0ZuMWJ0WVlNSTJ3Vlg5b3lNekdsWlJITGZZYnk1aDFSNUl2V0d5MEhfN2F2Q1NMOEVpTjdDUGdnOElYQ1lmNFpQbzhxRU15TnE1N0wxbTB2VlpxZ2wtc1lSTm5BUGdtSFVmS2k4Ym9SSFNDV1YxZUFDWTIwVXhTd3o5UzFLeUN4ME84eUYxTUMxa2NseGhqSmRqcTRuZVB1V19uOXpCaVU?oc=5",
       "date": "2026-12-17T15:03:50.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 on PC Could Be Rough: Ryzen 3600 vs. 5800X3D Revisited Photo Gallery",
+      "outlet": "TechSpot",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YTEtINHpBTHZ6OFdqS2EyTTFSWWwySjN0S1ZqbTAtTzctNFVJZzA3Rkl5TTJqZHdKMnpxUXBsYUJGSzY5eUh6c3hfTFByVGNkYVJkeGkxeUhlR25aaGdRczZXOGY5djd3SE1EZFFydXo3cEpR?oc=5",
+      "date": "2026-12-17T14:29:48.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Grand Theft Auto VI for PC received a separate port of Victory Suspect for NVIDIA graphics cards and Victory Bogdy for AMD.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeGE4YVM4WWJ3Vi1RN0hndjl1NTgzSFVUOVAteUxJSVFTWGN1R0JzOUNBVThVdTVES291T0JELTVqZGhDTWEteHU3Y0VUS01PY0V4WVF2TmRFZ3BFaXppOE5sRkduNVhtTVNXaEE0MExLb2kwU01xczlhVE9nT1dxdUN5TllnaVdiMW8zeHRXcjk1QlVXM0o3X3NBLUNxMHhRZUpTSmNLRy1qOUsyWGd1ZXJMUFR5LTRSSHVtbUlxSy1JdFlQc0VrRWJ3NjVYbVdwMGY4NlJ1UE5ZUlV2Z2U4?oc=5",
+      "date": "2026-12-17T13:51:34.000Z",
       "via": "Google News"
     },
     {
@@ -14297,41 +14346,6 @@
       "outlet": "Mashable",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xzh4R3FJc1ZHc1V1STRLeDk1aEJfQ25TbTk1bTk5OVRpU21xSF9hNjNjQTdJNEd5d1pYXy1NU2s5TlhWLTEyOENSa0hPRHBMcVpZOWViY3dRejhjSQ?oc=5",
       "date": "2026-12-16T20:20:49.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 runs at 50 FPS on PC without frame generation",
-      "outlet": "mobidevices.com",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZVDdhWF80WUVqUmFkRXUzWHBnRVdfd2lzdVk2ckFVUXNwMVJjX1d5dkJONzlIbVViQV9sU2xhYjUwcmctMlg4d0NtbDdwcmd1?oc=5",
-      "date": "2026-12-16T18:38:37.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Sideways Expansion, Story DLC, PC Release, and Online — What to Expect from GTA 6 in 2027?",
-      "outlet": "IGN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fbHh1ajJobk5pZFB4SkNMeW11T0FNbDBMUmJOX1phR1BKM0RUaDdMU2FUUnlZcW9CRW5IRFZvdEw5d1NjVFNlWkNZVUtic2EyRzlDbnVXLXBCOFY5NV95OGE3MXJOUmhoMW9JUXIydw?oc=5",
-      "date": "2026-12-16T18:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "'GTA 6' illegal PC port now reportedly runs on handheld systems",
-      "outlet": "Mashable",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMjVwS3ZVcEVIRTUzcFVFYXdUQlNFcGJHVVFkdUYxUlV1emxPendIVjZ4WWNLR1JDQVVVcDJQYmM0YnlLWml5VTJXTGgxdksyRXF4MjhTLXVtVHFJRWxONTFKcmdXQVA4VnBIVGxSNmhJTWh1SUJxc05DYmFoSlpQNjhjekE0YWVVWURic1luTGl6TlgycGc1ZlFhTQ?oc=5",
-      "date": "2026-12-16T17:37:03.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Grand Theft Auto VI launched on PC using LMB 0.6.0 build with DLSS 5 2X enabled.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWmpuTmlobWtSMjVsaENjbGwtdkxQTzBmVUx6QXVSd0VPdHpXenZjZGpSbTFLMVBMamN0XzhuRVlPQllXU3N2OFFESFlQNUlLS2lfdnU3Uk83LWlqX1FSVk92cnNiaE5ZaFR3YW1EOUdTeDdwS2NFMXJaMmcxVzBxRkQ3Tl9fdmZ1ZGZoRlhPZ0poR0x6bDhFNENSVEhEUHdmV1dydnlJZWtjZ2pJSXB2NVMtZkN4UmM?oc=5",
-      "date": "2026-12-16T17:29:54.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two Targets 9 More Unofficial GTA 6 PC Ports",
-      "outlet": "Power Up Gaming",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSW9tMzR4VTA5dHRqQkNmZW9jMWdCU0JscW5mcTlSR3MwelI2OVo3M0hLWEhHRkY5UFh5SV9rdm96MjNCX3JHb3BmUW16aWJ3d3pIWEwtNFdsdlQ1WTdpODJRQjdfaXlyWUtlUlZ0ZmZOSmJfRlVKU0lIMkl0MmZnalh6RWFaUVgwYXc?oc=5",
-      "date": "2026-12-16T16:12:23.000Z",
       "via": "Google News"
     }
   ],
