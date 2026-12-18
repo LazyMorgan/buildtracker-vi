@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:01:54.043Z",
+  "updated": "2026-12-18T21:49:16.639Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1258,
+        "stars": 1259,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -4740,7 +4740,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 59,
+      "stars": 60,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-16T11:43:07Z",
       "defaultBranch": "main",
@@ -13598,13 +13598,6 @@
       "pushedAt": "2026-12-18T15:13:10Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-18",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/vicetwice/viceradio",
       "reason": "thin (substance 30)",
       "auto": true,
@@ -13659,6 +13652,34 @@
       "auto": true,
       "seenAt": "2026-12-18",
       "pushedAt": "2026-11-22T13:09:29Z"
+    },
+    {
+      "repo": "pixl27/StreetLaw",
+      "reason": "thin (substance 7)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T19:26:27Z"
+    },
+    {
+      "repo": "san7712/San-AMD-Enhanced",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T19:24:17Z"
+    },
+    {
+      "repo": "SirReborn/wardrobe-studio",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T20:18:19Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -13666,11 +13687,6 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 49)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted ImMrHak/LarpWheel (possible effort, substance 64)."
     },
     {
       "date": "2026-12-18",
@@ -13710,7 +13726,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 43)."
+      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 41)."
     },
     {
       "date": "2026-12-18",
@@ -13785,12 +13801,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
+      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
@@ -13840,12 +13856,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted astronordic/shardt-larp (possible effort, substance 84)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 97)."
+      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 96)."
     },
     {
       "date": "2026-12-18",
@@ -13891,6 +13902,11 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 76)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted bibaabooo/gulfstream (possible effort, substance 68)."
     },
     {
       "date": "2026-12-18",
@@ -13950,7 +13966,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 43)."
+      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 39)."
     },
     {
       "date": "2026-12-18",
@@ -14010,7 +14026,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 65)."
+      "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 68)."
     },
     {
       "date": "2026-12-18",
@@ -14020,7 +14036,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 59)."
+      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 60)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 53)."
     },
     {
       "date": "2026-12-18",
@@ -14328,17 +14349,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-18T19:01:54.043Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 180 new candidates, 0 flagged, 11 errors.",
-    "lastDmcaCheck": "2026-12-18T19:01:54.043Z",
+    "lastRun": "2026-12-18T21:49:16.639Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 180 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-18T21:49:16.639Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "I tried running GTA 6 on a PC without a dedicated graphics card",
+      "outlet": "MakeUseOf",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVZCcVBQbFFkVzViQVgxX29fcmZGUjUwZDIyODl3eXUyb0hNMUZnUUNCME9McmJUd2pIM1V3SU1obWRvME96LWVRVkRFeFRnc1VaaEJPUHRzeVhwYXJMcVg4Q1BfZU9zc3lGd2IwM3UxczVFTGt3Mko2Q3Y3OWdTanA1Ty1EZDEtdkpTYkczMGxSbDNX?oc=5",
+      "date": "2026-12-18T21:30:16.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Grand Theft Auto: Vice City Stories",
+      "outlet": "GamesRadar+",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQXFmbkw2bXNsWE9qMzloYTR4bXhnMHdteXVjU2lMMXJEcFlPMWc0SmxZSHI3dHhfUDE4LWp5cGNwWHY4Y3dmaF82TWlveFJrUk9NazdNYW41ZmpCaVdvQWhrS0ZvWWI5emFoUm16TGJqTEdsNlgya2dYNE1vWW4zS19CZm9fTEJTVGgyRHhPZENrMHBxVXR1Qlc1UVdnM0JmN3dsVTQ3N05keExuR2N0Vm5jOW5wMDJOUUtwckVOSVZYOF9yZW95WXdrZXRQZjJ2RUZqSlpkeklEczhRX05jNWxHajJtLVpiQ2dRNEVzTVUzc0d4ZzRF?oc=5",
+      "date": "2026-12-18T21:17:19.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6′ s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
       "outlet": "Kotaku",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamdxamZJbThoT2pWU0pQMTROZE14cnZVMVZSTnJrS0l2SUtqU0E1UzlYS0lVMmtuY25rM3dFRmhiYTFXb0J3TVBNZWxKSThtRDF2UkNHMjhZTEFBajhFOXhGMDcyNzhlZFZ3aDhPQmVzUG1DRlpBVjNPNi14UTYwbmtMQkp3bkxDZGcxYmdVdk52Z2h1eGJoekJJTTFROWZZTlBsa0pyaFM1bnVyY0xOYTJWRFlsNGp4Yk9TR0plNUV6QQ?oc=5",
       "date": "2026-12-18T18:30:03.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
+      "outlet": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
+      "date": "2026-12-18T18:30:00.000Z",
       "via": "Google News"
     },
     {
@@ -14521,27 +14563,6 @@
       "outlet": "Tech Edition",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjRTQjJlTDhlMXNySXhXc19odm9Ka25aYjBwaW9HdkRnQ2pQZ0pVd0Y5WXg1ei1FdXZxbUVWWWNHLWRBd1J5eFN1R1JlXzRFa0s4YnBya21QNmk5cDZ2cDJkREV5bzQyakxwWlNORUtFcU5XTi1zeHl4OGFyUnI0WE50Y1BkMng0bEZlTFVhMExoalVuTExOOXk5M3pndUtHZ0JzQW1YRlg?oc=5",
       "date": "2026-12-17T15:24:21.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 New Leak Reveals Trailer 2 Strip Club! What’s Cyberleek’s Next Move?",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9EQ3lLbGpfWTRiSGQ0WFhZYlRIWm5BSDlmbFAwMzI2VGx1cWFnSVZjWDR2TGg0aXRTc05paXNhZURvcXRFcExzbUt3OXFCSlR1UGUxV3luOU1FVlBSX2ZzSUUzVUFFNWd5LVBYemMtR2FQMXZ2Uko3VlVteER0djVtV3NFcGRJN1J0V2tNMmFXSl9nZjF0eGRzcEs?oc=5",
-      "date": "2026-12-17T15:07:40.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "outlet": "IGN Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjVrUU9kVGhfejFqVkloR1F2R3FaV2hXRTdLMUNOM1dlX0ppQkVRYUdCeXEtQ1oxWHJTcUlIYXc5OWxhMUdOU0ZuMWJ0WVlNSTJ3Vlg5b3lNekdsWlJITGZZYnk1aDFSNUl2V0d5MEhfN2F2Q1NMOEVpTjdDUGdnOElYQ1lmNFpQbzhxRU15TnE1N0wxbTB2VlpxZ2wtc1lSTm5BUGdtSFVmS2k4Ym9SSFNDV1YxZUFDWTIwVXhTd3o5UzFLeUN4ME84eUYxTUMxa2NseGhqSmRqcTRuZVB1V19uOXpCaVU?oc=5",
-      "date": "2026-12-17T15:03:50.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 fans brace for huge Netflix reveal after major gameplay leaks",
-      "outlet": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGd2X1otUDdfZTNSZHZia3ctR3JMUkdEMGI2WngwUjR4VTItZktFNTNveENaamY3Z1cyRDFJWFlLY29wQnZTNFVieW1fbEhRd3FWMU1ta2t2MDNycm1WSVZUNTdNLXc3UVRTRjdKLWc1UGZMcnJra3JyWXJFMG5WQ3ZUd2hyc1ZfXzVIekNObUo1Tkpfb3pvOHA0R1JWdzBkYXhwbU1R?oc=5",
-      "date": "2026-12-17T14:48:06.000Z",
       "via": "Google News"
     }
   ],
