@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:16:08.074Z",
+  "updated": "2026-12-19T03:54:50.978Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1808,
+        "stars": 1809,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3930,8 +3930,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 204,
-        "pushedAt": "2026-12-19T00:50:46Z"
+        "stars": 205,
+        "pushedAt": "2026-12-19T03:41:44Z"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1261,
+        "stars": 1260,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -4310,7 +4310,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 55,
+      "stars": 54,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -4740,7 +4740,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 61,
+      "stars": 63,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-16T11:43:07Z",
       "defaultBranch": "main",
@@ -13675,18 +13675,25 @@
       "pushedAt": "2026-12-19T00:35:41Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-19",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "M374LX/alexvsbus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-19",
       "pushedAt": "2026-12-17T03:29:53Z"
+    },
+    {
+      "repo": "jazzuui/PhoneWallpaper",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T03:42:39Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -13823,7 +13830,7 @@
     {
       "date": "2026-12-19",
       "kind": "new",
-      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 60)."
+      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 62)."
     },
     {
       "date": "2026-12-19",
@@ -14364,9 +14371,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-19T01:16:08.074Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 180 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-19T01:16:08.074Z",
+    "lastRun": "2026-12-19T03:54:50.978Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 180 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-19T03:54:50.978Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
