@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:50:21.906Z",
+  "updated": "2026-12-19T13:00:16.651Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2617,7 +2617,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 104,
+        "stars": 105,
         "forks": 14,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -2837,7 +2837,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 61,
+        "stars": 62,
         "forks": 5,
         "openIssues": 3,
         "createdAt": "2026-11-21T16:49:38Z",
@@ -3930,8 +3930,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 206,
-        "pushedAt": "2026-12-19T09:42:38Z"
+        "stars": 207,
+        "pushedAt": "2026-12-19T10:02:47Z"
       }
     },
     {
@@ -13731,6 +13731,27 @@
       "pushedAt": "2026-12-19T03:38:17Z"
     },
     {
+      "repo": "Reviewsgt/gta6-ps5-pc-converter",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T12:13:01Z"
+    },
+    {
+      "repo": "Dgiego38/gta6-ios-port",
+      "reason": "thin (substance 22)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T12:19:08Z"
+    },
+    {
+      "repo": "truezardfadilah/gta6-kyty-ps5-port",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T12:03:52Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14413,12 +14434,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-19T09:50:21.906Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 180 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-19T09:50:21.906Z",
+    "lastRun": "2026-12-19T13:00:16.651Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 181 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-19T13:00:16.651Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Fans used AI coding tools to get a leaked GTA VI build running on PC",
+      "outlet": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVGakxuUDdtUFpPcjdHMUVzWEE1WnhQcElleU9LU0lPQWN6MWYtTzdnVGNHd0RCQ3FxU3RBdUZUN1ktbVNsS09vckFYaUxoVUluaEZPNkU3Q0RLOUFHRUJKQnJfZWprakhudlpVMWZiQ3J0X1I0dk9oYUhQZVQ3YjEtUnplUnptc3VFSjhIbFlSMnc?oc=5",
+      "date": "2026-12-19T11:11:16.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands",
       "outlet": "Notebookcheck",
@@ -14448,9 +14476,9 @@
       "via": "Google News"
     },
     {
-      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Grand Theft Auto: Vice City Stories",
-      "outlet": "GamesRadar+",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQXFmbkw2bXNsWE9qMzloYTR4bXhnMHdteXVjU2lMMXJEcFlPMWc0SmxZSHI3dHhfUDE4LWp5cGNwWHY4Y3dmaF82TWlveFJrUk9NazdNYW41ZmpCaVdvQWhrS0ZvWWI5emFoUm16TGJqTEdsNlgya2dYNE1vWW4zS19CZm9fTEJTVGgyRHhPZENrMHBxVXR1Qlc1UVdnM0JmN3dsVTQ3N05keExuR2N0Vm5jOW5wMDJOUUtwckVOSVZYOF9yZW95WXdrZXRQZjJ2RUZqSlpkeklEczhRX05jNWxHajJtLVpiQ2dRNEVzTVUzc0d4ZzRF?oc=5",
+      "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+      "outlet": "Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbF83djlVMjlOdl8tXzBkWWN4RHZ4VmU1ckRtU3ozT3lxVFZJX2tYYWQ1S29WX2pFY1FfbG9LcnRfNWp4OXVGc3J0NzNfU1JxdzBOWGpkdzd0UTd6XzRXT2pucU5vZDBCSDdydFEyWDJsVTloVnlnbEZqdnVKQVlGZUVmMkw?oc=5",
       "date": "2026-12-18T21:17:19.000Z",
       "via": "Google News"
     },
@@ -14620,13 +14648,6 @@
       "outlet": "NoobFeed",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWRPTk1adlRHbW1FS0dhWWJIcFNsNElfYnRiTUhFVWZlclVlZ2ZKOHp2bWE0el9qSHExSkgyNG9BRFltcjF3aU9leWdXUUFSQzZDQ1RvWHRPb244V01rcHNxLU5fSHBzZkpzaWNuUXZLbmFFZkN3TkZCSGhQZ0ZLWGtXWQ?oc=5",
       "date": "2026-12-17T17:04:28.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060",
-      "outlet": "VideoCardz.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXlWWGZQYlBWeWRQcXU1bnBLM2JPNGlqY1lMT1JPS09uWG1wVjl1bmFCbEZsUF9GdlJNNkVpT0VfUVM4a0FMdWwyOV9obFBPZkRXMjBobklfdEVMS0V0UW90LWhyVFJQYkx4NkViTUhaakxKWkp0a0tuTFU2UDNoZW1fZ0cwc1FxNWZLMUlLUzJhLXBFWTNv?oc=5",
-      "date": "2026-12-17T16:32:36.000Z",
       "via": "Google News"
     }
   ],
