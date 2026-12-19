@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:05:43.841Z",
+  "updated": "2026-12-19T09:50:21.906Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,15 +2676,15 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-19T00:52:39Z",
-        "commits7d": 13,
+        "pushedAt": "2026-12-19T09:37:10Z",
+        "commits7d": 14,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "1fdcc7ae0212f310101765d304283dff0e7932f603b242ed7e8e5c9ce0f8644b",
+      "readmeSha": "742d9b084bfad41ec309a8fe587db6cb9da1311a0fc32ea2d992f14d42a29b9f",
       "claims": [
         {
           "milestone": "playable",
@@ -3165,7 +3165,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
         "pushedAt": "2026-12-12T08:46:40Z",
-        "commits7d": 16,
+        "commits7d": 0,
         "archived": false,
         "missing": false
       },
@@ -3930,8 +3930,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 205,
-        "pushedAt": "2026-12-19T03:41:44Z"
+        "stars": 206,
+        "pushedAt": "2026-12-19T09:42:38Z"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1260,
+        "stars": 1262,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -4310,7 +4310,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 54,
+      "stars": 55,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -13689,6 +13689,48 @@
       "pushedAt": "2026-12-19T03:42:39Z"
     },
     {
+      "repo": "skoza5991/spark",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:27:30Z"
+    },
+    {
+      "repo": "shenfanfan212/LARP-Xbox-Trigger",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:22:26Z"
+    },
+    {
+      "repo": "littlescray/GTA-6-PC-RELEASE-PORT-2026",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T09:27:08Z"
+    },
+    {
+      "repo": "truezardfadilah/GTA6-PC-PORT",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T08:58:41Z"
+    },
+    {
+      "repo": "Villain-GH/Villain-Wear",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T04:17:51Z"
+    },
+    {
+      "repo": "KG2G/ghostsquad-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-19",
+      "pushedAt": "2026-12-19T03:38:17Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14371,9 +14413,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-19T07:05:43.841Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 181 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-19T07:05:43.841Z",
+    "lastRun": "2026-12-19T09:50:21.906Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 180 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-19T09:50:21.906Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
