@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T01:14:11.413Z",
+  "updated": "2026-12-20T03:54:52.897Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1810,
+        "stars": 1808,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -2585,7 +2585,7 @@
     {
       "id": "gtavi-recomp",
       "name": "GTAVI-Recomp",
-      "repo": "JamesCicada/GTAVI-Recomp",
+      "repo": "JamesCicada/Cal",
       "branch": "main",
       "tier": "watchlist",
       "approach": "Relinker (PS5 route)",
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1269,
+        "stars": 1270,
         "pushedAt": "2026-12-19T17:47:39Z"
       }
     },
@@ -4235,7 +4235,7 @@
       "name": "betterxen",
       "description": "Experimental tooling for Xbox Series X|S compatibility research on Apple Silicon, using CrossOver, Rosetta 2, and Mullion; includes Windows shims, shader translation, and diagnostics.",
       "language": "C++",
-      "stars": 12,
+      "stars": 13,
       "createdAt": "2026-11-25T02:39:10Z",
       "pushedAt": "2026-12-07T15:05:38Z",
       "defaultBranch": "main",
@@ -13808,18 +13808,39 @@
       "pushedAt": "2026-12-18T07:35:50Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-20",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "partydeck/partydeck",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-20",
       "pushedAt": "2026-12-19T01:30:22Z"
+    },
+    {
+      "repo": "davidptrssvea/Table-Tennis-Rockstar-PC",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-11-16T17:57:42Z"
+    },
+    {
+      "repo": "ThisIsAkill/Table-Tennis-Linux",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-11-19T01:03:21Z"
+    },
+    {
+      "repo": "Mabec-games/Table-Tennis-Rockstar-Linux",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-11-13T12:33:46Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -13846,7 +13867,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 57)."
+      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 55)."
     },
     {
       "date": "2026-12-20",
@@ -14051,17 +14072,17 @@
     {
       "date": "2026-12-20",
       "kind": "new",
+      "text": "Scout spotted kyzarlua/belvedere (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
       "date": "2026-12-20",
       "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "new",
-      "text": "Scout spotted kyzarlua/belvedere (possible effort, substance 90)."
     },
     {
       "date": "2026-12-20",
@@ -14091,7 +14112,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted atrawgn/FEFP (possible effort, substance 88)."
+      "text": "Scout spotted atrawgn/FEFP (possible effort, substance 83)."
     },
     {
       "date": "2026-12-20",
@@ -14106,7 +14127,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 39)."
+      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 38)."
     },
     {
       "date": "2026-12-20",
@@ -14176,7 +14197,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 59)."
+      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 58)."
     },
     {
       "date": "2026-12-20",
@@ -14505,9 +14526,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-20T01:14:11.413Z",
+    "lastRun": "2026-12-20T03:54:52.897Z",
     "lastSummary": "17 refreshed, 0 READMEs changed, 181 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-20T01:14:11.413Z",
+    "lastDmcaCheck": "2026-12-20T03:54:52.897Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -14565,6 +14586,13 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
       "date": "2026-12-19T12:17:58.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Gameplay Leaks: Cyberleek Steals Hypercar & Taunts Critics",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUt2UndUQkdKc29hd0h3dWg5U2lXZ1dyaGNpd2ZYQWQwUHo0akRic0tpaGtOWVF6Y2tGUEtYVzNwNVV5bjQwWDhORlhaLXZnWW1UTjdFLTNEU3YwN2lreFlOdEwtTGRGc0VUTTlKdkV5UVpORGxmQzRIQ3B2SzVsOFQ3R2JXcVpiT2U5RF9ZbWk?oc=5",
+      "date": "2026-12-19T11:43:12.000Z",
       "via": "Google News"
     },
     {
@@ -14712,13 +14740,6 @@
       "outlet": "EGW.News",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEE5UjVoaUdvTDNzMUx5NHlBa0RzV1pWaTEyQkJ6b1FWdXV0YnljWlFkTmE1THR6WnlEd0cyaHl4MFpBQ3NzSFVzYUROa2t4QXVDNExvOVh2NGt2R1BsSjBhd3VFd05VLW5nUko2M05oUGdleWxZQmIzR3lyVHhCbnJaZjhKR2FkLWlpQm1VemEtYWZDdkVxeTl4MA?oc=5",
       "date": "2026-12-18T08:42:38.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Fake GTA 6 PC port gives attackers access to your computer",
-      "outlet": "space4games",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DSTNRejdWSWR2Y0pPb3FGYjhLaTNZbF9DRGV4Q2FvRDlXTTRRLXJFLS1jeGF3Q0JXYVlibDVWRlFJUGxwWk9HQVJmRmZ2Q2ROSTcxSzlJN3A0bmRTVm9Ld2FCZFJvd2FEYTBwWnVZYlk2cXBjN2U3VG53?oc=5",
-      "date": "2026-12-18T07:18:10.000Z",
       "via": "Google News"
     }
   ],
