@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:54:52.897Z",
+  "updated": "2026-12-20T07:10:35.425Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,22 +2676,22 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-19T23:59:11Z",
-        "commits7d": 16,
+        "pushedAt": "2026-12-20T05:36:44Z",
+        "commits7d": 17,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "742d9b084bfad41ec309a8fe587db6cb9da1311a0fc32ea2d992f14d42a29b9f",
+      "readmeSha": "f335185121748276a8f325d57f80a5673432e4e8775e78694304dabd6f1c51d7",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-19"
+      "readmeChangedAt": "2026-12-20"
     },
     {
       "id": "scarab",
@@ -3931,7 +3931,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 208,
-        "pushedAt": "2026-12-19T22:26:25Z"
+        "pushedAt": "2026-12-20T05:45:04Z"
       }
     },
     {
@@ -13836,6 +13836,27 @@
       "pushedAt": "2026-11-13T12:33:46Z"
     },
     {
+      "repo": "therealencryptedstudios/scorpion-youtube-phone",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-12-11T01:24:40Z"
+    },
+    {
+      "repo": "therealencryptedstudios/project-scorpion-radio-stations",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-12-10T22:25:22Z"
+    },
+    {
+      "repo": "jonknibbs/COMplete",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-20",
+      "pushedAt": "2026-12-19T22:14:55Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13952,7 +13973,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 64)."
+      "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 63)."
     },
     {
       "date": "2026-12-20",
@@ -14027,7 +14048,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 72)."
+      "text": "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 68)."
     },
     {
       "date": "2026-12-20",
@@ -14112,7 +14133,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted atrawgn/FEFP (possible effort, substance 83)."
+      "text": "Scout spotted atrawgn/FEFP (possible effort, substance 79)."
     },
     {
       "date": "2026-12-20",
@@ -14127,7 +14148,7 @@
     {
       "date": "2026-12-20",
       "kind": "new",
-      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 38)."
+      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 36)."
     },
     {
       "date": "2026-12-20",
@@ -14526,12 +14547,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-20T03:54:52.897Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 181 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-20T03:54:52.897Z",
+    "lastRun": "2026-12-20T07:10:35.425Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 181 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-20T07:10:35.425Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 PC Port Crackdown Escalates As Take-Two Sends Cease-And-Desist Letters And Experts Warn Of Malware",
+      "outlet": "International Business Times Australia",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RbW9WRjdqVU1LNHNBQS1NRU14eHQ3ODlGb1ljLTl4X2MzcTZLZktTTmg2YVZyOU5lRE1yanY2aGliYWRNLWJXOWl4emtOLVI1QVNMYzYyNHA4U0cxVXVJc0VkSjlYUXlWYXp0NU9xR2VXUnp5OXJMaGR4SDVMOVU?oc=5",
+      "date": "2026-12-20T04:49:19.000Z",
+      "via": "Google News"
+    },
     {
       "title": "I played the unofficial GTA 6 port across multiple VRAM configurations; here's what you need to run it",
       "outlet": "MakeUseOf",
@@ -14733,13 +14761,6 @@
       "outlet": "Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUVQMDVYb1ZIbnhrYTlteEZCSGlFVVctQjlkNlRCZXB5V1pDNDd6RG5maXZVN0I0RDY1bVNzYk5mQV82eVhrbnhtZVdBZC1XWUotTS1sRFk5aUlTLUIxdV96M3FCcjdOZXFORDZMVXdaYUtxQ3Z3dndUS0UyVnR5XzgwWVdmTEhHX0dqT1cxa2VWVG0zSW40VlJOb0pWa2FoQXFTSjV5QWRmZzJ4VTJkeWl5LXk4SXM?oc=5",
       "date": "2026-12-18T08:44:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC Could Release February–March 2027 as Sony Plans DualSense for Windows",
-      "outlet": "EGW.News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEE5UjVoaUdvTDNzMUx5NHlBa0RzV1pWaTEyQkJ6b1FWdXV0YnljWlFkTmE1THR6WnlEd0cyaHl4MFpBQ3NzSFVzYUROa2t4QXVDNExvOVh2NGt2R1BsSjBhd3VFd05VLW5nUko2M05oUGdleWxZQmIzR3lyVHhCbnJaZjhKR2FkLWlpQm1VemEtYWZDdkVxeTl4MA?oc=5",
-      "date": "2026-12-18T08:42:38.000Z",
       "via": "Google News"
     }
   ],
