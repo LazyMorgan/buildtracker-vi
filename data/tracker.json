@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:00:28.067Z",
+  "updated": "2026-12-22T13:17:31.966Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1897,7 +1897,7 @@
       ],
       "stats": {
         "stars": 1807,
-        "forks": 116,
+        "forks": 115,
         "openIssues": 55,
         "createdAt": "2026-11-21T08:08:39Z",
         "pushedAt": "2026-11-25T13:47:56Z",
@@ -2621,7 +2621,7 @@
         "forks": 14,
         "openIssues": 0,
         "createdAt": "2026-11-19T20:32:01Z",
-        "pushedAt": "2026-12-22T04:07:19Z",
+        "pushedAt": "2026-12-22T13:11:53Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1297,
+        "stars": 1302,
         "pushedAt": "2026-12-19T17:47:39Z"
       }
     },
@@ -4742,7 +4742,7 @@
       "language": "HLSL",
       "stars": 63,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-22T03:40:38Z",
+      "pushedAt": "2026-12-22T12:42:10Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -11007,13 +11007,6 @@
       "pushedAt": "2026-12-06T18:43:54Z"
     },
     {
-      "repo": "conongnang/totk-sw2-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-06",
-      "pushedAt": "2026-12-04T12:46:50Z"
-    },
-    {
       "repo": "gitlab.com/DragonDreat/sols-launcher",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14229,13 +14222,6 @@
       "pushedAt": "2026-12-20T18:23:31Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-22",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/Zockernext/leonida-patrol",
       "reason": "thin (substance 0)",
       "auto": true,
@@ -14255,6 +14241,27 @@
       "auto": true,
       "seenAt": "2026-12-22",
       "pushedAt": "2026-12-22T08:18:26.544Z"
+    },
+    {
+      "repo": "conongnang/totk-sw2-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T11:49:03Z"
+    },
+    {
+      "repo": "AdamBoulton/dacia-api",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T10:37:45Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -14272,11 +14279,6 @@
       "date": "2026-12-22",
       "kind": "new",
       "text": "Scout spotted collinbarlage/gta6benchmark (possible effort, substance 35)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
-      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 46)."
     },
     {
       "date": "2026-12-22",
@@ -14366,7 +14368,7 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 73)."
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 72)."
     },
     {
       "date": "2026-12-22",
@@ -14471,11 +14473,6 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted widecoocaa23/Leonida-backup (possible effort, substance 70)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
@@ -14511,6 +14508,11 @@
     {
       "date": "2026-12-22",
       "kind": "new",
+      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 46)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "new",
       "text": "Scout spotted amr0th/ferestre (possible effort, substance 50)."
     },
     {
@@ -14532,6 +14534,11 @@
       "date": "2026-12-22",
       "kind": "new",
       "text": "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "new",
+      "text": "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64)."
     },
     {
       "date": "2026-12-22",
@@ -14956,12 +14963,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-22T10:00:28.067Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 184 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-22T10:00:28.067Z",
+    "lastRun": "2026-12-22T13:17:31.966Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 185 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-22T13:17:31.966Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "The GeForce RTX 5070 delivers 86 FPS in the unofficial PC port of GTA 6 VODKA v0.9.1.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRGlfMWJRS2toMmd6Zi1JaFJGdk1wcUNCU2Z0ZVRhRzFEbVFyekt3TnJQdUxiNmVLY0hwQzVXNkR2Z1VfQUVPX0RrNVR0QlBMQVdwTkg5bnhrMjJBS2d1QUdsZnJlSlpPS3JoSmRheFFOSHBKM0c0MGstVGxTRUhIeXA3bGNkeUs0T2hzWU9Gb3VvYXNSN1loNDJqaXNxVS1zUEs2aGVXZGNLdzFp?oc=5",
+      "date": "2026-12-22T11:59:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 60 FPS: Only 60 of 7,000 PC Combinations Qualify",
+      "outlet": "NoobFeed",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LSlZjODFfX0ZEVWc2MlRKaUh3ejBBT3VhdlkzaklaNnpLSlVJa0RCbHR0Qnl3dmZhbXlOQ0hiNGQtTnVfLVJ0bXJCbUhOX2ZOV0ViR3R0d0VTYkJoQm1NYUFrOGJzZWhQeFJhek9QNA?oc=5",
+      "date": "2026-12-22T10:39:47.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
       "outlet": "Around Prague",
@@ -14974,6 +14995,13 @@
       "outlet": "theloadout.com",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEJOSDM4U1Z4WWN4TXBYcjZ2NTBTM2dDdmdQZS1pNUlXd2RmcFZCQk9JdURiTGxHTjZoeHRQTUdyeDZXTFp6MV9UN0ZfcDk0c0RFd0l3eDNHbmJCTjVjZVhjcC1iZ21QYkVGVFk1MDN6bTY5R1FIZmQ0emV3UmI1SWpyczlINEZhU1lnUg?oc=5",
       "date": "2026-12-22T09:49:18.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 VR: Is There a VR Mode, a VR Mod or a PC Version?",
+      "outlet": "vr.org",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPeGNrUGEyVGc5Sm1wQl82c291Wk1zaFhkcW1xQjEzRWM5anVpRW9PbXRoTWNVRU04ZnJZ?oc=5",
+      "date": "2026-12-22T09:18:45.000Z",
       "via": "Google News"
     },
     {
@@ -15040,6 +15068,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 is now on a pregnancy test before PC, but there’s a catch",
+      "outlet": "Softonic",
+      "link": "https://en.softonic.com/articles/gta-6-is-now-on-a-pregnancy-test-before-pc-but-theres-a-catch",
+      "date": "2026-12-22T02:20:00.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "GTA 6 Dataminer Challenges Online Mode Leak Claims",
       "outlet": "Limapagi",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Lci1qZ2VNcE81RmV6ZG1hYTBIaHZTVk9GdWl1Q0N5M1o3cEZmWnBndFp2eHVLWXlQdU90dzBNQzIzS2NPTFBrcllFanUwdzVZQ2JKQjZfWl9FM1cxZm9uRWNFRmQwQnBNZ3N1Vnhleko?oc=5",
@@ -15073,6 +15108,13 @@
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IOE1FTm52Z0paQzB6Q2taaUtZUDlIczF2amFyamZoeDRFS2gxeUstT3BIalNqMlFUZU5PM0NScm00bGZEeEo4VThQcXJuR191Tm9saXNxZjdxc0prSk82Sg?oc=5",
       "date": "2026-12-21T21:52:28.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "[UPDATE] Xbox Servers Down: GTA 6 Players and Cloud Gaming Users Hit by Reported Outage",
+      "outlet": "Beebom",
+      "link": "https://beebom.com/xbox-server-outage-december-22-gta-6-cloud-users-impacted/",
+      "date": "2026-12-21T21:39:00.000Z",
+      "via": "Bing News"
     },
     {
       "title": "Take-Two is now sending GTA 6 PC port devs legal letters",
@@ -15126,7 +15168,7 @@
     {
       "title": "That big GTA 6 online leak is fake, says trusted dataminer",
       "outlet": "Clownfish TV on MSN",
-      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/that-big-gta-6-online-leak-is-fake-says-trusted-dataminer/ar-AA2k5iQ0",
+      "link": "https://www.msn.com/en-us/news/other/that-big-gta-6-online-leak-is-fake-says-trusted-dataminer/ar-AA2k5iQ0",
       "date": "2026-12-21T17:45:29.000Z",
       "via": "Bing News"
     },
@@ -15135,41 +15177,6 @@
       "outlet": "ComicBook.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmNmQzVmOXdValhVTjFDVmhSeEI2NUVOZHphVzdrU20xZjdCV0hzQzZNZWhKcTY5bGMzbFZ3U3V5RnUweHlFZjNsSjlYOW01bDUtZ3IzWDNRc3pZMGt2MEhQei1QckNoSG52NjVZeVBoQURrNm9Vb28xT3RaZ3VLdkZueXBZbnR2VE15ZlJkNnZxUlFQc1E?oc=5",
       "date": "2026-12-21T16:59:07.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Reddit users condemned the explicit body mod for Lucia in the PC version of GTA 6 Vodka.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSWM4dzVOVU83dDRKRV9DS19zRUFuUXhsQ25jcGI3bzdrMTlZN0JzOGhhSVUtY2V4YzRxdXlHNnhxMi1BMXprSVhoS0VBM1Rfa3dHWThtdzRjVjQ4b3BVMG5BeXJ6dnFyaERIeFpIQm1JZTFkOWRPcWJpdUs1SERaM09fSUpOb0dFVXZSRW1tYzFKWE5UeWxXRkNIM3g1OU1heGJzS29DcGFDdHlKa20tMlVlb0s3WEZVbVF6ZVNZamMzTG0tcmJkTjVXWE5OZVRnbFRLZDQ0ZWZsSHctdzNvVjRlUHFYT00weTRGTTVCZmM3YnNfdkJMTEh2aHVwUHR5by16RXotdU1NZGl2M2pMeDVlU2dSZw?oc=5",
-      "date": "2026-12-21T16:47:03.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 on PC: Everything We Know So Far",
-      "outlet": "PlayDayOne",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96VlhBbWtxYko2R3VmMnY0MzBqN1JmWnFxbG41OFM1V2p0RF8wVEd3QlRhbXk3Uk1fZk1CTGN4WWhpb3lJSDBEV1lBVWp4Uk4zU2c?oc=5",
-      "date": "2026-12-21T16:28:09.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "When Is GTA 6 Coming Out on PC? Everything We Know So Far",
-      "outlet": "PlayDayOne",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kZjlwTjhNSnFfR1dRZ05QLUJPd2hSZGtfMFBMd0FfdzVveU51ejVKNUhoVjNZUlNTNm5KaGlDOE01UllUckgtS2JBd3FjRXdpeTNrNlBSczIxQ0lfdUloemxxTQ?oc=5",
-      "date": "2026-12-21T16:27:51.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "A massive GTA 6 Online leak turned out to be false.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUW95blo0Nk5xS1A4WERoUWtHZnZ4R2RHRlBOYjZvSEJVcUxnUHFTazRuUTlGWEp3UU10WkdiU0REYmQ0RXhONHF4UGVzWGlJVWFtVVFHOGlaTThkb0pFREFNVnR3eXVTOFBIQmRVSmdIanZ5a0pqNVdTNXpJMWVwYTMxZlFuMDRtamFwMGhWOXJJLTQ?oc=5",
-      "date": "2026-12-21T16:07:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Rockstar Games Insider Tex2 Debunks Recent GTA 6 Online Leak",
-      "outlet": "Power Up Gaming",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzSHNESTJTNnpRRDRMVVZHSWhBMGxQYkhoN1piZHhLVTFkNS0tLWtOQVp6ejN0QVI2R0RFc3NkblkybXdDaG1EUGxtU1VrWkJxMkVHclVhcnlhdVRoSjhLSG1vUDExU0I4OWNUa0QzY1ZfMWFZYnRLUFlB?oc=5",
-      "date": "2026-12-21T15:42:52.000Z",
       "via": "Google News"
     }
   ],
