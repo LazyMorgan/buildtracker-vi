@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:22:43.130Z",
+  "updated": "2026-12-22T04:02:12.771Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2621,7 +2621,7 @@
         "forks": 14,
         "openIssues": 0,
         "createdAt": "2026-11-19T20:32:01Z",
-        "pushedAt": "2026-12-21T21:36:15Z",
+        "pushedAt": "2026-12-22T03:58:22Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -2676,7 +2676,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-21T21:16:32Z",
+        "pushedAt": "2026-12-22T02:51:10Z",
         "commits7d": 21,
         "archived": false,
         "missing": false,
@@ -2684,14 +2684,14 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "b25f02e87a7f61563f5882b4ff01c8412c60746a5980db4d4feeb87c518a15e2",
+      "readmeSha": "0b64cabbaadaf823ac3ef5014600ce88769d5537bbdd24f0d8b698c75cf955d8",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-21"
+      "readmeChangedAt": "2026-12-22"
     },
     {
       "id": "scarab",
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1292,
+        "stars": 1294,
         "pushedAt": "2026-12-19T17:47:39Z"
       }
     },
@@ -4613,7 +4613,7 @@
     {
       "repo": "0v3rr/Tequesta",
       "name": "Tequesta",
-      "description": "Rust-based HLE compatibility layer and D3D12.X → D3D12 translation runtime for running Xbox Series x86-64 GTA VI natively on Windows, tuned for NVIDIA RTX hardware. Does not include any game file.",
+      "description": "[NO LONGER UPDATED] Rust-based HLE compatibility layer and D3D12.X → D3D12 translation runtime for running Xbox Series x86-64 GTA VI natively on Windows, tuned for NVIDIA RTX hardware. Does not include any game file.",
       "language": "Rust",
       "stars": 23,
       "createdAt": "2026-11-26T23:47:22Z",
@@ -4742,7 +4742,7 @@
       "language": "HLSL",
       "stars": 63,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-21T07:42:16Z",
+      "pushedAt": "2026-12-22T03:40:38Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -14173,13 +14173,6 @@
       "pushedAt": "2026-12-21T22:38:35Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-22",
-      "pushedAt": "2026-12-06T23:10:27Z"
-    },
-    {
       "repo": "gitlab.com/FermataRest/gtav-sourcecode-build-guide",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14192,6 +14185,27 @@
       "auto": true,
       "seenAt": "2026-12-22",
       "pushedAt": "2026-12-21T23:00:03.656Z"
+    },
+    {
+      "repo": "artzox/BFI-Presenter",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T00:11:01Z"
+    },
+    {
+      "repo": "mausimus/ShaderBeam",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-15T04:44:14Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-06T23:10:27Z"
     }
   ],
   "changes": [
@@ -14203,7 +14217,7 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted collinbarlage/gta6benchmark (possible effort, substance 37)."
+      "text": "Scout spotted collinbarlage/gta6benchmark (possible effort, substance 35)."
     },
     {
       "date": "2026-12-22",
@@ -14893,12 +14907,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-22T01:22:43.130Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 183 new candidates, 1 flagged.",
-    "lastDmcaCheck": "2026-12-22T01:22:43.130Z",
+    "lastRun": "2026-12-22T04:02:12.771Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 185 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-22T04:02:12.771Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Online leak with crossplay and Gold Bars is false, Tex2 says",
+      "outlet": "Mix Vale",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFd1SFRSUjhTbnpqbGhZR3RsR3FsU1lGaTZvb3BTNW5aVmR0OVJxWE5RWFJmSEVuU3N4YlN0Tl9aMXl4LXVDTTktaTROak5UMkpRNTNVVEFqZGRXMGFJNWdKVzF4VXdNQ2NCSWt0Rk10SkZyTU9kb2lQTUtNNm1rWEwzNTBMM1dqWGR6RzJGcElBWDlEdXJaTW9uZWVpTmhJWDE5Y1VoYw?oc=5",
+      "date": "2026-12-22T02:56:29.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Dataminer Challenges Online Mode Leak Claims",
       "outlet": "Limapagi",
@@ -14911,6 +14932,13 @@
       "outlet": "BeritaJejaring.co.id",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5INURFNmNSOXRZMkRWTlVxdTExcmZ6UzNma2RpMEgyUE5UNWd5aGxpNDJYZ3ZCcG94Sm1uWTBHNUVRaDBmNlBQRUxPbzcxZ2l4TS1wZlJrRi1LRkdGbkJGa2puVDdzaGNEUXIzaVlINk4?oc=5",
       "date": "2026-12-21T23:51:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two Sends Cease-and-Desist Notices to GTA 6 PC Port Developers",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDhudFZDS19SM29oUl85ZHlLLVBmWHRmU1U2dWJ0SXE4UjU1RWZrWTQ3eUlSNWN4NGFJUW9iY05OME01QlRwTS1qVWNvN3pGU0RwZEpiZWZnQmdXMldVNWk5djhTMV96SUd6SEE3SC1DUDhHa2dYWkkxTXc3VmtkaW4tRXF2TC1XMEpvYlFKTWc0QmpBM2xmZg?oc=5",
+      "date": "2026-12-21T23:45:05.000Z",
       "via": "Google News"
     },
     {
@@ -14956,6 +14984,13 @@
       "via": "Google News"
     },
     {
+      "title": "Unofficial PengVIn port bypassed builds for Windows Grand Theft Auto VI stability on AMD graphics cards",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSnJYWnJ4eVlPWUNnVmltbS05WHMya0QwazJHdW9rRldtLVl6VFdWVlpZQldpSnJ3VXlPU3hWZW5qdlN6ZDRZeFlnWGwwd0I1RmZ5VjFFR3F0TzJ5WTBuZmpGV2J1NlV6WEhCMk1Cc0pralA3WnVxNk0xaXpnZWZ1c0w5V0ZNWDhoWEZKdllyeldXZ0J3Nk9QdjBVNDYyYzVvTE9qY1I0enRZR21UdV9VUzliNzlIZWFZNUo4TGJ1dlJCNi1rWTJmRmNzTV9Nd3NfZjItdndKMHZNdw?oc=5",
+      "date": "2026-12-21T18:07:00.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
       "outlet": "Dexerto",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXA0VDhQTnRjVjVKTXZzLTBFd05HVFNLcVN0NU94dFFqdWdQYmctV21kU3ZGVk1oTDRwYXJVOURhWjc4VmthQjBKZ0F5Y2xQUF9JdWgyNm1hOVhMYkNtOGQxUnZfNWVJM3FtZ1BLWEdIM3dkTXY0bkhYb1lJa0tYaFJ1WFFzX3JsblZFeHk4V19RWXNHVHpyQnQtTFZ1Mmt4MlY3TUVKSmFnQkVnODZLMGFOcw?oc=5",
@@ -14963,11 +14998,11 @@
       "via": "Google News"
     },
     {
-      "title": "Take-Two Sends Cease-and-Desist Notices to GTA 6 PC Port Developers",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDhudFZDS19SM29oUl85ZHlLLVBmWHRmU1U2dWJ0SXE4UjU1RWZrWTQ3eUlSNWN4NGFJUW9iY05OME01QlRwTS1qVWNvN3pGU0RwZEpiZWZnQmdXMldVNWk5djhTMV96SUd6SEE3SC1DUDhHa2dYWkkxTXc3VmtkaW4tRXF2TC1XMEpvYlFKTWc0QmpBM2xmZg?oc=5",
-      "date": "2026-12-21T17:45:04.000Z",
-      "via": "Google News"
+      "title": "That big GTA 6 online leak is fake, says trusted dataminer",
+      "outlet": "Clownfish TV on MSN",
+      "link": "https://www.msn.com/en-us/gaming/gaming-platforms/that-big-gta-6-online-leak-is-fake-says-trusted-dataminer/ar-AA2k5iQ0",
+      "date": "2026-12-21T17:45:29.000Z",
+      "via": "Bing News"
     },
     {
       "title": "Rockstar Games Insider Comments on New GTA 6 Online Leak",
@@ -15033,6 +15068,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 on PC may be coming sooner than we thought",
+      "outlet": "Linus Tech Tips on MSN",
+      "link": "https://www.msn.com/en-us/gaming/pc-games/gta-6-on-pc-may-be-coming-sooner-than-we-thought/vi-AA2k4ouo",
+      "date": "2026-12-21T14:33:49.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "GTA 6 Online Leak Debunked as Dataminer Tex2 Finds No Shark Cards or Gold Bars",
       "outlet": "TalkEsport",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xSGdxdVVGTFV0c2FyMkNQdVYtdjhYOEdxRER1YXVsY1RKRXRPTVhRaU5rRG03dE54eEo2UVJUTjJ2b0tsWnpVd21nZDRFMXRndGV5V3ZQTkJkZmlWMXVPWmVJOTZNTDZIdWV0ZW9DNE95TEE?oc=5",
@@ -15079,34 +15121,6 @@
       "outlet": "GAMINGbible",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVRmS3lGb0VORFJ2dENsQ2htb2ZNSXZDLTJUOHBmN2UyRjk1RkFRTWJMR3Eycld2SGZwWTF3VzE2M0lLSXRSTVh1alYzN3IwY25rb3NEZXdONnBOb2l4RzBtV0RTVkRlckppSlIwVUFWSU5MU04xclNHZHlURGlkQkhUU2c3UHVEbHluWi1rY0ROZ3ZuVWV1Z2prRDNLdUxT?oc=5",
       "date": "2026-12-21T12:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA Project Eagle is perfect for those waiting for GTA 6's PC port - it's free and twice the size",
-      "outlet": "GAMINGbible",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVRmS3lGb0VORFJ2dENsQ2htb2ZNSXZDLTJUOHBmN2UyRjk1RkFRTWJMR3Eycld2SGZwWTF3VzE2M0lLSXRSTVh1alYzN3IwY25rb3NEZXdONnBOb2l4RzBtV0RTVkRlckppSlIwVUFWSU5MU04xclNHZHlURGlkQkhUU2c3UHVEbHluWi1rY0ROZ3ZuVWV1Z2prRDNLdUxT?oc=5",
-      "date": "2026-12-21T12:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 snow weather is already being shown off in unofficial PC ports using datamined assets",
-      "outlet": "PC Guide",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM09zbmFGQUF2dDNqZm9wZ1pnNnpUeHUzWURJbG00RDY1ZC05bFVTYVoxR3JMaVBCSnZKTHFjVU53R1k4Nll2VURpSGxoNWlmdGxfdHMxMHFBMS1iVE9FWW5JbzZJaHhoRHRMWW43NS0yYTRpaFBKZHl6SW1hMjZLTFlfbkxrQ1o1dlpYRGhJUUlBX0Znb3g1NnllRWZCMU9UV1lSR0p4RTl4bUNZb3ZUTjktQ01GSlBFYl91YzRn?oc=5",
-      "date": "2026-12-21T11:57:37.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Gaming media has increased its focus on the release of Grand Theft Auto VI on PC.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWhRYTBhRXR1RnJFU0tESC10YmRqdlhsR2tCQUMtLWk4dnJMNV91UjNMQ2F2UXhVOVhtQXZheEh6VzBNMDRxY3I1LXBwYm9IUVpIaHFHSjBCeUdyYkZ3UlJ6cjFvQll0LUJxLW9MeHE4dWtobDR6MWNuZjNrODVxbC11VDNnWHVBZU9rdEFCcmVYRVlZRTdua1JGTEhqUQ?oc=5",
-      "date": "2026-12-21T11:53:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters",
-      "outlet": "DSOGaming",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnhtX2J5Mmp3cVduaDA1SXItbXBsdXpKYWdzeFROOVRVVmV2aWZQUlNkTWFBdnVzSW9FcVktY3Flc2NmcmhqYUJIcnpKYVBnd1h4Y0VydEtHd0dhRFFBZ0ppOTRhTWU5U2RNYmQ4UFBadlljcWsxNXplYUN5ZW0wY0VEMm9DOWhsa251WGE3LU82b2ZFalZhTUxNcVdNWDNpME9XSTMxZkZpYWVpMUE?oc=5",
-      "date": "2026-12-21T11:48:10.000Z",
       "via": "Google News"
     }
   ],
