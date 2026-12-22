@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:17:31.966Z",
+  "updated": "2026-12-22T16:00:16.448Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2621,7 +2621,7 @@
         "forks": 14,
         "openIssues": 0,
         "createdAt": "2026-11-19T20:32:01Z",
-        "pushedAt": "2026-12-22T13:11:53Z",
+        "pushedAt": "2026-12-22T13:50:36Z",
         "commits7d": 100,
         "archived": false,
         "missing": false
@@ -3930,7 +3930,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 210,
+        "stars": 211,
         "pushedAt": "2026-12-20T05:45:04Z"
       }
     },
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1302,
+        "stars": 1305,
         "pushedAt": "2026-12-19T17:47:39Z"
       }
     },
@@ -14257,6 +14257,20 @@
       "pushedAt": "2026-12-22T10:37:45Z"
     },
     {
+      "repo": "dachengzi6661/ViceWave",
+      "reason": "thin (substance 8)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T13:27:06Z"
+    },
+    {
+      "repo": "Senescento/VI-DamageReceivedModifier",
+      "reason": "thin (substance 19)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-20T23:45:59Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14265,6 +14279,11 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-22",
+      "kind": "new",
+      "text": "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 38)."
+    },
     {
       "date": "2026-12-22",
       "kind": "new",
@@ -14368,7 +14387,7 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 72)."
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 71)."
     },
     {
       "date": "2026-12-22",
@@ -14478,6 +14497,11 @@
     {
       "date": "2026-12-22",
       "kind": "new",
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
@@ -14543,7 +14567,7 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 62)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 59)."
     },
     {
       "date": "2026-12-22",
@@ -14609,16 +14633,6 @@
       "date": "2026-12-22",
       "kind": "new",
       "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 68)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
-      "text": "Scout spotted VGLALALA/vodka-rdna (possible effort, substance 74)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 62)."
     },
     {
       "date": "2026-12-22",
@@ -14963,9 +14977,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-22T13:17:31.966Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 185 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-22T13:17:31.966Z",
+    "lastRun": "2026-12-22T16:00:16.448Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 186 new candidates, 0 flagged, 6 errors.",
+    "lastDmcaCheck": "2026-12-22T16:00:16.448Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
