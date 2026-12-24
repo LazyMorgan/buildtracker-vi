@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:02:02.701Z",
+  "updated": "2026-12-24T13:16:36.866Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,7 +2676,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-24T01:50:20Z",
+        "pushedAt": "2026-12-24T10:53:17Z",
         "commits7d": 22,
         "archived": false,
         "missing": false,
@@ -2684,7 +2684,7 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "1273ea755fc7ea002a01a3d2aeacda820024f98636f693fe9b343c297ccf1501",
+      "readmeSha": "107c18035a517a6fb6c49588e7b0e617db635e12360eaba1e4d74250d1751f89",
       "claims": [
         {
           "milestone": "playable",
@@ -3931,7 +3931,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 218,
-        "pushedAt": "2026-12-24T04:33:41Z"
+        "pushedAt": "2026-12-24T12:17:06Z"
       }
     },
     {
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1351,
+        "stars": 1355,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -12718,13 +12718,6 @@
       "pushedAt": "2026-12-17T06:11:27Z"
     },
     {
-      "repo": "AJNXKJ/gta6-vi-swap",
-      "reason": "thin (substance 34)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-17T01:03:34Z"
-    },
-    {
       "repo": "joeplenty/menyoo-dx12",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14605,6 +14598,13 @@
       "pushedAt": "2026-12-23T19:47:08Z"
     },
     {
+      "repo": "AJNXKJ/gta6-vi-swap",
+      "reason": "thin (substance 25)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-24T11:45:07Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14613,16 +14613,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-24",
-      "kind": "new",
-      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 75)."
-    },
     {
       "date": "2026-12-24",
       "kind": "new",
@@ -14726,11 +14716,6 @@
     {
       "date": "2026-12-24",
       "kind": "new",
-      "text": "Scout spotted exefer/vodka-runner (possible effort, substance 69)."
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "new",
       "text": "Scout spotted iaguu/leonida-linux (possible effort, substance 82)."
     },
     {
@@ -14791,7 +14776,7 @@
     {
       "date": "2026-12-24",
       "kind": "new",
-      "text": "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 56)."
+      "text": "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55)."
     },
     {
       "date": "2026-12-24",
@@ -14837,6 +14822,16 @@
       "date": "2026-12-24",
       "kind": "new",
       "text": "Scout spotted ExCorvus/whibwhi-linux (possible effort, substance 68)."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "new",
+      "text": "Scout spotted ExCorvus/whibwhi-own (possible effort, substance 48)."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "new",
+      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
     },
     {
       "date": "2026-12-24",
@@ -14967,6 +14962,11 @@
       "date": "2026-12-24",
       "kind": "new",
       "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "new",
+      "text": "Scout spotted larp-more-better/larp-more-better (possible effort, substance 47)."
     },
     {
       "date": "2026-12-24",
@@ -15327,12 +15327,33 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-24T10:02:02.701Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 175 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-24T10:02:02.701Z",
+    "lastRun": "2026-12-24T13:16:36.866Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 180 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-24T13:16:36.866Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 unofficial PC port VODKA is shutting down just days after a major update",
+      "outlet": "PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWtfcVVDc0RrTDl6SVctUEFhc1pLbjVONzdYMGlYM0JDNXpwbWU5enZMUmhGYjVycjV5U2JFTlY0UnRZa1lLMU1tZklkNTZ2ZEgtMWpmcVF2M1lQRmN3aTUtSnhEcUdlQVczLUh6RHhJSnRxamFQX0Jmb3R4b1hhV1E4MjlqR0lndFhrTk5UUUNSMmJHUUVUYkpBT0JQeWFtelBIX3hCdlhGLWF4?oc=5",
+      "date": "2026-12-24T13:13:15.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "VODKA developer announces shutdown of GTA 6 PC port",
+      "outlet": "mobidevices.com",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ld0VHNHBUY3E3eW1HNVJqbHY2TTFMSjZYREpaM2t3TjNTeHhXTDc5aDEwVFZLNy1XTTlSYWpFMTBOaTl3NTVSOUFRTloyNDhQeW9jM2NvQWRBRlNjR2c?oc=5",
+      "date": "2026-12-24T13:10:47.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC release date update: Why Rockstar could drop its massive port much sooner than expected",
+      "outlet": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcEZDVG5kenVjQnBtdFNsZEZZRjVZZ3A2QVpkOVJnMVdKNHNyV1VSc0VyaXY5ekZZZTdwVHFueFlQVlRraUxydFQ3OEx0d2t6ZEVwLVhmRDFUVl8tSkpodThzOWtrV2U4Ykw2NXFCTW02S0NGSlJxTmI5TnA5REFPMnFGelZxNHkyY3kxdExhNy1ScnNsQ0lSVDlOWG4wWTBRblh0aGlmTnd2OU5VZ3NORm5JZEd1WFczaDVBOEQ1U3BnaDc2cTZfUExRX0Zua1VOakJnV2tNR1M3cVZlM3pJd0g1ejRNNTJoY1ZOZXpVeEpfb2paSW1mc0FEOFRnbEN3ekcwOHlMQdIBjAJBVV95cUxPbndKN0R6T3haakhtN05MVENTbElSZXpTdmg4aFdseDd4LUhxcUlLdTJkUzZ1UHFJX3lzUU9wLUFIbVdyMU5kV3JCb1VtUlRhV3lVenliaTV3eDlxNXhvdFdUNlppZ0RhMXBYNEplRjJNbmhFandHSnNxcXFQWnNMdVRmLXNnc3ZrUklEaFRGUHdzVmtUSVByaldkenFEX3JlelhaSHNFTHN6ZVd2VDVJZU5lelZaakNQZXZsMXdncEFWV3NvS0l0Q3BiLXVsVTBIeTRrbHQ0TE50UDdlWWpHY0l6a2g4NEtlSk9GY0JheWNwZTBlU1RRcUpXQVd5S3o2MlNxd2F6UUpJbVpq?oc=5",
+      "date": "2026-12-24T09:54:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "A modder has added the Scarab walker from Halo to an unofficial PC port of GTA 6.",
       "outlet": "GameGPU",
@@ -15446,6 +15467,13 @@
       "via": "Google News"
     },
     {
+      "title": "Take-Two Interactive stock: DMCA action hits 2,441 GTA VI repos",
+      "outlet": "Ad Hoc News",
+      "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/take-two-interactive-stock-dmca-action-hits-2-441-gta-vi-repos/70699283",
+      "date": "2026-12-23T15:41:00.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "Rockstar Games says GTA 6 leaks were emotionally invasive and difficult to handle",
       "outlet": "Tech Edition",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjRTQjJlTDhlMXNySXhXc19odm9Ka25aYjBwaW9HdkRnQ2pQZ0pVd0Y5WXg1ei1FdXZxbUVWWWNHLWRBd1J5eFN1R1JlXzRFa0s4YnBya21QNmk5cDZ2cDJkREV5bzQyakxwWlNORUtFcU5XTi1zeHl4OGFyUnI0WE50Y1BkMng0bEZlTFVhMExoalVuTExOOXk5M3pndUtHZ0JzQW1YRlg?oc=5",
@@ -15513,34 +15541,6 @@
       "outlet": "eTeknix",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0dSUlZqdFFxdmZpWDc2NjhGOVQ5dk9PZzlYbjFYTDVUcHN2d2tsNUFLa2xBQ3FiTW9aNG94a29iNVpULU5xVjU2Skg0UHFDZnVUVTZkRFBZcVpZS1RZZEVfcmNBaGV6c2Q0V085ZXhwY2VGVldsTWRQMnhZaVB1bmtWMU1LeTVkSnVSM2VQT0hoamFf?oc=5",
       "date": "2026-12-23T09:01:40.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak 13 Reveals Beach Gameplay as Cyberleek Threatens Prologue Spoilers",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFU3VmZVeUFwdmdPc0xzQURCZ2dvc2d5RVYzNE9YdklWTDQyNUJoX2ZKMTZYU2Z0QzJkRTJqTTZMSFFDMlM0WjhDNmhTRjlfbVBVdUNvSzdUekRVY3ZqUkxvbVRuTW1ydTJ5NHlPWVRHUFh2LWdDRm0xb3pmN0QxRF96bHFVSHU4Q05tcVQxemdJYXhuVDY4cTJOYlpwQ1NvY3ZYM0VR?oc=5",
-      "date": "2026-12-23T08:37:37.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Cyberleek Leaks Lucia Customization & GTA 6 NPC Density",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
-      "date": "2026-12-23T08:12:47.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out",
-      "outlet": "DSOGaming",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajYxdWdjQ2lYS2xxeVo0cHhMY256bmptZ1VQZkduQUhjOXhxZVFNdGpjV2hVWkdLcWlVaW1CeEt1WW9Uc0JHWkxNVXRpX3JqWTJPaG5ONVZWbk1xX0Q1Q0F2ZGxYanM0TFFVMlZ0SEx2TjlxN0IyYWZMTGI1MDVwczd0WUNBM1JseWhmaW9UVldyc0NOVmFjS0NlU0RFSHNiYVk1X1hKUQ?oc=5",
-      "date": "2026-12-23T07:10:45.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Rockstar Debunks GTA 6 Online Leak and Explains Game Plans",
-      "outlet": "www.suaralandak.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xYldvNXBtX0l1RnpzN0Z6VTZGem1ycTBkdUl0bThwcHIzVVFKS0tMZ3NTX1p4WlZqVGxMamV1T2luNllUT2dnTTJCMmltSmxjMkpPb0F0aXVjdmttaFBrU3JNbXhLMDVrQ1E?oc=5",
-      "date": "2026-12-23T07:02:05.000Z",
       "via": "Google News"
     }
   ],
