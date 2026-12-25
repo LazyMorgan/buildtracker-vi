@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:59:42.629Z",
+  "updated": "2026-12-25T21:49:05.883Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -14731,6 +14731,27 @@
       "pushedAt": "2026-12-25T16:19:33Z"
     },
     {
+      "repo": "gitlab.com/soyerman84/macrowave-gtag-menu",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-25",
+      "pushedAt": "2026-12-25T18:29:56.789Z"
+    },
+    {
+      "repo": "jasonburns201/whiskey-updates",
+      "reason": "thin (substance 21)",
+      "auto": true,
+      "seenAt": "2026-12-25",
+      "pushedAt": "2026-12-25T21:23:20Z"
+    },
+    {
+      "repo": "vsajjadx/VI",
+      "reason": "thin (substance 30)",
+      "auto": true,
+      "seenAt": "2026-12-25",
+      "pushedAt": "2026-12-25T20:06:21Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14738,11 +14759,11 @@
       "pushedAt": "2026-12-06T23:10:27Z"
     },
     {
-      "repo": "gitlab.com/soyerman84/macrowave-gtag-menu",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "repo": "gitlab.com/probaishok/gta6-wall-phase",
+      "reason": "thin (substance 11)",
       "auto": true,
       "seenAt": "2026-12-25",
-      "pushedAt": "2026-12-25T18:29:56.789Z"
+      "pushedAt": "2026-12-25T21:04:51.796Z"
     }
   ],
   "changes": [
@@ -14764,17 +14785,22 @@
     {
       "date": "2026-12-25",
       "kind": "new",
+      "text": "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 45)."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "new",
+      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "new",
       "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-25",
       "kind": "new",
       "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 79)."
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "new",
-      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
     },
     {
       "date": "2026-12-25",
@@ -14790,11 +14816,6 @@
       "date": "2026-12-25",
       "kind": "new",
       "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "new",
-      "text": "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 36)."
     },
     {
       "date": "2026-12-25",
@@ -14924,7 +14945,7 @@
     {
       "date": "2026-12-25",
       "kind": "new",
-      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 81)."
+      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 78)."
     },
     {
       "date": "2026-12-25",
@@ -15468,12 +15489,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-25T18:59:42.629Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 165 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-25T18:59:42.629Z",
+    "lastRun": "2026-12-25T21:49:05.883Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 164 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-25T21:49:05.883Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSi02cVVLRF94WlZ1dDVVRXRVeHVpODNPY2w3ZW80ZUwwUkRSYWx2aDN0MFVxVGRVN0RpZHgzQUdwTTNFeXBSTmdVZVh4Vk93LWFMZ3B4bEp5bTJNZUlDRUdzVm9lMGxmTjQ5WkZDYWJyZ1ZjUWVFOFdxTDlqcDRHSXRWZEpsZGtmRTRFc2ZKZk1KdVVwT0lfbDNwNnpjVjY3d284R0V3cGR4UlhyV0NCYms2S2R5dXYzYjFqaUdR?oc=5",
+      "date": "2026-12-25T19:31:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "VODKA Creator Ends GTA VI PC Project After Take-Two Notice",
+      "outlet": "GodisaGeek.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3cjVYZUhsUmpGUDd5N3RrRloyTDdqSFRCWmNjRzd6UlB1ZTF2N1R5X01XM3cwdktFMFVJLW9mZHRxc1pJNkRuSkpZUDhnQVFTMUFWZU8wQVNIdnVONWN0RDNNekJCMXJic21QTG5R?oc=5",
+      "date": "2026-12-25T19:30:35.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI Is Already Running on PC! Conclusions After Launching the Game",
       "outlet": "Root-Nation.com",
@@ -15668,20 +15703,6 @@
       "outlet": "space4games",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsYlN3YmpyNWstWFk0N0p3OGlYWUhZU1N5aGRLbkdERXFNS19GZFd1Q08wNlZEcGVwaW1aSzgyREUyYnRfWmRlZUJCVExFWU9sYWgxU3cwY0g5Y1dHeVlHU3FSZk9tdzc2clNjdmdpbWN6UQ?oc=5",
       "date": "2026-12-24T14:40:15.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6's Best Unofficial PC Port Quietly Ends Development",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkYwVS1yN3ZCbFVaUWxOMnpJZ3dFWkFqMHVqVjkyMjRkaVlOa09IT3U4cU5QUFFucGpBOVUwUHBBZjM4UGNXT1FVeGwwdm9QcjlTU3BGWFUtOWxnUVNBM2tJdlhaZnotQ1BoVFFORWdOUTd6QWZsbXYwRWVpeEU3Ml8zRjZSN2ZYT3EyNkxpemY4WjQ?oc=5",
-      "date": "2026-12-24T14:09:34.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two deleted 2441 repositories containing GTA 6 code, but the developer moved the project to its own server.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTA2bDZqT0RqUjF3QnJCVkpxU3ZfaW8zdjRBODV2ZVlkSXRQQ3otclFnb2F1QmhIUFp5YWhJdG5wMXlxUDdoWUd2b3k0Q04xbTJqdkdYcThQMWtoelctdE1HOWdRQTlIQk5DaW0xcjhTeUd6bU9WSWR6Y0EzWkVQakl5YnZMYnc4dVJZMFEyRndPQWp6WGNWQi16VFZ3T0daalBZdWhLVXc5Znp5dnQtbVU3alQwd2RFVDJiMTFqdDZKQlBwcHc?oc=5",
-      "date": "2026-12-24T13:46:28.000Z",
       "via": "Google News"
     }
   ],
