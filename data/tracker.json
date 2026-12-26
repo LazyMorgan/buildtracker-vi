@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:15:22.409Z",
+  "updated": "2026-12-26T09:51:19.180Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2567,7 +2567,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 254,
+        "stars": 255,
         "forks": 17,
         "openIssues": 15,
         "createdAt": "2026-11-20T00:25:27Z",
@@ -2677,7 +2677,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-26T01:43:00Z",
-        "commits7d": 22,
+        "commits7d": 21,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3930,7 +3930,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 226,
+        "stars": 227,
         "pushedAt": "2026-12-26T00:59:56Z"
       }
     },
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1372,
+        "stars": 1374,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -12650,13 +12650,6 @@
       "pushedAt": "2026-12-17T03:43:49Z"
     },
     {
-      "repo": "Whattaxes/Vice-Vault",
-      "reason": "thin (substance 1)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-17T03:52:12Z"
-    },
-    {
       "repo": "xXxStronicxXx/gta6-companion",
       "reason": "no real README",
       "auto": true,
@@ -14857,11 +14850,39 @@
       "pushedAt": "2026-11-05T18:14:09Z"
     },
     {
+      "repo": "zinpod/Fireball-2.0",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T08:47:43Z"
+    },
+    {
+      "repo": "uh616/gta6-interactive-map",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:47:36Z"
+    },
+    {
+      "repo": "Whattaxes/Vice-Vault",
+      "reason": "thin (substance 14)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:04:53Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-26",
       "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/ozkanneren/veyra",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T09:31:52.538Z"
     }
   ],
   "changes": [
@@ -14993,7 +15014,7 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 78)."
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 76)."
     },
     {
       "date": "2026-12-26",
@@ -15083,17 +15104,17 @@
     {
       "date": "2026-12-26",
       "kind": "new",
+      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-26",
       "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "new",
-      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
     },
     {
       "date": "2026-12-26",
@@ -15595,9 +15616,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-26T07:15:22.409Z",
+    "lastRun": "2026-12-26T09:51:19.180Z",
     "lastSummary": "17 refreshed, 0 READMEs changed, 164 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-26T07:15:22.409Z",
+    "lastDmcaCheck": "2026-12-26T09:51:19.180Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -15700,6 +15721,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 Leak Reveals a Long List of Cars Not in the Game",
+      "outlet": "Analytics Insight",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUFVVNlMxYWg1ZEU5SWFrNUpxSERiOXpKb3l5dFdRaE1IczEtNURUQUh4QlExUzBSekE0TWJST2xiMGRrNGtKWURhR0dnSU1BNXBKaGd6X2taN2pmOGtrVk5mNm15SVJrSmZYa2dZSTk0emgxcEhRblFGU0VnSkRWOG9sb3RXMzhEZm4yc1ZnMUgtQWZNQWFz0gGkAUFVX3lxTE81VWNnZE9acy0tcGlCemV0clhUOTRhVXlVZ0tSbmE1UHA1eWlPV3VIRDVkd1I3UE9tNTU3T1lsOGpzSV9GcFFkMmIzYU1QR0c4cDdoUXhhbFh5WTdvdnMwejgzQ2QzdjM3ZUNDVDRhU2xfWkZyd1ZWTnhYLXNvM2JuVzh0NTFpTVg5U1BuMTR6R29nYktrOEJwcXZtZHAwTi1Qd2g0?oc=5",
+      "date": "2026-12-25T13:45:00.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
       "outlet": "International Business Times UK",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE?oc=5",
@@ -15740,13 +15768,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xODAtQ21zcnBPbGtlbzZZS1BxeTZseDQ5UnJPSkVZNlZDcG44SjExbThPOXdWOEYtUVZtUmFETEY3NnlNZGwzOGJKVGJEa01GSG9mbnRYU3VCOTRhVXJ1cmN6d0o2MzlqMHVn?oc=5",
       "date": "2026-12-25T08:29:34.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak Reveals a Long List of Cars Not in the Game",
-      "outlet": "Analytics Insight",
-      "link": "https://www.analyticsinsight.net/news/gta-6-leak-reveals-a-long-list-of-cars-not-in-the-game",
-      "date": "2026-12-25T05:45:00.000Z",
-      "via": "Bing News"
     },
     {
       "title": "GTA 6 Fans Share Intense Clips and Rockstar's Story Insig...",
