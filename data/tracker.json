@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:47:15.955Z",
+  "updated": "2026-12-26T18:57:25.287Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,8 +2676,8 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-26T10:34:06Z",
-        "commits7d": 21,
+        "pushedAt": "2026-12-26T17:50:07Z",
+        "commits7d": 22,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3164,16 +3164,16 @@
         "forks": 2,
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
-        "pushedAt": "2026-12-12T08:46:40Z",
-        "commits7d": 0,
+        "pushedAt": "2026-12-26T17:30:55Z",
+        "commits7d": 1,
         "archived": false,
         "missing": false
       },
       "assessedAt": "2026-11-25",
       "assessedBy": "claude",
       "claims": [],
-      "readmeSha": "eb75bcff2b65a558dc32298f6f70d924bc28b88ab89b8a116fc856dfcc7b683a",
-      "readmeChangedAt": "2026-11-25"
+      "readmeSha": "1161dcce2b0aa914b803395c1d99e0d96395674626f3faa45a71588aee376f0a",
+      "readmeChangedAt": "2026-12-26"
     },
     {
       "id": "xlaunchvi",
@@ -3981,7 +3981,7 @@
       "kind": "Texture tool",
       "desc": "View, export and replace .ttpf textures; Bink video playback.",
       "stats": {
-        "stars": 26,
+        "stars": 27,
         "pushedAt": "2026-11-23T11:06:22Z"
       }
     },
@@ -4002,7 +4002,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1376,
+        "stars": 1379,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -4285,7 +4285,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 60,
+      "stars": 61,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -14906,26 +14906,21 @@
       "pushedAt": "2026-12-26T15:45:06Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-26",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/Andy3153/GTAIV.SHDN.PersonalVehicle",
       "reason": "no real README",
       "auto": true,
       "seenAt": "2026-12-26",
       "pushedAt": "2026-12-26T15:36:55.044Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-26",
-      "kind": "new",
-      "text": "Scout spotted s4mmydev/the-black-chicken (possible effort, substance 59)."
-    },
     {
       "date": "2026-12-26",
       "kind": "new",
@@ -14944,7 +14939,7 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 79)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 78)."
     },
     {
       "date": "2026-12-26",
@@ -14959,12 +14954,12 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 41)."
+      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 35)."
     },
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted Dgiego38/gta6-ios-port (possible effort, substance 48)."
+      "text": "Scout spotted Dgiego38/gta6-ios-port (possible effort, substance 47)."
     },
     {
       "date": "2026-12-26",
@@ -15054,6 +15049,11 @@
     {
       "date": "2026-12-26",
       "kind": "new",
+      "text": "Scout spotted Vorlain/XboxRecomp-AutoToolkits (possible effort, substance 49)."
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "new",
       "text": "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 69)."
     },
     {
@@ -15079,7 +15079,7 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 58)."
+      "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 57)."
     },
     {
       "date": "2026-12-26",
@@ -15214,12 +15214,12 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 60)."
     },
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 58)."
+      "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
     },
     {
       "date": "2026-12-26",
@@ -15651,12 +15651,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-26T15:47:15.955Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 168 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-26T15:47:15.955Z",
+    "lastRun": "2026-12-26T18:57:25.287Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 169 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-26T18:57:25.287Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 LMB 0.9.0 port remains based on Larp and has full path tracing",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlNuNzhSX0JKZmJERUJibGlwcHVidnVOaDlxVnJvdEQtbVBuV041YTVjSDc1N3Z5Z0x5VWxQejdESXU4Qno0eVZVOTU4U3lBZWNZaFR3V0UydUFZVENYclJ5bzgzQUxTM1lFMjFuaWtYYVY0dHR2Uk4wYmJOMVg5SExtdmQxRVExV3pMUi1OSU41OXJoZnctZEdKcmg4U3FUYXZFTXFRUWdjYVdOUG1jSA?oc=5",
+      "date": "2026-12-26T16:48:15.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Nearly Had a Different Endgame Until Rockstar Realised One Major Story Problem",
       "outlet": "www.techtimes.co.uk",
@@ -15688,7 +15695,7 @@
     {
       "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
       "outlet": "Tom's Hardware on MSN",
-      "link": "https://www.msn.com/en-us/news/other/gta-6-pc-mod-slashes-load-times-by-67-from-383-to-125-seconds/ar-AA2kmObh",
+      "link": "https://www.msn.com/en-us/technology/hardware-and-devices/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
       "date": "2026-12-26T03:25:00.000Z",
       "via": "Bing News"
     },
@@ -15705,6 +15712,13 @@
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3lYbHZzbXpkWGdXb21OMHNNSFVhajdOTG5CeS1TQzFpZ3Z2cEkyYTEyMlppS29YMm1OSXZyM2FiZjFIWmlfTXd4YWkwOHV0Xy1fSXBUVk1zNWhwSjIyY0dBS3VwSHotQXc4OHpkdEhBVnRvaE5yWmxwczhGMUx1TGRR?oc=5",
       "date": "2026-12-26T02:15:25.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "YouTuber plays GTA 6 on a pregnancy test before PC release",
+      "outlet": "Dexerto",
+      "link": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
+      "date": "2026-12-26T01:27:00.000Z",
+      "via": "Bing News"
     },
     {
       "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
@@ -15851,20 +15865,6 @@
       "outlet": "OpenCritic",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMW5XWmZldnJ6UVBmbmJtcEFRRkdUOTI5S0FLU000MWVwY2QzLUx4OFNJc1FxWi1JOUxfOXZGallFblRsc04ta2ZTNVNZSUpNWnN2OVhObGJ1UGZjcjdIcVlrVmhWQkI4ZHVqbDQ2VDZlTDBWZUhPTnZoanpXd1A3VFNlWHU1bkst?oc=5",
       "date": "2026-12-24T22:39:34.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two Secures GitHub Takedown of Unofficial GTA VI PC Project VODKA",
-      "outlet": "gadget.qoo10.co.id",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2d2RTJUWl9yYW8zeFg5QTlneGJRU25XTjdOSXVxZk93UFJJU2RlZXY5Qi1mWnV5c0VnNFhkbkxEWGZrZC1XUE5RNVVTSXJyRWNXbkpJTllJQlJjVnB1NDAyVUE2V1Z6ZjBhSHAzR2w3c3d5bFp5dVA3Q0ZMUU1xTTJOWkl1MmdSZ2tHdWpPVTVDZl9PUDJYaXRyVQ?oc=5",
-      "date": "2026-12-24T21:05:32.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take Two Removes GTA VI PC Port VODKA From GitHub",
-      "outlet": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtOU4xaXA4ZTBzWlVzV3F0REJoMHhNaHNyZTd1M1JER3pJcGFiU0tsN00xS2ktLV9NaXJuZGhERDlnbGZ6YThSaE1KVG56amRBOTZoWDlnbkQ3amVaLW4tazlR?oc=5",
-      "date": "2026-12-24T21:04:00.000Z",
       "via": "Google News"
     }
   ],
