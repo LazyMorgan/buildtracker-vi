@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:58:52.207Z",
+  "updated": "2026-12-26T07:15:22.409Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1803,
+        "stars": 1801,
         "forks": 114,
         "openIssues": 55,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3930,7 +3930,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 225,
+        "stars": 226,
         "pushedAt": "2026-12-26T00:59:56Z"
       }
     },
@@ -4124,7 +4124,7 @@
       "kind": "Archive explorer",
       "desc": "OpenIV-style desktop explorer for the RPF9 archives of your own install; views models and catalogs data.",
       "stats": {
-        "stars": 106,
+        "stars": 107,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -12204,13 +12204,6 @@
       "pushedAt": "2026-12-13T16:52:24Z"
     },
     {
-      "repo": "skitzellez/Arcade-GameVault",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-14",
-      "pushedAt": "2026-12-14T01:48:02Z"
-    },
-    {
       "repo": "dexifried/cnf-launcher",
       "reason": "thin (substance 24)",
       "auto": true,
@@ -12536,13 +12529,6 @@
       "auto": true,
       "seenAt": "2026-12-16",
       "pushedAt": "2026-12-16T13:42:48Z"
-    },
-    {
-      "repo": "akkurse/akurse-port",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-16",
-      "pushedAt": "2026-12-16T16:37:22Z"
     },
     {
       "repo": "reinmolly/GTA-6-PC-RELEASE-PORT-2026",
@@ -14836,18 +14822,46 @@
       "pushedAt": "2026-12-26T02:00:29Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-26",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/probaishok/gta6-dragon-ball-kakaroto",
       "reason": "thin (substance 0)",
       "auto": true,
       "seenAt": "2026-12-26",
       "pushedAt": "2026-12-26T03:42:43.922Z"
+    },
+    {
+      "repo": "skitzellez/Arcade-GameVault",
+      "reason": "thin (substance 14)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T05:43:15Z"
+    },
+    {
+      "repo": "akkurse/akurse-port",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T04:01:01Z"
+    },
+    {
+      "repo": "ashtonbphone-cell/saveCal",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-26T04:13:41Z"
+    },
+    {
+      "repo": "ClickingMaster/ssrecomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-11-05T18:14:09Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-26",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
@@ -15014,12 +15028,12 @@
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 84)."
+      "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 83)."
     },
     {
       "date": "2026-12-26",
       "kind": "new",
-      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 88)."
+      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 83)."
     },
     {
       "date": "2026-12-26",
@@ -15581,17 +15595,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-26T03:58:52.207Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 166 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-26T03:58:52.207Z",
+    "lastRun": "2026-12-26T07:15:22.409Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 164 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-26T07:15:22.409Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "An unofficial PC port of GTA 6 turned 6 FPS on a GeForce RTX 5060 8GB into 84 FPS thanks to texture compression.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObVhJWUIxcTd0T2dRcTlZNDBWV2x5bU95ZHJvbzlSN1JYSFEzbTMwU3FYdExVMnZ2cFVRRzlfOFFPWW5xYkJmVVNaeHVMX1lSaDRpQVdTX3UyYmpyUERXb2pkbi11Zmc2UWtIaDRnT2ljUnA3Y2tQVXp1Q1I3QVZONnc3VzQ2LXhyZkhFM0lhd2hndl9QSktlS2NEeHJ3RmJ2YmpxNmk2TnZGd0pJeVZ0RjMwT0xHTUh6VW55djJpVnpfVmFTMnNONU9uRE5DdFpYU1RJ?oc=5",
+      "date": "2026-12-26T05:22:23.000Z",
+      "via": "Google News"
+    },
     {
       "title": "“I wouldn’t give money to Rockstar”: Blogger points out inconsistencies in legal documents shutting down fan GTA VI PC ports",
       "outlet": "iXBT.games",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQlVfRDE0RTlnYmhiUzdXekVBWnVrMl9pY1U1YVJtMjNrbXdSMnpaRFVzT3ZubnZVVzlHQjRmY2Z4blFMam1MVTZEYW5sUFVFeEVOcEhLeWpHZkpMRmUtZGtTTUFWb002TXBUTVBOSzBrWHpYQ0RUNXU1X1BuSEdla19GdjVtWkRPbk5zelV1Sm0wVnAwWmVTdUhLbFVPRFpnSnR5T05NVE9VZHgySUdMa3hZOEN3VFdQMWprYmdxTzQ4WEloTzNMUTRsLTUtcW5kNjQwb1NiMWZ6ekFpX3ZLNzg3Z1JEamJmc1pYMm1fZWpCZkt2LWfSAfsBQVVfeXFMTTRzR1l1czl4Y1hrTG5XSzJia3padUlVWGoyc3IwbnJWRHhBVndIUUY5ckREelMxb1M0MkljUlUtdmg3cklyUzJMTW9CNHBWLU5rVlRWcThJQmFFOFRpM054RkVGRXVVanJMYVVnRGxLZHRjSloxdVFveTZrSzFVMU1RaXR4QXBWZmNnSWdPOG5RUTl4bDJoRklXSUlWTVdsaWpQZEVJcldoSkV5U1hvSXVoRXMzeXVVOXBPQ3VER0ZzczJjOEw2Rmt5cmdtNzB4MDBnQmFHaTdNZ29MSndBX2pYYmpBUVhHYzVaLTN6alZ4WmNqR1VVQk1jcUk?oc=5",
       "date": "2026-12-26T02:47:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "SixM Trademark Filed: What It Means for GTA 6 on PC",
+      "outlet": "destroy all fanboys!",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3lYbHZzbXpkWGdXb21OMHNNSFVhajdOTG5CeS1TQzFpZ3Z2cEkyYTEyMlppS29YMm1OSXZyM2FiZjFIWmlfTXd4YWkwOHV0Xy1fSXBUVk1zNWhwSjIyY0dBS3VwSHotQXc4OHpkdEhBVnRvaE5yWmxwczhGMUx1TGRR?oc=5",
+      "date": "2026-12-26T02:15:25.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
+      "outlet": "Wccftech",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlIzNFE2dFN5bDhOS0xGTmFYQm1OS2xyRl9HYnpkVUM1bjRRU1BqeEV6X2sxb1dSMU1jR2VjWDJDTm43TnJRcFdJUVh1cXM4RUo3OE5KR3JWUzg4eVRUNWZ4WW1wck9kSE85eXNoWXUxaHVyN2FzdmlmTjdrT1pCSUlYSFjSAYoBQVVfeXFMTmNkQVlWWExlVzAxLURCalN2Z0JseldEaTY4QzN6SzRhSTZ3MVk0SE1pRklpcEd2WlF3R3haajA4MFZDb3NjVHBoZ1Z5aENZNzRGNWhPdTdRX2Jnalp2V2psMWlVYkVFVlZQZG10Vlp6RU9fdEhzY0t2dkJ4YlhUd3dhSU5iWlFqTTJR?oc=5",
+      "date": "2026-12-26T00:30:00.000Z",
       "via": "Google News"
     },
     {
@@ -15774,27 +15809,6 @@
       "outlet": "GameGPU",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmxtNTZBa2plM3R5cnpqMU1Ca0pWZHdUMHdlNk1qcmpwVHV5RXhrQVhhbzZLN1NQekVhSWZDc081SUdHRHhfaFlVclVfLWN0MmdCdHdJSE5rLV83SVY3U2dkaG1XSUhGbi1kWWNFOGhxNThNYkRZU2VPT1VSa3liYlRvYy1va05PN0dIdlctYlJSLUV4M2NiNHo2QzljLWRpSnVDU0xoLXBsRG1RMzMyc084d1luWl9JSk9WVnpQT09ENEpQU0djWXh2S0E?oc=5",
       "date": "2026-12-24T18:42:38.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
-      "outlet": "GameRant",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTmR1VFF6VGxKa3ZkVDBBZXVXVWVYZE90ZWdCa0xwcUhrVjQ5UGt5VjMzcEZ0dkRCa2txR0wzQ2tHTE5admtLZ21nWnpsUlVwSE8wdGpjSjRpYURVY2s3RU9tb0lTVlNQQzlXN1F1MA?oc=5",
-      "date": "2026-12-24T17:41:49.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "The Best Xbox and PC Games We Played in 2026 (That Weren't GTA 6)",
-      "outlet": "Windows Central",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczdfM2lXYnh3aTVGU3ZibUZrSlFVUFgwWVdwb05mYlVwMlFWS0NRZE9XZzlVaFhrU0VnMm96eTdvTHhfOVU1d0ZtXzVKZktUQ1pZcnhIeHZfdWpKNGJuanVqeU9Ha2x1UnRzMUQ0Tjh1YVlLZXBOOVlyYk5UbWUxNXdpdkphTWxZaHQwVXVyaW1USEItc01pZVYwVTNxeGg4T0E?oc=5",
-      "date": "2026-12-24T17:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC: Take-Two removes 2441 repository of unofficial Vodka port",
-      "outlet": "HiTech.Expert",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSkNXR3o3RlBVTGIwZEszcVdmbEFRQzg5XzA3M2pOMWNPVC1aSk9wVXFDUm5xTk1nT1k0UEl4VXc3SVBwcFNJNzVEaWp3TG5NN2lyNjlGc21TX3BWd1RvT3NrVFlXd1lqLUZWLQ?oc=5",
-      "date": "2026-12-24T16:47:31.000Z",
       "via": "Google News"
     }
   ],
