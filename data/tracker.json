@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:03:32.321Z",
+  "updated": "2026-12-27T07:14:47.962Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2676,7 +2676,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-26T22:23:07Z",
+        "pushedAt": "2026-12-27T06:28:54Z",
         "commits7d": 21,
         "archived": false,
         "missing": false,
@@ -2684,14 +2684,14 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "54be6db8e4c3cb0f3c90021649c0bd8b9b7abc15b21ec15c90c9ef39454dec54",
+      "readmeSha": "c8e724de16b182d7400f201625567f7660ca3fc64f9000561fc0d7aee53338d7",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-26"
+      "readmeChangedAt": "2026-12-27"
     },
     {
       "id": "scarab",
@@ -3931,7 +3931,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 229,
-        "pushedAt": "2026-12-27T03:57:34Z"
+        "pushedAt": "2026-12-27T05:04:18Z"
       }
     },
     {
@@ -14970,18 +14970,39 @@
       "pushedAt": "2026-12-25T19:16:54Z"
     },
     {
+      "repo": "AliRahimiport/ALUNA",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T06:18:50Z"
+    },
+    {
+      "repo": "astronordic/vikings-larp-win64",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T06:28:56Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-27",
       "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/ChrissNeo/gta-6-windows-phone-notifications",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T06:16:12.593Z"
     }
   ],
   "changes": [
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
     },
     {
       "date": "2026-12-27",
@@ -15716,9 +15737,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-27T04:03:32.321Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 170 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-27T04:03:32.321Z",
+    "lastRun": "2026-12-27T07:14:47.962Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 170 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-27T07:14:47.962Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -15774,7 +15795,7 @@
     {
       "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
       "outlet": "Tom's Hardware on MSN",
-      "link": "https://www.msn.com/en-us/technology/hardware-and-devices/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
+      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
       "date": "2026-12-26T03:25:00.000Z",
       "via": "Bing News"
     },
