@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:57:49.620Z",
+  "updated": "2026-12-27T21:47:09.482Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -2677,7 +2677,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-27T13:55:40Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3932,7 +3932,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 229,
-        "pushedAt": "2026-12-27T18:33:42Z"
+        "pushedAt": "2026-12-27T20:12:50Z"
       }
     },
     {
@@ -4236,7 +4236,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1",
       "language": "Rust",
-      "stars": 205,
+      "stars": 204,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-26T09:37:36Z",
       "defaultBranch": "main",
@@ -12765,13 +12765,6 @@
       "pushedAt": "2026-12-17T18:11:48Z"
     },
     {
-      "repo": "LaVolpeDiPippo/larpers",
-      "reason": "no real README",
-      "auto": true,
-      "seenAt": "2026-12-18",
-      "pushedAt": "2026-12-17T19:08:46Z"
-    },
-    {
       "repo": "viper-mods/mod-controller-deadzone",
       "reason": "thin (substance 19)",
       "auto": true,
@@ -15063,6 +15056,27 @@
       "pushedAt": "2026-12-27T16:06:25Z"
     },
     {
+      "repo": "LaVolpeDiPippo/larpers",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T21:47:19Z"
+    },
+    {
+      "repo": "LilVoxa/overdrive",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T20:04:54Z"
+    },
+    {
+      "repo": "iamboxxybby/GTA-Vice-City-Stories-Xbox-360",
+      "reason": "thin (substance 5)",
+      "auto": true,
+      "seenAt": "2026-12-27",
+      "pushedAt": "2026-12-27T18:58:43Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15189,6 +15203,11 @@
     {
       "date": "2026-12-27",
       "kind": "new",
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
       "text": "Scout spotted exefer/vodka-runner (possible effort, substance 69)."
     },
     {
@@ -15205,11 +15224,6 @@
       "date": "2026-12-27",
       "kind": "new",
       "text": "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 69)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 75)."
     },
     {
       "date": "2026-12-27",
@@ -15344,11 +15358,6 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted MahanYTT/VIctory-MA (possible effort, substance 81)."
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "new",
       "text": "Scout spotted virutas7/Darper (possible effort, substance 75)."
     },
     {
@@ -15359,7 +15368,12 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted baragouinneur/ViceVI (possible effort, substance 51)."
+      "text": "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 49)."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "new",
+      "text": "Scout spotted baragouinneur/ViceVI (possible effort, substance 78)."
     },
     {
       "date": "2026-12-27",
@@ -15379,7 +15393,7 @@
     {
       "date": "2026-12-27",
       "kind": "new",
-      "text": "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 39)."
+      "text": "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 38)."
     },
     {
       "date": "2026-12-27",
@@ -15809,17 +15823,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-27T18:57:49.620Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 168 new candidates, 1 flagged.",
-    "lastDmcaCheck": "2026-12-27T18:57:49.620Z",
+    "lastRun": "2026-12-27T21:47:09.482Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 165 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-27T21:47:09.482Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
     {
+      "title": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
+      "outlet": "FandomWire",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxS0RLajNRVnlnLURsby1ESlFiN2pOaVFzSXNKVXNSZ2R4MWh3N2RGalNkeTNKYkVHLW1vSkd6VTg5X0g3NEhLMjlGbGVaTnZQV291VWJ4cGw2S1gtVDBZXy1RUThRcGdjM3lBQW1YUURyc3pCa0xLSGlLQWZlVTA?oc=5",
+      "date": "2026-12-27T20:24:23.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "The updated Suspect 3.0.0 launcher turns the fan-made GTA VI port into a fully-fledged PC version.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGE3Uzh4ejI5RmkyYzlrTmx2bG5lLUhfR1V0MHVJNVJzWUJIUkt3bUVzbVBKek1TSWtWWHRYeGtQZGdxcUlwREQ3blNWb1RFWDBwM3k2NTRFZ2lyQ2Fld25sSkRLUzJ3VXlCUUFfU0NFRWxPdWFNTjJWeXVVZG9RRFpFYkxGVEc2WlYxS0xiemU1MXBlbGJJUVVudU5yTWFfbVQyVzR1VXN3YkU3UDJzc3ZmcXVwWF9qaUVBcjN4Ni12TzNvb0Z4aEtqVllLelhkVlE?oc=5",
+      "date": "2026-12-27T18:32:20.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 Still Isn’t Officially on PC, Yet a Fan Already Managed to Play It on a Pregnancy Test",
-      "outlet": "www.levelup.com",
+      "outlet": "LevelUp",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdG5iNVh4Q3JIRGltUDBkRTRIbl9EUWJ0dFFrMHNUR2FST1lqOHJ1dVlrMklkS0h2YzRnejg1dW9OdWI1Q1Z6c1dobmNNRTBJQ1ZoQUItSm8yeDdsWkFRZFdkWE9Td0hlTEplSFZ0M0d1TkV2aDY0QUNrZndhWnhpTzBkNW1YQ1pNUGhwalhfRzdPMmhkNDQzTFBWaHM2TW5jZkNnMnZWakNJWHpXaVIwWDdqeDY3Y1BQVXRQOXdvckE?oc=5",
       "date": "2026-12-27T17:33:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two Files SixM Trademark in the UK and US, Fueling Talk of a FiveM Successor for GTA 6",
+      "outlet": "New Game Network",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uRWk3Z0ZnUmx2Z2I0MzBESnhQeDJXdmpBLUE2OTlTZnBoOGY4VXdseUVwM3hGTmtPNl8yZTh0X0U1QUNxOElOTzlTZmFuc1d0VVdkdE9TZkJoNTB6NTlNRjR0NDc2MnJ2MXlfN0lYNS1CLUdzTmdoM0RR?oc=5",
+      "date": "2026-12-27T14:16:15.000Z",
       "via": "Google News"
     },
     {
@@ -15951,7 +15986,7 @@
     {
       "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
       "outlet": "Tom's Hardware on MSN",
-      "link": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-pc-mod-slashes-load-times-by-67-from-38-3-to-12-5-seconds/ar-AA2kmObh",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-pc-mod-slashes-load-times-by-67-from-383-to-125-seconds/ar-AA2kmObh",
       "date": "2026-12-26T03:25:00.000Z",
       "via": "Bing News"
     },
@@ -16002,27 +16037,6 @@
       "outlet": "TweakTown",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm5oQW8zQWxkYk0xN2syOVA4TUYwV2tkRmhBRXl3WjhDME4xd3JUQjR3MDdHSGZTOFV4OVoySHFVclNjUmVqTFhQNG5yZFJ1RDZjMkplUXdNSXhsbDNUaDdfWGJmY0dwT3Qwc1YtVDV5eXNDLXp4XzRpbkRiZTZISE5HV1lvZFo0TEJ3ZDd1QjZTWi1CbkpjTkxEbmtBWjJsN3lVZk1IN1VaWnlpQnpEY21LeE9yZw?oc=5",
       "date": "2026-12-25T23:45:08.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Users have selected the best unofficial GTA 6 ports for NVIDIA and AMD graphics cards.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjY5QTdlLU9KdnBVWWJiUEpxcHlub3hQRFJiZDVyb05VOE9GOF9DNEdCYVZ3dUZscVhLLTRKbzc5T0ttVFlHSXhfZnJfbUF3WVowUEt4N2FlX01fcTMtV29JZlFjQ0NsU3hzMHJWYlFERzRZZnhjMDFhc01mMTZCNUUtUjB1enlCQXNrSGxkOHBiTUJFR3FXQXhrcHZvX3lvNmpKMF90TGhMTkRtd3VkOWQwS1M1dw?oc=5",
-      "date": "2026-12-25T23:22:30.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Grand Theft Auto 6 Just Got Real-Time Path Tracing on PC",
-      "outlet": "DSOGaming",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzhqSEpJMVc1SjM0dENKX0NFTVVHX0R6UzVvTXRaTFpoaVBBVlhBSGNQb29fNjNYUldraFBRR3NONjZtZHhudFZiMnBaenpVSk8yVkFsQXZVTEd0cnBpNjJvREJmbkNrYWo2b0ZNUTVJUjAxaERVX0wyMVItUlBYRG1TRVJVVzJtU0gzNWF5RkFnMzZn?oc=5",
-      "date": "2026-12-25T22:38:45.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Grand Theft Auto 6 Just Got a Real-Time Path Tracing on PC",
-      "outlet": "DSOGaming",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNzhqSEpJMVc1SjM0dENKX0NFTVVHX0R6UzVvTXRaTFpoaVBBVlhBSGNQb29fNjNYUldraFBRR3NONjZtZHhudFZiMnBaenpVSk8yVkFsQXZVTEd0cnBpNjJvREJmbkNrYWo2b0ZNUTVJUjAxaERVX0wyMVItUlBYRG1TRVJVVzJtU0gzNWF5RkFnMzZn?oc=5",
-      "date": "2026-12-25T22:38:45.000Z",
       "via": "Google News"
     }
   ],
