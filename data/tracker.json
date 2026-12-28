@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:07:18.143Z",
+  "updated": "2026-12-28T21:52:57.714Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -1896,7 +1896,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1799,
+        "stars": 1798,
         "forks": 114,
         "openIssues": 55,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -2015,7 +2015,7 @@
       "verification": "self-reported",
       "stats": {
         "stars": 271,
-        "forks": 22,
+        "forks": 23,
         "openIssues": 24,
         "createdAt": "2026-11-20T06:54:47Z",
         "pushedAt": "2026-11-22T10:38:07Z",
@@ -2677,7 +2677,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-28T12:22:00Z",
-        "commits7d": 20,
+        "commits7d": 19,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -4003,7 +4003,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1398,
+        "stars": 1399,
         "pushedAt": "2026-12-26T23:57:41Z"
       }
     },
@@ -15210,11 +15210,32 @@
       "pushedAt": "2026-12-27T16:29:36Z"
     },
     {
+      "repo": "leaningtech/webvm",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-22T13:02:24Z"
+    },
+    {
+      "repo": "citrongames/Kega-Refusion",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-26T08:25:41Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-28",
       "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/lockedmutex/boix",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-28T21:09:24.255Z"
     }
   ],
   "changes": [
@@ -15236,6 +15257,11 @@
     {
       "date": "2026-12-28",
       "kind": "new",
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 95)."
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
     },
     {
@@ -15252,11 +15278,6 @@
       "date": "2026-12-28",
       "kind": "new",
       "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
-    },
-    {
-      "date": "2026-12-28",
-      "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 94)."
     },
     {
       "date": "2026-12-28",
@@ -15451,12 +15472,12 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
       "date": "2026-12-28",
@@ -15964,12 +15985,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-28T19:07:18.143Z",
+    "lastRun": "2026-12-28T21:52:57.714Z",
     "lastSummary": "16 refreshed, 0 READMEs changed, 162 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-28T19:07:18.143Z",
+    "lastDmcaCheck": "2026-12-28T21:52:57.714Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "The unofficial PC port of Grand Theft Auto VI has received a modification featuring the DoorDash courier job.",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOXlpcFR1MHVCd2FpV29saVIwdXQxakVGck9ZQVhlbVJoM0lEZjdkbVI1TWloMjBTeWZPMmM5R21hVm12d2k2WnlSUmhPdEpSS1MxS09XSjlCUUd2bEMzaEs4a1FyZEZIZFdfeld1QzhXRTR6VTJjX3dxZmJvLWNVWFA1VWxPb3RyRHlCTzA1Uk5hWHd2WFE0S0JtOVYyaDRKcmktOEJqZWJVMnVwM2Vzc2hmdGFZOFpNYzB2c0dzVjI?oc=5",
+      "date": "2026-12-28T20:21:10.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Fans Advance PC Ports and Discover Possible Cut Feature",
+      "outlet": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rdXpWZHNreHBfckFkd2R0dG5LM1h6YnRjaWpQSXZNbWowUzY4LWlYVV9ObFlhMzlrVEVlbjFldEpEbTFHVElGRXpxUUVDSVJEb092My1QR0Z2VG5wcERKSzNSTWlDb2M?oc=5",
+      "date": "2026-12-28T19:11:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI has reportedly been recompiled into C for a native PC port but theres a graphics-centric catch",
       "outlet": "Notebookcheck",
@@ -16164,20 +16199,6 @@
       "outlet": "www.suaralandak.co.id",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLTDRmZ21WRGdNcFNQYjExd0djMzM0VFpHQVlDLWpHaW5vbjU4Y3pvOFZzOTdFazVlMDlZVWtwdnZFRjM2blY0ZktkOF93dWQzM051MEVJQ0V5bWREOFpIMU5PYnRGdWlo?oc=5",
       "date": "2026-12-27T10:02:36.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA: San Andreas gets a free GTA 6-style overhaul with features even Rockstar's latest game lacks",
-      "outlet": "GAMINGbible",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGtIcGRnWHFXYUxaWkR1d1pZbHN0aVpzN1RDV1YySzFXbGVPbU55MGRJc2haNi1Pb1dscjFPNmxJaWttYkVSTFZ3dkNQQ2VYOVhYOWVJUlNDMXhUQXF3V0tFMmtocTdDWlcza3BWSEV1Q1c3cHpfbExld09XSkVqZF95cFVKVm5SSk0tLWZvakZMNmREYXpCOVdvOVItVElGQ1VxOTZSdEx2R3Rub0E?oc=5",
-      "date": "2026-12-27T10:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC players are still waiting, but one YouTuber has found a way to play it on a pregnancy test",
-      "outlet": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRE5Kc3cwQmszVUVfemxtNjZXeDgwX0Z4TUhlYmtSR2dPWlA5aDNsRTh0bU9sNGlYLXJ4QzY0U2c5SnMzRkRXalk0Si1PZ21haE9VX1FYRUJrTFpDTEtFb3QwWnpoOG5DVkY5dUhya2UwREhJTlZlY1VRbjF5YWpQZW1yNVB4Q0x0VUc0dWZUSWptRFJickRQaDRpT3hXM25BeHNiSk9JVjlTcFFaUENGblZIX0U1dXFhZWNhRU4tZGdLMzBpMTJHYzFpQlptX2R0RVhOc3Rta1FRR29pUlhQc1p0R3FCQTFXdmpGSG5DUjg5R0lvZDJ5R3pWcTYzSmtpbFNwRmxjTUFpdXfSAZACQVVfeXFMTkNQS1BSbGNtRENEZm9PWGpXb1ZEUmJ1TFVpSVZsU29KTW1PaEhxWWV6Rm15b2VjWjFERjJrcWYwN0NNMF9YeGVBOXhnUU1hWDlQa0ZDS3RIMkhNQ2NIRXo0dGpYUDNGVENyS1JUMGYwS2lDRy1FYXpsaGl1NzNxMm1XS00wYVBpcGR2a1pEY1U5OXg4bG8tN1BPaU5VamF0VS1DRTg0dUc3ZlRKbUFxU2djZ2VpekhZRnJQYWlvMzZ6bkpqTGxpOU00MjVjdk80bmI3SkpNTEtqTllra25ULVFtaklTbVlQR0lRMjBrNEFDVVFrVW5yeWg0Z3RNWXQxMk0xVy0wQWNibjRKaUNaNXk?oc=5",
-      "date": "2026-12-27T09:47:00.000Z",
       "via": "Google News"
     }
   ],
