@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:45:10.133Z",
+  "updated": "2026-12-28T10:16:24.196Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -3500,7 +3500,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 47,
+        "stars": 46,
         "forks": 4,
         "openIssues": 2,
         "createdAt": "2026-11-23T16:34:11Z",
@@ -4003,7 +4003,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1393,
+        "stars": 1395,
         "pushedAt": "2026-12-26T23:57:41Z"
       }
     },
@@ -15112,13 +15112,6 @@
       "pushedAt": "2026-12-28T06:28:41Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-28",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/kipe/gta6-bear-lamp",
       "reason": "thin (substance 8)",
       "auto": true,
@@ -15131,9 +15124,42 @@
       "auto": true,
       "seenAt": "2026-12-28",
       "pushedAt": "2026-12-28T04:50:54.908Z"
+    },
+    {
+      "repo": "miladateight/VI8",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-28T09:12:00Z"
+    },
+    {
+      "repo": "XxxX0MZ/XI-MOD",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-28T08:41:13Z"
+    },
+    {
+      "repo": "cmury10/LNcarLoader",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-28T10:05:19Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-28",
+      "kind": "new",
+      "text": "Scout spotted PengVIn-pc-build/PengVIn (possible effort, substance 73)."
+    },
     {
       "date": "2026-12-28",
       "kind": "new",
@@ -15143,11 +15169,6 @@
       "date": "2026-12-28",
       "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
-    },
-    {
-      "date": "2026-12-28",
-      "kind": "new",
-      "text": "Scout spotted XxxX0MZ/XI-MOD (possible effort, substance 55)."
     },
     {
       "date": "2026-12-28",
@@ -15257,7 +15278,7 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted exefer/vodka-runner (possible effort, substance 65)."
+      "text": "Scout spotted exefer/vodka-runner (possible effort, substance 62)."
     },
     {
       "date": "2026-12-28",
@@ -15417,7 +15438,7 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 54)."
+      "text": "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 55)."
     },
     {
       "date": "2026-12-28",
@@ -15880,12 +15901,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-28T07:45:10.133Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 163 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-28T07:45:10.133Z",
+    "lastRun": "2026-12-28T10:16:24.196Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 161 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-28T10:16:24.196Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "An unofficial FPV drone mod has already been released for GTA VI on PC. It supports real remotes and has a mode with attack drones.",
+      "outlet": "dev.ua",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tSmd1MmV5d3hWVjY5SUJPSmdkc0VDdE1hWFB4Z0s3dXJPWUVhRXBXMFN6bTdGLUxRYTNmVEtnU1NvTlQyT3NsR19rUVF6MkoxV2FVc2x3?oc=5",
+      "date": "2026-12-28T08:58:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Take Two Shuts Down Unofficial GTA 6 PC Port Projects",
       "outlet": "www.suaralandak.co.id",
@@ -15912,6 +15940,13 @@
       "outlet": "Notebookcheck",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1FVQTB6WmE3aVotWk5iNGVsNWF3RkpCMGFpLVZ4bTlCeVJ2Y3NYZFVYRmlPcFVKX3dDMGxDVE9xTnVzYURndjlNNF9VNEdOa2UtU1V0RjQxWkw3cUF1QUJIcldQT1Z3b01oVkhxaG5xY0EwY29hVk9IVThONVFlSXpQTHYtNFJLcDJpd1l0d1kyZmpydVJTcExsOXVCNVFFY1ZvdV9mQ2ZqUkhfdi04RVdLYVdGUV9EaGsxeXJxNA?oc=5",
       "date": "2026-12-28T02:40:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Nexus Mods Teases a GTA 6 Modathon for a PC Version Rockstar Hasn't Announced",
+      "outlet": "GTA BOOM",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnF2Y2VFY1JtU3JqRVVJUTVfSG9JbEM0YXBFeFZ2dG9wMnhHcGk1MVo1bWtNaGQyODNaTy1pcHN4ZWJSQ291RWR6NUw1ZnFDTkRXcGV0NEN6NjlnU0ozOERZNEJWTndGU3h0dVFnbXo0NGFGSTNhbFQzaXJuWnhpY2tpMERCMHVRTUg4SVJoYkR4V2NPVFY5S1ltdXQwTDlVMFRKelRxcVo?oc=5",
+      "date": "2026-12-28T01:04:36.000Z",
       "via": "Google News"
     },
     {
@@ -15966,7 +16001,7 @@
     {
       "title": "Analyzing Rockstar’s GTA 6 Q&A and GTA Online leaks",
       "outlet": "Open World Games on MSN",
-      "link": "https://www.msn.com/en-us/gaming/rockstar-games/analyzing-rockstar-s-gta-6-q-a-and-gta-online-leaks/vi-AA2kqRTH",
+      "link": "https://www.msn.com/en-us/gaming/game-reviews-and-previews/analyzing-rockstar-s-gta-6-q-a-and-gta-online-leaks/vi-AA2kqRTH",
       "date": "2026-12-27T16:49:28.000Z",
       "via": "Bing News"
     },
@@ -16080,20 +16115,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hZjJqbUJwQl9qQUtKbXg5bWNtNnlnZ1JGc1lORWhWUU5hdEtSTlVZUm5BN2dPc3VIZmJhLUNXakFFbmlmZnM5VkgyMTlNT1ljckJTZkRnN3VfdDJIUVNTQ0pQTEg3VjhlVWdF?oc=5",
       "date": "2026-12-26T16:34:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Nearly Had a Different Endgame Until Rockstar Realised One Major Story Problem",
-      "outlet": "www.techtimes.co.uk",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOEJCbXVmSkNQSDBqS2IzQ09HWEVhQWp0bnpQUERsS3NGQkhGME9INW0xdTZwV3FxaEtDdU14c2xFX3hjcGU3TDh4RE1FM0VVb3lSamU0blpfS0JaQVJYbkZiZzRiRkdrdFg2SE96U0ZqQU9hWDg4a3BYWUVxakJxc21n?oc=5",
-      "date": "2026-12-26T13:48:34.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Is Tequila GTA 6 Safe? Fake Launcher and Malware Checks",
-      "outlet": "Gridinsoft",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1acmYwSGRiVGRaRURXSEJOT2EtbGpra3VMNUN4R3BoQWJGdzZhR3doUTZ0WXNJaHdDSnpnLUcyY3UxT2JIQ1ppQTM4WkhjYUxhSjA1cDIybzdWeTA?oc=5",
-      "date": "2026-12-26T13:43:41.000Z",
       "via": "Google News"
     }
   ],
