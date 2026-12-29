@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:09:26.147Z",
+  "updated": "2026-12-29T07:37:14.977Z",
   "site": {
     "title": "Build Tracker VI",
     "heroImage": "assets/img/vc-paisagem.jpg",
@@ -3921,7 +3921,7 @@
       "kind": "Coordination hub",
       "desc": "Shared notes for port projects: package inventory, shader census format, common blockers.",
       "stats": {
-        "stars": 16,
+        "stars": 17,
         "pushedAt": "2026-11-22T19:08:36Z"
       }
     },
@@ -3932,7 +3932,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 230,
-        "pushedAt": "2026-12-29T04:50:51Z"
+        "pushedAt": "2026-12-29T05:54:54Z"
       }
     },
     {
@@ -4003,7 +4003,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1401,
+        "stars": 1403,
         "pushedAt": "2026-12-26T23:57:41Z"
       }
     },
@@ -4115,7 +4115,7 @@
       "kind": "Archive toolkit",
       "desc": "Rust RPF9 toolkit: inspect, extract and repack archives using keys from your own copy.",
       "stats": {
-        "stars": 20,
+        "stars": 21,
         "pushedAt": "2026-12-24T00:07:54Z"
       }
     },
@@ -15252,19 +15252,35 @@
       "pushedAt": "2026-12-29T04:35:17Z"
     },
     {
+      "repo": "albert79711/SoulSwapper",
+      "reason": "fork",
+      "auto": true,
+      "seenAt": "2026-12-29",
+      "pushedAt": "2026-12-29T05:11:06Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-29",
       "pushedAt": "2026-12-25T23:44:56Z"
+    },
+    {
+      "repo": "gitlab.com/Tgood91/yyc-gta",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-29",
+      "pushedAt": "2026-12-29T05:53:58.890Z"
+    },
+    {
+      "repo": "gitlab.com/Coalmeow/leonida-patrol",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-29",
+      "pushedAt": "2026-12-29T07:38:51.530Z"
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-29",
-      "kind": "new",
-      "text": "Scout spotted dankxylese/LeoTux (possible effort, substance 74)."
-    },
     {
       "date": "2026-12-29",
       "kind": "new",
@@ -15274,6 +15290,11 @@
       "date": "2026-12-29",
       "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "new",
+      "text": "Scout spotted FijshH/Veyra-macOS (tool, substance 56)."
     },
     {
       "date": "2026-12-29",
@@ -15303,7 +15324,7 @@
     {
       "date": "2026-12-29",
       "kind": "new",
-      "text": "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 49)."
+      "text": "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 48)."
     },
     {
       "date": "2026-12-29",
@@ -16014,12 +16035,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-29T05:09:26.147Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 160 new candidates, 0 flagged, 1 errors.",
-    "lastDmcaCheck": "2026-12-29T05:09:26.147Z",
+    "lastRun": "2026-12-29T07:37:14.977Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 162 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-29T07:37:14.977Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Unofficial GTA 6 PC port Tequila 0.6.0 adds Max Ray Tracing and DualSense support",
+      "outlet": "TweakTown",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlE1c3k4OWExQnM2RUh2Mk1oRmNDem42bVZNb2hfcURPd1JnSW9Zclkyb0lWb1V2OU1kR3prM0IzVTJqVkdUT1U3VTF4MnFhdFRncUtjQ1ljQURHc0dWejVBWm9LcTVBVFhFX3RDS2pfR2hmT1JwQmZfTFN1ckR3aVB0V2p0RnRZT3ZiRzNmZzQ5Ynh2ZUF4eFpFS1J5Y2V1WlExVkgxVG12emtjYWpwSkFTZHFwbXlYSmRVa0lBSEpFNWg5enhlYkJR?oc=5",
+      "date": "2026-12-29T05:34:03.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Online: Summer 2027 Report, 0 Rockstar Dates",
       "outlet": "shattered.io",
@@ -16222,13 +16250,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxS0RLajNRVnlnLURsby1ESlFiN2pOaVFzSXNKVXNSZ2R4MWh3N2RGalNkeTNKYkVHLW1vSkd6VTg5X0g3NEhLMjlGbGVaTnZQV291VWJ4cGw2S1gtVDBZXy1RUThRcGdjM3lBQW1YUURyc3pCa0xLSGlLQWZlVTA?oc=5",
       "date": "2026-12-27T20:24:23.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "3,007 GitHub Repos Removed After Take-Two Targets AI-Driven GTA 6 PC Port",
-      "outlet": "The Currency Analytics",
-      "link": "https://thecurrencyanalytics.com/technology/take-two-takedowns-wipe-github-repos-gta6-ai-porting-316925",
-      "date": "2026-12-27T19:14:00.000Z",
-      "via": "Bing News"
     }
   ],
   "dmca": [
